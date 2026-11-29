@@ -1,0 +1,14 @@
+{
+  "name": "@todo-alternative/store",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first task store for todo-alternative: mergeable records, pluggable storage, no dependencies.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

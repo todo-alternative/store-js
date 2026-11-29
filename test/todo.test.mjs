@@ -1,0 +1,259 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { TodoStore, INBOX, MemoryBackend, addDays, localDate, dueBucket, isDate } from '../src/index.js';
+
+const DAY = 86_400_000;
+
+// A store with a controllable clock that ticks 1 ms per reading.
+async function makeStore(opts = {}) {
+  const clock = { t: new Date(2026, 10, 29, 9, 0, 0).getTime() };
+  const store = await TodoStore.open({ now: () => clock.t++, ...opts });
+  return { store, clock };
+}
+
+const titles = (tasks) => tasks.map((t) => t.title);
+
+test('new tasks go to the top of the Tasks list', async () => {
+  const { store } = await makeStore();
+  store.addTask({ title: 'first' });
+  store.addTask({ title: '  second  ' });
+  assert.equal(store.addTask({ title: '   ' }), null);
+  assert.deepEqual(titles(store.tasksIn(INBOX).open), ['second', 'first']);
+  assert.equal(store.counts()[INBOX], 2);
+});
+
+test('completing moves a task to the completed group, newest first', async () => {
+  const { store } = await makeStore();
+  const a = store.addTask({ title: 'a' });
+  const b = store.addTask({ title: 'b' });
+  store.addTask({ title: 'c' });
+  store.setCompleted(a, true);
+  store.setCompleted(b, true);
+  let view = store.tasksIn(INBOX);
+  assert.deepEqual(titles(view.open), ['c']);
+  assert.deepEqual(titles(view.completed), ['b', 'a']);
+  assert.equal(store.counts()[INBOX], 1);
+  store.setCompleted(a, false);
+  view = store.tasksIn(INBOX);
+  assert.deepEqual(titles(view.open), ['c', 'a']);
+  assert.equal(store.getTask(a).completedAt, null);
+});
+
+test('lists: create, rename, reorder, delete', async () => {
+  const { store } = await makeStore();
+  const work = store.createList('Work');
+  const home = store.createList('Home');
+  const misc = store.createList('');
+  assert.deepEqual(store.lists().map((l) => l.name), ['Work', 'Home', 'Untitled list']);
+  store.renameList(misc, 'Misc');
+  store.renameList(home, '   ');
+  store.moveList(misc, { before: work });
+  store.moveList(work, { before: null });
+  assert.deepEqual(store.lists().map((l) => l.name), ['Misc', 'Home', 'Work']);
+
+  const t = store.addTask({ title: 'report', listId: work, important: true });
+  store.addStep(t, 'outline');
+  assert.equal(store.counts().important, 1);
+  store.deleteList(work);
+  assert.deepEqual(store.lists().map((l) => l.name), ['Misc', 'Home']);
+  assert.equal(store.getTask(t), null, 'tasks of a deleted list are gone');
+  assert.equal(store.counts().important, 0);
+  assert.throws(() => store.addTask({ title: 'x', listId: work }), /No such list/);
+  assert.equal(store.hasList(INBOX), true);
+  assert.equal(store.getList(INBOX), null);
+});
+
+test('moving a task between lists puts it at the top', async () => {
+  const { store } = await makeStore();
+  const work = store.createList('Work');
+  store.addTask({ title: 'existing', listId: work });
+  const t = store.addTask({ title: 'mover' });
+  store.updateTask(t, { listId: work });
+  assert.deepEqual(titles(store.tasksIn(work).open), ['mover', 'existing']);
+  assert.deepEqual(store.tasksIn(INBOX).open, []);
+});
+
+test('manual reordering', async () => {
+  const { store } = await makeStore();
+  const ids = {};
+  for (const name of ['d', 'c', 'b', 'a']) ids[name] = store.addTask({ title: name });
+  const order = () => titles(store.tasksIn(INBOX).open).join('');
+  assert.equal(order(), 'abcd');
+  store.moveTask(ids.d, { before: ids.a });
+  assert.equal(order(), 'dabc');
+  store.moveTask(ids.d, { before: ids.c });
+  assert.equal(order(), 'abdc');
+  store.moveTask(ids.a, { before: null });
+  assert.equal(order(), 'bdca');
+  store.moveTask(ids.b, { before: ids.b });
+  store.moveTask(ids.b, { before: ids.d });
+  assert.equal(order(), 'bdca');
+});
+
+test('reordering between two items that share an order key renumbers', async () => {
+  const { store } = await makeStore();
+  const a = store.addTask({ title: 'a' });
+  const b = store.addTask({ title: 'b' });
+  const c = store.addTask({ title: 'c' });
+  // As if two devices had each put a task at the same position.
+  store.replica.commit([a, b].map((id) => ({ id, type: 'task', fields: { order: 'V' } })));
+  const [first, second] = store.tasksIn(INBOX).open.filter((t) => t.id !== c);
+  store.moveTask(c, { before: second.id });
+  assert.deepEqual(store.tasksIn(INBOX).open.map((t) => t.id), [first.id, c, second.id]);
+});
+
+test('My Day empties itself the next day', async () => {
+  const { store, clock } = await makeStore();
+  const a = store.addTask({ title: 'today thing', myDay: true });
+  const b = store.addTask({ title: 'other' });
+  store.setMyDay(b, true);
+  store.setCompleted(b, true);
+  assert.deepEqual(titles(store.tasksIn('myday').open), ['today thing']);
+  assert.deepEqual(titles(store.tasksIn('myday').completed), ['other']);
+  assert.equal(store.getTask(a).myDay, true);
+  store.setMyDay(a, false);
+  assert.equal(store.counts().myday, 0);
+  store.setMyDay(a, true);
+
+  clock.t += DAY;
+  assert.deepEqual(store.tasksIn('myday'), { open: [], completed: [] });
+  assert.equal(store.getTask(a).myDay, false);
+  assert.equal(store.tasksIn(INBOX).open.length, 1, 'the task itself is still in its list');
+});
+
+test('Important and Planned show open tasks only', async () => {
+  const { store } = await makeStore();
+  const today = store.today();
+  const later = store.addTask({ title: 'later', dueDate: addDays(today, 10) });
+  store.addTask({ title: 'overdue', dueDate: addDays(today, -2), important: true });
+  store.addTask({ title: 'today', dueDate: today });
+  const done = store.addTask({ title: 'done', dueDate: today, important: true });
+  store.addTask({ title: 'no date' });
+  store.setCompleted(done, true);
+  assert.deepEqual(titles(store.tasksIn('planned').open), ['overdue', 'today', 'later']);
+  assert.deepEqual(titles(store.tasksIn('important').open), ['overdue']);
+  assert.deepEqual(store.tasksIn('planned').completed, []);
+  store.updateTask(later, { dueDate: null });
+  assert.equal(store.counts().planned, 2);
+  assert.throws(() => store.updateTask(later, { dueDate: '2026-02-30' }), TypeError);
+});
+
+test('steps', async () => {
+  const { store } = await makeStore();
+  const t = store.addTask({ title: 'trip' });
+  const s1 = store.addStep(t, 'book flights');
+  const s2 = store.addStep(t, 'pack');
+  const s3 = store.addStep(t, 'passport');
+  assert.equal(store.addStep(t, ' '), null);
+  store.updateStep(s1, { completed: true });
+  store.updateStep(s2, { title: 'pack bags' });
+  store.moveStep(s3, { before: s1 });
+  store.deleteStep(s2);
+  assert.deepEqual(store.getTask(t).steps.map((s) => [s.title, s.completed]), [['passport', false], ['book flights', true]]);
+  store.deleteTask(t);
+  assert.equal(store.getTask(t), null);
+  store.updateStep(s1, { title: 'ignored' }); // no error
+});
+
+test('editing a task', async () => {
+  const { store } = await makeStore();
+  const t = store.addTask({ title: 'draft' });
+  store.updateTask(t, { title: ' final ', note: 'line 1\nline 2' });
+  store.updateTask(t, { title: '' });
+  store.setImportant(t, true);
+  const task = store.getTask(t);
+  assert.equal(task.title, 'final');
+  assert.equal(task.note, 'line 1\nline 2');
+  assert.equal(task.important, true);
+  store.updateTask('missing', { title: 'x' }); // no error
+});
+
+test('search covers titles, notes and steps', async () => {
+  const { store } = await makeStore();
+  const a = store.addTask({ title: 'Buy Milk' });
+  const b = store.addTask({ title: 'Errands', note: 'milk and eggs' });
+  const c = store.addTask({ title: 'Shopping' });
+  store.addStep(c, 'oat MILK');
+  store.addTask({ title: 'Unrelated' });
+  store.setCompleted(b, true);
+  const found = store.search(' milk ');
+  assert.deepEqual(found.open.map((t) => t.id), [c, a]);
+  assert.deepEqual(found.completed.map((t) => t.id), [b]);
+  assert.deepEqual(store.search(''), { open: [], completed: [] });
+});
+
+test('defaults for a task added from each view', async () => {
+  const { store } = await makeStore();
+  const work = store.createList('Work');
+  assert.deepEqual(store.defaultsFor('myday'), { listId: INBOX, myDay: true });
+  assert.deepEqual(store.defaultsFor('important'), { listId: INBOX, important: true });
+  assert.deepEqual(store.defaultsFor('planned'), { listId: INBOX, dueDate: store.today() });
+  assert.deepEqual(store.defaultsFor(work), { listId: work });
+  assert.deepEqual(store.defaultsFor('gone'), { listId: INBOX });
+});
+
+test('subscribers are told of changes, and views are fresh by then', async () => {
+  const { store } = await makeStore();
+  const seen = [];
+  store.subscribe(() => seen.push(store.tasksIn(INBOX).open.length));
+  store.addTask({ title: 'a' });
+  store.addTask({ title: 'b' });
+  assert.deepEqual(seen, [1, 2]);
+});
+
+test('data survives closing and reopening', async () => {
+  const backend = new MemoryBackend();
+  const { store } = await makeStore({ backend });
+  const list = store.createList('Kept');
+  const t = store.addTask({ title: 'kept task', listId: list });
+  store.addStep(t, 'kept step');
+  store.deleteTask(store.addTask({ title: 'deleted task' }));
+  await store.close();
+  const again = await TodoStore.open({ backend });
+  assert.deepEqual(again.lists().map((l) => l.name), ['Kept']);
+  assert.deepEqual(again.getTask(t).steps.map((s) => s.title), ['kept step']);
+  assert.deepEqual(again.tasksIn(INBOX).open, []);
+});
+
+test('export and import merge two devices without losing either side', async () => {
+  const phone = (await makeStore()).store;
+  const laptop = (await makeStore()).store;
+  const shared = phone.addTask({ title: 'shared' });
+  laptop.importData(JSON.parse(JSON.stringify(phone.exportData())));
+
+  phone.updateTask(shared, { note: 'note from phone' });
+  phone.addTask({ title: 'phone only' });
+  laptop.setImportant(shared, true);
+  laptop.deleteTask(laptop.addTask({ title: 'made and deleted on laptop' }));
+  const groceries = laptop.createList('Groceries');
+  laptop.addTask({ title: 'laptop only', listId: groceries });
+
+  const fromPhone = JSON.parse(JSON.stringify(phone.exportData()));
+  const fromLaptop = JSON.parse(JSON.stringify(laptop.exportData()));
+  assert.ok(phone.importData(fromLaptop) > 0);
+  laptop.importData(fromPhone);
+  assert.equal(laptop.importData(fromPhone), 0, 'importing the same file again changes nothing');
+
+  for (const store of [phone, laptop]) {
+    const task = store.getTask(shared);
+    assert.equal(task.note, 'note from phone');
+    assert.equal(task.important, true);
+    assert.deepEqual(titles(store.tasksIn(INBOX).open).sort(), ['phone only', 'shared']);
+    assert.deepEqual(titles(store.tasksIn(store.lists()[0].id).open), ['laptop only']);
+  }
+  assert.throws(() => phone.importData({ records: [] }), /Not a todo-alternative export/);
+  assert.throws(() => phone.importData({ ...fromPhone, records: [{ id: 1 }] }), /invalid records/);
+});
+
+test('date helpers', () => {
+  assert.equal(localDate(new Date(2026, 0, 31, 23, 59).getTime()), '2026-01-31');
+  assert.equal(addDays('2026-01-31', 1), '2026-02-01');
+  assert.equal(addDays('2028-03-01', -1), '2028-02-29');
+  assert.equal(addDays('2026-12-31', 7), '2027-01-07');
+  assert.equal(dueBucket('2026-01-01', '2026-01-02'), 'overdue');
+  assert.equal(dueBucket('2026-01-02', '2026-01-02'), 'today');
+  assert.equal(dueBucket('2026-01-03', '2026-01-02'), 'tomorrow');
+  assert.equal(dueBucket('2026-01-04', '2026-01-02'), 'later');
+  assert.ok(isDate('2028-02-29'));
+  assert.ok(!isDate('2026-02-29') && !isDate('2026-1-1') && !isDate(20260101));
+});
