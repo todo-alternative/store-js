@@ -136,3 +136,51 @@ test('tabs sharing a backend see each other and do not lose writes', async () =>
   assert.deepEqual({ ...reopened.get('r').f }, { a: 'from tab 1', b: 'from tab 2' });
   await Promise.all([tab1.close(), tab2.close()]);
 });
+
+test('the outbox holds what has changed here until it is acknowledged', async () => {
+  const backend = new MemoryBackend();
+  const r = await Replica.open({ backend });
+  const other = await Replica.open({ backend: new MemoryBackend() });
+  other.commit([{ id: 'theirs', type: 't', fields: { v: 1 } }]);
+  other.commit([{ id: 'imported', type: 't', fields: { v: 1 } }]);
+
+  r.commit([{ id: 'a', type: 't', fields: { v: 1 } }]);
+  r.commit([{ id: 'b', type: 't', fields: { v: 1 } }]);
+  r.merge([other.get('imported')]); // an import: goes on to other devices
+  await r.mergeDurably([other.get('theirs')]); // fetched by sync: does not
+  const first = await r.outbox();
+  assert.deepEqual(first.entries.map((e) => e.id).sort(), ['a', 'b', 'imported']);
+  assert.deepEqual(first.records.map((x) => x.id).sort(), ['a', 'b', 'imported']);
+
+  // 'a' changes again while the first batch is being sent.
+  r.commit([{ id: 'a', type: 't', fields: { v: 2 } }]);
+  await r.flushed();
+  await r.acknowledge(first.entries);
+  const second = await r.outbox();
+  assert.deepEqual(second.entries.map((e) => e.id), ['a']);
+  assert.equal(second.records[0].f.v, 2);
+  await r.acknowledge(second.entries);
+  assert.deepEqual((await r.outbox()).entries, []);
+
+  // The outbox survives a restart, and publishAll refills it.
+  r.commit([{ id: 'c', type: 't', fields: { v: 1 } }]);
+  await r.flushed();
+  const reopened = await Replica.open({ backend });
+  assert.deepEqual((await reopened.outbox()).entries.map((e) => e.id), ['c']);
+  await reopened.publishAll();
+  assert.equal((await reopened.outbox()).entries.length, 5);
+});
+
+test('mergeDurably waits for storage, reports failure, and skips invalid records', async () => {
+  const backend = new MemoryBackend();
+  const r = await Replica.open({ backend });
+  const good = { id: 'g', type: 't', f: { v: 1 }, s: { v: '000000001-000-aaaaaaaa' } };
+  const ids = await r.mergeDurably([good, { id: 'bad' }, null]);
+  assert.deepEqual([...ids], ['g']);
+  assert.ok(backend.records.has('g'));
+  assert.equal((await r.mergeDurably([good])).size, 0);
+
+  backend.putRecords = async () => { throw new Error('disk full'); };
+  r.onError(() => {});
+  await assert.rejects(r.mergeDurably([{ ...good, id: 'h' }]), /disk full/);
+});

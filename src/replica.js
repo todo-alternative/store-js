@@ -6,8 +6,13 @@
 //
 // The replica knows nothing about tasks or lists. It only knows records,
 // stamps and merging, which is the part that a sync mechanism plugs into:
-// `merge()` accepts records from anywhere, and `subscribe()` reports what
-// changed.
+//
+// - Every change made here is also noted in an outbox, kept by the backend.
+//   A sync mechanism reads the outbox (`outbox()`), sends those records
+//   elsewhere, and then clears what it sent (`acknowledge()`).
+// - Records arriving from elsewhere go in through `mergeDurably()`.
+// - `stored()` returns everything, for sending a complete copy.
+// - `getMeta()` / `setMeta()` give it somewhere to keep its own state.
 
 import { Clock } from './hlc.js';
 import { isRecord, mergeRecord, sameValue } from './record.js';
@@ -47,11 +52,12 @@ export class Replica {
     this.records = new Map();
     this.listeners = new Set();
     this.errorListeners = new Set();
-    this._writes = Promise.resolve();
+    this._writes = Promise.resolve(); // settles when all writes so far are done; never rejects
+    this._lastWrite = this._writes; // the most recent write; rejects if it failed
     if (channel) {
       channel.onmessage = (e) => {
         // Already persisted by the sender, which shares our backend.
-        if (Array.isArray(e.data?.records)) this._mergeIn(e.data.records, { persist: false, origin: 'peer' });
+        if (Array.isArray(e.data?.records)) this._mergeIn(e.data.records, { persist: false, publish: null, origin: 'peer' });
       };
     }
   }
@@ -88,14 +94,66 @@ export class Replica {
         written.push(next);
       }
     }
-    return this._changed(written, { persist: true, origin: 'local' });
+    return this._changed(written, { persist: true, publish: stamp, origin: 'local' });
   }
 
-  // Records from elsewhere: an import, or (later) a sync. Returns the ids of
+  // Records from elsewhere, such as an imported backup. Returns the ids of
   // records that changed as a result.
-  merge(records) {
+  //
+  // publish: whether the changes should go on to other devices. True for an
+  // import (other devices have not seen it). A sync mechanism passes false for
+  // what it has just fetched, which other devices get from the same place.
+  merge(records, { publish = true } = {}) {
     for (const r of records) if (!isRecord(r)) throw new TypeError('merge: not a valid record');
-    return this._mergeIn(records, { persist: true, origin: 'remote' });
+    return this._mergeIn(records, { persist: true, publish: publish ? this.clock.next() : null, origin: 'remote' });
+  }
+
+  // As merge(), but resolves only once the result is safely stored, and
+  // rejects if storing it failed. Invalid records are skipped, not fatal:
+  // this is for input from outside. A sync mechanism must use this, and only
+  // then record that it has dealt with what it fetched.
+  async mergeDurably(records, { publish = false } = {}) {
+    const before = this._lastWrite;
+    const ids = this._mergeIn(records, { persist: true, publish: publish ? this.clock.next() : null, origin: 'remote' });
+    if (this._lastWrite !== before) await this._lastWrite;
+    return ids;
+  }
+
+  // What is waiting to be sent to other devices:
+  //   { entries: [{ id, token }], records: [...] }
+  // Pass `entries` to acknowledge() once the records are safely elsewhere.
+  async outbox() {
+    await this._writes;
+    return this.backend.readOutbox();
+  }
+
+  // Clears outbox entries, except any whose record has changed again since
+  // the outbox was read.
+  acknowledge(entries) {
+    return this.backend.clearOutbox(entries);
+  }
+
+  // Puts every record in the outbox: for a sync mechanism starting to send to
+  // somewhere that has none of this device's data.
+  async publishAll() {
+    await this._writes;
+    return this.backend.publishAll(this.clock.next());
+  }
+
+  // Every record as held in storage. This can be ahead of all(): another tab
+  // sharing the storage may have written something we have not heard about
+  // yet. A sync mechanism uploading "everything" must use this.
+  async stored() {
+    await this._writes;
+    return this.backend.loadRecords();
+  }
+
+  getMeta(key) {
+    return this.backend.getMeta(key);
+  }
+
+  setMeta(key, value) {
+    return this.backend.setMeta(key, value);
   }
 
   // fn({ ids: Set<string>, origin: 'local' | 'remote' | 'peer' })
@@ -129,7 +187,7 @@ export class Replica {
     for (const stamp of Object.values(record.s)) this.clock.observe(stamp);
   }
 
-  _mergeIn(records, { persist, origin }) {
+  _mergeIn(records, { persist, publish, origin }) {
     const changed = [];
     for (const incoming of records) {
       if (!isRecord(incoming)) continue;
@@ -141,16 +199,16 @@ export class Replica {
         changed.push(merged);
       }
     }
-    return this._changed(changed, { persist, origin });
+    return this._changed(changed, { persist, publish, origin });
   }
 
-  _changed(records, { persist, origin }) {
+  // publish: an outbox token if the change should be sent to other devices.
+  _changed(records, { persist, publish, origin }) {
     const ids = new Set(records.map((r) => r.id));
     if (!records.length) return ids;
     if (persist) {
-      this._writes = this._writes
-        .then(() => this.backend.putRecords(records))
-        .catch((err) => { for (const fn of this.errorListeners) fn(err); });
+      this._lastWrite = this._writes.then(() => this.backend.putRecords(records, { publish }));
+      this._writes = this._lastWrite.catch((err) => { for (const fn of this.errorListeners) fn(err); });
       this.channel?.postMessage({ records });
     }
     for (const fn of [...this.listeners]) fn({ ids, origin });

@@ -7,3 +7,5 @@ export { keyBetween, compareOrder, isOrderKey } from './order.js';
 export { mergeRecord, isRecord } from './record.js';
 export { localDate, toJsDate, addDays, dueBucket, isDate } from './dates.js';
 export { newId } from './ids.js';
+export { importMsTodo, summarizeMsTodoDump, isMsTodoDump, MSTODO_DUMP_SNIPPET } from './import/mstodo.js';
+export { htmlToText } from './import/html.js';

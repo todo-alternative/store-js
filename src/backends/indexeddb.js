@@ -4,6 +4,7 @@ import { mergeRecord } from '../record.js';
 
 const RECORDS = 'records';
 const META = 'meta';
+const OUTBOX = 'outbox'; // record id -> token
 
 const request = (req) => new Promise((resolve, reject) => {
   req.onsuccess = () => resolve(req.result);
@@ -18,11 +19,13 @@ const done = (tx) => new Promise((resolve, reject) => {
 
 export class IndexedDBBackend {
   static async open(name = 'todo-alternative') {
-    const req = indexedDB.open(name, 1);
+    // Version 2 added the outbox.
+    const req = indexedDB.open(name, 2);
     req.onupgradeneeded = () => {
       const db = req.result;
       if (!db.objectStoreNames.contains(RECORDS)) db.createObjectStore(RECORDS, { keyPath: 'id' });
       if (!db.objectStoreNames.contains(META)) db.createObjectStore(META);
+      if (!db.objectStoreNames.contains(OUTBOX)) db.createObjectStore(OUTBOX);
     };
     const db = await request(req);
     // Let a newer version of the app (in another tab) upgrade the database.
@@ -38,13 +41,41 @@ export class IndexedDBBackend {
     return request(this.db.transaction(RECORDS).objectStore(RECORDS).getAll());
   }
 
-  putRecords(records) {
-    const tx = this.db.transaction(RECORDS, 'readwrite');
+  putRecords(records, { publish = null } = {}) {
+    const tx = this.db.transaction([RECORDS, OUTBOX], 'readwrite');
     const store = tx.objectStore(RECORDS);
+    const outbox = tx.objectStore(OUTBOX);
     for (const r of records) {
       const get = store.get(r.id);
       get.onsuccess = () => store.put(mergeRecord(get.result, r));
+      if (publish) outbox.put(publish, r.id);
     }
+    return done(tx);
+  }
+
+  async readOutbox() {
+    const tx = this.db.transaction([RECORDS, OUTBOX]);
+    const outbox = tx.objectStore(OUTBOX);
+    const [ids, tokens] = await Promise.all([request(outbox.getAllKeys()), request(outbox.getAll())]);
+    const records = await Promise.all(ids.map((id) => request(tx.objectStore(RECORDS).get(id))));
+    return { entries: ids.map((id, i) => ({ id, token: tokens[i] })), records: records.filter(Boolean) };
+  }
+
+  clearOutbox(entries) {
+    const tx = this.db.transaction(OUTBOX, 'readwrite');
+    const outbox = tx.objectStore(OUTBOX);
+    for (const { id, token } of entries) {
+      const get = outbox.get(id);
+      get.onsuccess = () => { if (get.result === token) outbox.delete(id); };
+    }
+    return done(tx);
+  }
+
+  publishAll(token) {
+    const tx = this.db.transaction([RECORDS, OUTBOX], 'readwrite');
+    const outbox = tx.objectStore(OUTBOX);
+    const keys = tx.objectStore(RECORDS).getAllKeys();
+    keys.onsuccess = () => { for (const id of keys.result) outbox.put(token, id); };
     return done(tx);
   }
 
