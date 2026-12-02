@@ -1,5 +1,5 @@
 {
-  "about": "Reading the model (formats.md section 5.2 to 5.4). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query. Views for ids that are not visible lists are included: they are empty.",
+  "about": "Reading the model (formats.md section 5.2 to 5.4). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order. Views for ids that are not visible lists are included: they are empty.",
   "now": 1796137200000,
   "today": "2026-12-01",
   "records": [
@@ -524,6 +524,40 @@
       }
     },
     {
+      "id": "t18",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Added two days ago",
+        "myDay": "2026-11-29",
+        "order": "V2",
+        "createdAt": 1795964400000
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t19",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Added eight days ago",
+        "order": "V3",
+        "createdAt": 1795446000000
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
       "id": "s1",
       "type": "step",
       "f": {
@@ -748,6 +782,34 @@
       "createdAt": 0,
       "steps": []
     },
+    "t18": {
+      "id": "t18",
+      "listId": "inbox",
+      "title": "Added two days ago",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "dueDate": null,
+      "order": "V2",
+      "createdAt": 1795964400000,
+      "steps": []
+    },
+    "t19": {
+      "id": "t19",
+      "listId": "inbox",
+      "title": "Added eight days ago",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "dueDate": null,
+      "order": "V3",
+      "createdAt": 1795446000000,
+      "steps": []
+    },
     "t09": {
       "id": "t09",
       "listId": "inbox",
@@ -909,6 +971,8 @@
         "t02",
         "t01",
         "t14",
+        "t18",
+        "t19",
         "t09"
       ],
       "completed": [
@@ -955,7 +1019,7 @@
     "myday": 2,
     "important": 4,
     "planned": 5,
-    "inbox": 4,
+    "inbox": 6,
     "L0": 0,
     "L1": 1,
     "L4": 0,
@@ -1017,5 +1081,31 @@
       "open": [],
       "completed": []
     }
-  }
+  },
+  "suggestions": [
+    {
+      "group": "yesterday",
+      "tasks": [
+        "t05"
+      ]
+    },
+    {
+      "group": "today",
+      "tasks": [
+        "t13"
+      ]
+    },
+    {
+      "group": "upcoming",
+      "tasks": [
+        "t09"
+      ]
+    },
+    {
+      "group": "recent",
+      "tasks": [
+        "t18"
+      ]
+    }
+  ]
 }

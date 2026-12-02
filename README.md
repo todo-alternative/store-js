@@ -18,6 +18,7 @@ store.setImportant(id, true);
 store.tasksIn('myday');   // { open: [...], completed: [...] }
 store.tasksIn(INBOX);     // the built-in Tasks list
 store.counts();           // open tasks per view, for badges
+store.suggestions();      // [{ group: 'yesterday', tasks: [...] }, ...] to add to My Day
 store.subscribe(({ ids, origin }) => { /* redraw */ });
 ```
 
@@ -27,7 +28,7 @@ With no `backend`, data is kept in memory only, which is what the tests use.
 
 | File | |
 | --- | --- |
-| `src/todo.js` | `TodoStore`: the task manager's model and its views (My Day, Important, Planned, lists, search), and backup export/import. Start here. |
+| `src/todo.js` | `TodoStore`: the task manager's model and its views (My Day and its suggestions, Important, Planned, lists, search), and backup export/import. Start here. |
 | `src/replica.js` | `Replica`: holds records, stamps writes, merges records from elsewhere, notifies listeners, and keeps an outbox of local changes for a sync mechanism to send. Knows nothing about tasks. |
 | `src/record.js` | The record format and the merge rule. |
 | `src/hlc.js` | The clock that stamps writes. |

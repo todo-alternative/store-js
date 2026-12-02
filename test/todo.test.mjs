@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { TodoStore, INBOX, MemoryBackend, addDays, localDate, dueBucket, isDate } from '../src/index.js';
+import { TodoStore, INBOX, SUGGESTION_GROUPS, MemoryBackend, addDays, localDate, dueBucket, isDate } from '../src/index.js';
 
 const DAY = 86_400_000;
 
@@ -119,6 +119,51 @@ test('My Day empties itself the next day', async () => {
   assert.deepEqual(store.tasksIn('myday'), { open: [], completed: [] });
   assert.equal(store.getTask(a).myDay, false);
   assert.equal(store.tasksIn(INBOX).open.length, 1, 'the task itself is still in its list');
+});
+
+test('My Day suggestions: yesterday, due dates, then recently added', async () => {
+  const { store, clock } = await makeStore();
+  const groups = () => store.suggestions().map(({ group, tasks }) => [group, titles(tasks)]);
+  const today = store.today();
+
+  store.addTask({ title: 'old, no date' });
+  clock.t += 10 * DAY;
+  const day0 = store.today();
+  store.addTask({ title: 'left in My Day', myDay: true });
+  store.addTask({ title: 'left in My Day, due long ago', myDay: true, dueDate: today });
+  const done = store.addTask({ title: 'finished in My Day', myDay: true });
+  store.setCompleted(done, true);
+  const removed = store.addTask({ title: 'taken out of My Day', myDay: true });
+  store.setMyDay(removed, false);
+  store.addTask({ title: 'due later', dueDate: addDays(day0, 5) });
+  store.addTask({ title: 'due sooner', dueDate: addDays(day0, 3) });
+  store.addTask({ title: 'due tomorrow', dueDate: addDays(day0, 2) });
+  store.addTask({ title: 'due day 0', dueDate: day0 });
+  store.addTask({ title: 'new' });
+
+  clock.t += DAY;
+  const day1 = store.today();
+  store.addTask({ title: 'already in My Day', myDay: true, dueDate: day1 });
+  assert.deepEqual(groups(), [
+    ['yesterday', ['left in My Day, due long ago', 'left in My Day']],
+    ['overdue', ['due day 0']],
+    ['upcoming', ['due tomorrow', 'due sooner', 'due later']],
+    ['recent', ['new', 'taken out of My Day']],
+  ]);
+
+  const due = store.tasksIn(INBOX).open.find((t) => t.title === 'due tomorrow');
+  store.updateTask(due.id, { dueDate: day1 });
+  assert.deepEqual(groups()[2], ['today', ['due tomorrow']]);
+
+  // Adding a suggestion to My Day takes it out of the suggestions.
+  const left = store.suggestions()[0].tasks[0];
+  store.setMyDay(left.id, true);
+  assert.deepEqual(groups()[0], ['yesterday', ['left in My Day']]);
+
+  // Over a week on, yesterday's My Day was empty and nothing is recent.
+  clock.t += 8 * DAY;
+  assert.deepEqual(groups().map(([g]) => g), ['overdue']);
+  assert.deepEqual(SUGGESTION_GROUPS, ['yesterday', 'overdue', 'today', 'upcoming', 'recent']);
 });
 
 test('Important and Planned show open tasks only', async () => {

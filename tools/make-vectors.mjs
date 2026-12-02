@@ -310,6 +310,8 @@ async function model() {
     rec('t15', 'task', { listId: 'L1', title: 'ÉCLAIRS', note: '', completedAt: 6000, order: 'V1', createdAt: 1600 }),
     rec('t16', 'task', { listId: 'L5', title: 'In L5, whose deleted is the string "false"', order: 'V', createdAt: 1 }),
     rec('t17', 'task', { listId: 'L2', title: 'Completed, same time as another', completedAt: 6000, order: 'U', createdAt: 1 }),
+    rec('t18', 'task', { listId: INBOX, title: 'Added two days ago', myDay: '2026-11-29', order: 'V2', createdAt: now - 2 * 86_400_000 }),
+    rec('t19', 'task', { listId: INBOX, title: 'Added eight days ago', order: 'V3', createdAt: now - 8 * 86_400_000 }),
     rec('s1', 'step', { taskId: 't01', title: 'Second step', completed: false, order: 'W', createdAt: 1, deleted: false }),
     rec('s2', 'step', { taskId: 't01', title: 'First step: eclairs', completed: 'yes', order: 'V', createdAt: 2, deleted: false }),
     rec('s3', 'step', { taskId: 't01', title: 'Deleted step', completed: false, order: 'U', createdAt: 3, deleted: true }),
@@ -329,12 +331,13 @@ async function model() {
     const res = store.search(q);
     search[q] = { open: ids(res.open), completed: ids(res.completed) };
   }
+  const suggestions = store.suggestions().map(({ group, tasks }) => ({ group, tasks: ids(tasks) }));
   const tasks = {};
   for (const t of [...store.tasksIn(INBOX).open, ...store.tasksIn(INBOX).completed, ...store.tasksIn('L1').open, ...store.tasksIn('L1').completed, ...store.tasksIn('L2').open, ...store.tasksIn('L2').completed]) {
     tasks[t.id] = { ...t, steps: t.steps };
   }
   return {
-    about: 'Reading the model (formats.md section 5.2 to 5.4). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query. Views for ids that are not visible lists are included: they are empty.',
+    about: 'Reading the model (formats.md section 5.2 to 5.4). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order. Views for ids that are not visible lists are included: they are empty.',
     now,
     today,
     records: r,
@@ -343,6 +346,7 @@ async function model() {
     views,
     counts: store.counts(),
     search,
+    suggestions,
   };
 }
 
