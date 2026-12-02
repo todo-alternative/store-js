@@ -1,0 +1,178 @@
+{
+  "about": "Calendar dates (formats.md section 5.1). `valid`: whether each value is a valid date. `addDays`: date plus days. `dueBucket`: how Planned groups a due date relative to today (\"overdue\" is shown as Earlier). `localDate`: the date at an instant, in UTC (ports should test this with their time zone set to UTC).",
+  "valid": [
+    {
+      "date": "2026-12-01",
+      "valid": true
+    },
+    {
+      "date": "2024-02-29",
+      "valid": true
+    },
+    {
+      "date": "2025-02-29",
+      "valid": false
+    },
+    {
+      "date": "2026-02-30",
+      "valid": false
+    },
+    {
+      "date": "2026-04-31",
+      "valid": false
+    },
+    {
+      "date": "2026-13-01",
+      "valid": false
+    },
+    {
+      "date": "2026-00-10",
+      "valid": false
+    },
+    {
+      "date": "2026-01-00",
+      "valid": false
+    },
+    {
+      "date": "2026-1-01",
+      "valid": false
+    },
+    {
+      "date": "26-01-01",
+      "valid": false
+    },
+    {
+      "date": "2026-01-01T00:00",
+      "valid": false
+    },
+    {
+      "date": " 2026-01-01",
+      "valid": false
+    },
+    {
+      "date": "0001-01-01",
+      "valid": true
+    },
+    {
+      "date": "9999-12-31",
+      "valid": true
+    },
+    {
+      "date": "2100-02-29",
+      "valid": false
+    },
+    {
+      "date": "2000-02-29",
+      "valid": true
+    },
+    {
+      "date": "",
+      "valid": false
+    },
+    {
+      "date": null,
+      "valid": false
+    },
+    {
+      "date": 20261201,
+      "valid": false
+    }
+  ],
+  "addDays": [
+    {
+      "date": "2026-12-01",
+      "days": 1,
+      "result": "2026-12-02"
+    },
+    {
+      "date": "2026-12-31",
+      "days": 1,
+      "result": "2027-01-01"
+    },
+    {
+      "date": "2026-03-01",
+      "days": -1,
+      "result": "2026-02-28"
+    },
+    {
+      "date": "2024-02-28",
+      "days": 1,
+      "result": "2024-02-29"
+    },
+    {
+      "date": "2025-02-28",
+      "days": 1,
+      "result": "2025-03-01"
+    },
+    {
+      "date": "2026-03-28",
+      "days": 2,
+      "result": "2026-03-30"
+    },
+    {
+      "date": "2026-10-24",
+      "days": 2,
+      "result": "2026-10-26"
+    },
+    {
+      "date": "2026-01-01",
+      "days": 365,
+      "result": "2027-01-01"
+    },
+    {
+      "date": "2026-01-15",
+      "days": -30,
+      "result": "2025-12-16"
+    }
+  ],
+  "dueBucket": [
+    {
+      "dueDate": "2026-11-30",
+      "today": "2026-12-01",
+      "bucket": "overdue"
+    },
+    {
+      "dueDate": "2025-12-01",
+      "today": "2026-12-01",
+      "bucket": "overdue"
+    },
+    {
+      "dueDate": "2026-12-01",
+      "today": "2026-12-01",
+      "bucket": "today"
+    },
+    {
+      "dueDate": "2026-12-02",
+      "today": "2026-12-01",
+      "bucket": "tomorrow"
+    },
+    {
+      "dueDate": "2026-12-03",
+      "today": "2026-12-01",
+      "bucket": "later"
+    },
+    {
+      "dueDate": "2027-01-01",
+      "today": "2026-12-01",
+      "bucket": "later"
+    }
+  ],
+  "localDate": [
+    {
+      "ms": 0,
+      "date": "1970-01-01"
+    },
+    {
+      "ms": 1764547200000,
+      "date": "2025-12-01"
+    },
+    {
+      "ms": 1764633599999,
+      "date": "2025-12-01"
+    },
+    {
+      "ms": 1796169599999,
+      "date": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,2147 @@
+{
+  "about": "Writes (formats.md section 5.5). Each scenario opens an empty store whose clock has node id \"testnode\", merges `initial`, then runs `steps`: TodoStore method `op` with `args`, at wall-clock time `now` (ms). Where a step creates something, `returns` is its id: supply these ids, in order, from the id generator. `changed` is every record that changed (as it is afterwards), sorted by id; `final` is every record at the end. Dates are in UTC.",
+  "scenarios": [
+    {
+      "about": "Lists: create, rename (including to the same name, and to blank), reorder, delete",
+      "node": "testnode",
+      "initial": [],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "createList",
+          "args": [
+            "  Groceries  "
+          ],
+          "returns": "e0d09bce-12c5-4dff-bbd8-e1b398b30fe4",
+          "changed": [
+            {
+              "id": "e0d09bce-12c5-4dff-bbd8-e1b398b30fe4",
+              "type": "list",
+              "f": {
+                "name": "Groceries",
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115720000,
+          "op": "createList",
+          "args": [
+            ""
+          ],
+          "returns": "77ab4b2f-55e1-4338-bd4a-f0f05e270493",
+          "changed": [
+            {
+              "id": "77ab4b2f-55e1-4338-bd4a-f0f05e270493",
+              "type": "list",
+              "f": {
+                "name": "Untitled list",
+                "order": "W",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115780000,
+          "op": "createList",
+          "args": [
+            "Work"
+          ],
+          "returns": "957e1f2c-794f-4a00-a70f-d08c69a250ba",
+          "changed": [
+            {
+              "id": "957e1f2c-794f-4a00-a70f-d08c69a250ba",
+              "type": "list",
+              "f": {
+                "name": "Work",
+                "order": "X",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115840000,
+          "op": "renameList",
+          "args": [
+            "77ab4b2f-55e1-4338-bd4a-f0f05e270493",
+            "Home"
+          ],
+          "changed": [
+            {
+              "id": "77ab4b2f-55e1-4338-bd4a-f0f05e270493",
+              "type": "list",
+              "f": {
+                "name": "Home",
+                "order": "W",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gzvuo-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115900000,
+          "op": "renameList",
+          "args": [
+            "77ab4b2f-55e1-4338-bd4a-f0f05e270493",
+            " Home "
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796115960000,
+          "op": "renameList",
+          "args": [
+            "77ab4b2f-55e1-4338-bd4a-f0f05e270493",
+            "   "
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116020000,
+          "op": "moveList",
+          "args": [
+            "957e1f2c-794f-4a00-a70f-d08c69a250ba",
+            {
+              "before": "e0d09bce-12c5-4dff-bbd8-e1b398b30fe4"
+            }
+          ],
+          "changed": [
+            {
+              "id": "957e1f2c-794f-4a00-a70f-d08c69a250ba",
+              "type": "list",
+              "f": {
+                "name": "Work",
+                "order": "U",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gylk0-000-testnode",
+                "order": "0mx4h3qqo-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116080000,
+          "op": "moveList",
+          "args": [
+            "957e1f2c-794f-4a00-a70f-d08c69a250ba",
+            {
+              "before": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "957e1f2c-794f-4a00-a70f-d08c69a250ba",
+              "type": "list",
+              "f": {
+                "name": "Work",
+                "order": "X",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gylk0-000-testnode",
+                "order": "0mx4h511c-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116140000,
+          "op": "moveList",
+          "args": [
+            "e0d09bce-12c5-4dff-bbd8-e1b398b30fe4",
+            {
+              "before": "957e1f2c-794f-4a00-a70f-d08c69a250ba"
+            }
+          ],
+          "changed": [
+            {
+              "id": "e0d09bce-12c5-4dff-bbd8-e1b398b30fe4",
+              "type": "list",
+              "f": {
+                "name": "Groceries",
+                "order": "WV",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gw0yo-000-testnode",
+                "order": "0mx4h6bc0-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116200000,
+          "op": "deleteList",
+          "args": [
+            "77ab4b2f-55e1-4338-bd4a-f0f05e270493"
+          ],
+          "changed": [
+            {
+              "id": "77ab4b2f-55e1-4338-bd4a-f0f05e270493",
+              "type": "list",
+              "f": {
+                "name": "Home",
+                "order": "W",
+                "createdAt": 1796115720000,
+                "deleted": true
+              },
+              "s": {
+                "name": "0mx4gzvuo-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4h7lmo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116260000,
+          "op": "renameList",
+          "args": [
+            "77ab4b2f-55e1-4338-bd4a-f0f05e270493",
+            "Gone"
+          ],
+          "changed": []
+        }
+      ],
+      "final": [
+        {
+          "id": "77ab4b2f-55e1-4338-bd4a-f0f05e270493",
+          "type": "list",
+          "f": {
+            "name": "Home",
+            "order": "W",
+            "createdAt": 1796115720000,
+            "deleted": true
+          },
+          "s": {
+            "name": "0mx4gzvuo-000-testnode",
+            "order": "0mx4gxb9c-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4h7lmo-000-testnode"
+          }
+        },
+        {
+          "id": "957e1f2c-794f-4a00-a70f-d08c69a250ba",
+          "type": "list",
+          "f": {
+            "name": "Work",
+            "order": "X",
+            "createdAt": 1796115780000,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mx4gylk0-000-testnode",
+            "order": "0mx4h511c-000-testnode",
+            "createdAt": "0mx4gylk0-000-testnode",
+            "deleted": "0mx4gylk0-000-testnode"
+          }
+        },
+        {
+          "id": "e0d09bce-12c5-4dff-bbd8-e1b398b30fe4",
+          "type": "list",
+          "f": {
+            "name": "Groceries",
+            "order": "WV",
+            "createdAt": 1796115660000,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mx4gw0yo-000-testnode",
+            "order": "0mx4h6bc0-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Tasks: create in a list and in views, edit, complete, star, My Day, move between lists, delete",
+      "node": "testnode",
+      "initial": [],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "createList",
+          "args": [
+            "Groceries"
+          ],
+          "returns": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+          "changed": [
+            {
+              "id": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+              "type": "list",
+              "f": {
+                "name": "Groceries",
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115720000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": " Milk "
+            }
+          ],
+          "returns": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+          "changed": [
+            {
+              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Milk",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "note": "0mx4gxb9c-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115780000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "Bread",
+              "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7"
+            }
+          ],
+          "returns": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+          "changed": [
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "task",
+              "f": {
+                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "title": "Bread",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "note": "0mx4gylk0-000-testnode",
+                "important": "0mx4gylk0-000-testnode",
+                "completedAt": "0mx4gylk0-000-testnode",
+                "myDay": "0mx4gylk0-000-testnode",
+                "dueDate": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115840000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "Eggs",
+              "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+              "important": true,
+              "myDay": true,
+              "dueDate": "2026-12-03",
+              "note": "free range"
+            }
+          ],
+          "returns": "9de616b9-acba-43df-b8d3-421515f24d23",
+          "changed": [
+            {
+              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "type": "task",
+              "f": {
+                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "title": "Eggs",
+                "note": "free range",
+                "important": true,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "dueDate": "2026-12-03",
+                "order": "U",
+                "createdAt": 1796115840000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gzvuo-000-testnode",
+                "title": "0mx4gzvuo-000-testnode",
+                "note": "0mx4gzvuo-000-testnode",
+                "important": "0mx4gzvuo-000-testnode",
+                "completedAt": "0mx4gzvuo-000-testnode",
+                "myDay": "0mx4gzvuo-000-testnode",
+                "dueDate": "0mx4gzvuo-000-testnode",
+                "order": "0mx4gzvuo-000-testnode",
+                "createdAt": "0mx4gzvuo-000-testnode",
+                "deleted": "0mx4gzvuo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115900000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "   "
+            }
+          ],
+          "returns": null,
+          "changed": []
+        },
+        {
+          "now": 1796115960000,
+          "op": "updateTask",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            {
+              "title": "Oat milk",
+              "note": "two cartons"
+            }
+          ],
+          "changed": [
+            {
+              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Oat milk",
+                "note": "two cartons",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4h2gg0-000-testnode",
+                "note": "0mx4h2gg0-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116020000,
+          "op": "updateTask",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            {
+              "title": "Oat milk",
+              "note": "two cartons"
+            }
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116080000,
+          "op": "updateTask",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            {
+              "title": "  "
+            }
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116140000,
+          "op": "updateTask",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            {
+              "dueDate": "2026-12-02"
+            }
+          ],
+          "changed": [
+            {
+              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Oat milk",
+                "note": "two cartons",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": "2026-12-02",
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4h2gg0-000-testnode",
+                "note": "0mx4h2gg0-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4h6bc0-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116200000,
+          "op": "updateTask",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            {
+              "dueDate": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Oat milk",
+                "note": "two cartons",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4h2gg0-000-testnode",
+                "note": "0mx4h2gg0-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4h7lmo-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116260000,
+          "op": "updateTask",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            {
+              "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7"
+            }
+          ],
+          "changed": [
+            {
+              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "type": "task",
+              "f": {
+                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "title": "Oat milk",
+                "note": "two cartons",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "T",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4h8vxc-000-testnode",
+                "title": "0mx4h2gg0-000-testnode",
+                "note": "0mx4h2gg0-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4h7lmo-000-testnode",
+                "order": "0mx4h8vxc-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116320000,
+          "op": "updateTask",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            {
+              "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7"
+            }
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116380000,
+          "op": "setCompleted",
+          "args": [
+            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            true
+          ],
+          "changed": [
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "task",
+              "f": {
+                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "title": "Bread",
+                "note": "",
+                "important": false,
+                "completedAt": 1796116380000,
+                "myDay": null,
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "note": "0mx4gylk0-000-testnode",
+                "important": "0mx4gylk0-000-testnode",
+                "completedAt": "0mx4hbgio-000-testnode",
+                "myDay": "0mx4gylk0-000-testnode",
+                "dueDate": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116440000,
+          "op": "setCompleted",
+          "args": [
+            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            true
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116500000,
+          "op": "setImportant",
+          "args": [
+            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            true
+          ],
+          "changed": [
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "task",
+              "f": {
+                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "title": "Bread",
+                "note": "",
+                "important": true,
+                "completedAt": 1796116380000,
+                "myDay": null,
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "note": "0mx4gylk0-000-testnode",
+                "important": "0mx4he140-000-testnode",
+                "completedAt": "0mx4hbgio-000-testnode",
+                "myDay": "0mx4gylk0-000-testnode",
+                "dueDate": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116560000,
+          "op": "setMyDay",
+          "args": [
+            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            true
+          ],
+          "changed": [
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "task",
+              "f": {
+                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "title": "Bread",
+                "note": "",
+                "important": true,
+                "completedAt": 1796116380000,
+                "myDay": "2026-12-01",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "note": "0mx4gylk0-000-testnode",
+                "important": "0mx4he140-000-testnode",
+                "completedAt": "0mx4hbgio-000-testnode",
+                "myDay": "0mx4hfbeo-000-testnode",
+                "dueDate": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116620000,
+          "op": "setMyDay",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23",
+            false
+          ],
+          "changed": [
+            {
+              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "type": "task",
+              "f": {
+                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "title": "Eggs",
+                "note": "free range",
+                "important": true,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": "2026-12-03",
+                "order": "U",
+                "createdAt": 1796115840000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gzvuo-000-testnode",
+                "title": "0mx4gzvuo-000-testnode",
+                "note": "0mx4gzvuo-000-testnode",
+                "important": "0mx4gzvuo-000-testnode",
+                "completedAt": "0mx4gzvuo-000-testnode",
+                "myDay": "0mx4hglpc-000-testnode",
+                "dueDate": "0mx4gzvuo-000-testnode",
+                "order": "0mx4gzvuo-000-testnode",
+                "createdAt": "0mx4gzvuo-000-testnode",
+                "deleted": "0mx4gzvuo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116680000,
+          "op": "setCompleted",
+          "args": [
+            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            false
+          ],
+          "changed": [
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "task",
+              "f": {
+                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "title": "Bread",
+                "note": "",
+                "important": true,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "note": "0mx4gylk0-000-testnode",
+                "important": "0mx4he140-000-testnode",
+                "completedAt": "0mx4hhw00-000-testnode",
+                "myDay": "0mx4hfbeo-000-testnode",
+                "dueDate": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116740000,
+          "op": "deleteTask",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23"
+          ],
+          "changed": [
+            {
+              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "type": "task",
+              "f": {
+                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "title": "Eggs",
+                "note": "free range",
+                "important": true,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": "2026-12-03",
+                "order": "U",
+                "createdAt": 1796115840000,
+                "deleted": true
+              },
+              "s": {
+                "listId": "0mx4gzvuo-000-testnode",
+                "title": "0mx4gzvuo-000-testnode",
+                "note": "0mx4gzvuo-000-testnode",
+                "important": "0mx4gzvuo-000-testnode",
+                "completedAt": "0mx4gzvuo-000-testnode",
+                "myDay": "0mx4hglpc-000-testnode",
+                "dueDate": "0mx4gzvuo-000-testnode",
+                "order": "0mx4gzvuo-000-testnode",
+                "createdAt": "0mx4gzvuo-000-testnode",
+                "deleted": "0mx4hj6ao-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116800000,
+          "op": "setImportant",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23",
+            false
+          ],
+          "changed": []
+        }
+      ],
+      "final": [
+        {
+          "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+          "type": "task",
+          "f": {
+            "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+            "title": "Oat milk",
+            "note": "two cartons",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "T",
+            "createdAt": 1796115720000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4h8vxc-000-testnode",
+            "title": "0mx4h2gg0-000-testnode",
+            "note": "0mx4h2gg0-000-testnode",
+            "important": "0mx4gxb9c-000-testnode",
+            "completedAt": "0mx4gxb9c-000-testnode",
+            "myDay": "0mx4gxb9c-000-testnode",
+            "dueDate": "0mx4h7lmo-000-testnode",
+            "order": "0mx4h8vxc-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4gxb9c-000-testnode"
+          }
+        },
+        {
+          "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+          "type": "task",
+          "f": {
+            "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+            "title": "Bread",
+            "note": "",
+            "important": true,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 1796115780000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gylk0-000-testnode",
+            "title": "0mx4gylk0-000-testnode",
+            "note": "0mx4gylk0-000-testnode",
+            "important": "0mx4he140-000-testnode",
+            "completedAt": "0mx4hhw00-000-testnode",
+            "myDay": "0mx4hfbeo-000-testnode",
+            "dueDate": "0mx4gylk0-000-testnode",
+            "order": "0mx4gylk0-000-testnode",
+            "createdAt": "0mx4gylk0-000-testnode",
+            "deleted": "0mx4gylk0-000-testnode"
+          }
+        },
+        {
+          "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+          "type": "task",
+          "f": {
+            "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+            "title": "Eggs",
+            "note": "free range",
+            "important": true,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": "2026-12-03",
+            "order": "U",
+            "createdAt": 1796115840000,
+            "deleted": true
+          },
+          "s": {
+            "listId": "0mx4gzvuo-000-testnode",
+            "title": "0mx4gzvuo-000-testnode",
+            "note": "0mx4gzvuo-000-testnode",
+            "important": "0mx4gzvuo-000-testnode",
+            "completedAt": "0mx4gzvuo-000-testnode",
+            "myDay": "0mx4hglpc-000-testnode",
+            "dueDate": "0mx4gzvuo-000-testnode",
+            "order": "0mx4gzvuo-000-testnode",
+            "createdAt": "0mx4gzvuo-000-testnode",
+            "deleted": "0mx4hj6ao-000-testnode"
+          }
+        },
+        {
+          "id": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+          "type": "list",
+          "f": {
+            "name": "Groceries",
+            "order": "V",
+            "createdAt": 1796115660000,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mx4gw0yo-000-testnode",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Task order: new tasks go to the top of the open tasks; moving within a list",
+      "node": "testnode",
+      "initial": [],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "one"
+            }
+          ],
+          "returns": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+          "changed": [
+            {
+              "id": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "one",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4gw0yo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115720000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "two"
+            }
+          ],
+          "returns": "778188e0-0340-4b44-92f5-d17dbcaafb35",
+          "changed": [
+            {
+              "id": "778188e0-0340-4b44-92f5-d17dbcaafb35",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "two",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "U",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "note": "0mx4gxb9c-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115780000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "three"
+            }
+          ],
+          "returns": "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+          "changed": [
+            {
+              "id": "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "three",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "T",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "note": "0mx4gylk0-000-testnode",
+                "important": "0mx4gylk0-000-testnode",
+                "completedAt": "0mx4gylk0-000-testnode",
+                "myDay": "0mx4gylk0-000-testnode",
+                "dueDate": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115840000,
+          "op": "moveTask",
+          "args": [
+            "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+            {
+              "before": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "three",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "W",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "note": "0mx4gylk0-000-testnode",
+                "important": "0mx4gylk0-000-testnode",
+                "completedAt": "0mx4gylk0-000-testnode",
+                "myDay": "0mx4gylk0-000-testnode",
+                "dueDate": "0mx4gylk0-000-testnode",
+                "order": "0mx4gzvuo-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115900000,
+          "op": "moveTask",
+          "args": [
+            "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+            {
+              "before": "778188e0-0340-4b44-92f5-d17dbcaafb35"
+            }
+          ],
+          "changed": [
+            {
+              "id": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "one",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "T",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4gw0yo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "order": "0mx4h165c-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115960000,
+          "op": "moveTask",
+          "args": [
+            "778188e0-0340-4b44-92f5-d17dbcaafb35",
+            {
+              "before": "778188e0-0340-4b44-92f5-d17dbcaafb35"
+            }
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116020000,
+          "op": "setCompleted",
+          "args": [
+            "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+            true
+          ],
+          "changed": [
+            {
+              "id": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "one",
+                "note": "",
+                "important": false,
+                "completedAt": 1796116020000,
+                "myDay": null,
+                "dueDate": null,
+                "order": "T",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4h3qqo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "order": "0mx4h165c-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116080000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "four"
+            }
+          ],
+          "returns": "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+          "changed": [
+            {
+              "id": "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "four",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "T",
+                "createdAt": 1796116080000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4h511c-000-testnode",
+                "title": "0mx4h511c-000-testnode",
+                "note": "0mx4h511c-000-testnode",
+                "important": "0mx4h511c-000-testnode",
+                "completedAt": "0mx4h511c-000-testnode",
+                "myDay": "0mx4h511c-000-testnode",
+                "dueDate": "0mx4h511c-000-testnode",
+                "order": "0mx4h511c-000-testnode",
+                "createdAt": "0mx4h511c-000-testnode",
+                "deleted": "0mx4h511c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116140000,
+          "op": "moveTask",
+          "args": [
+            "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+            {
+              "before": "no such task"
+            }
+          ],
+          "changed": [
+            {
+              "id": "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "four",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "X",
+                "createdAt": 1796116080000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4h511c-000-testnode",
+                "title": "0mx4h511c-000-testnode",
+                "note": "0mx4h511c-000-testnode",
+                "important": "0mx4h511c-000-testnode",
+                "completedAt": "0mx4h511c-000-testnode",
+                "myDay": "0mx4h511c-000-testnode",
+                "dueDate": "0mx4h511c-000-testnode",
+                "order": "0mx4h6bc0-000-testnode",
+                "createdAt": "0mx4h511c-000-testnode",
+                "deleted": "0mx4h511c-000-testnode"
+              }
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "id": "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "four",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "X",
+            "createdAt": 1796116080000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4h511c-000-testnode",
+            "title": "0mx4h511c-000-testnode",
+            "note": "0mx4h511c-000-testnode",
+            "important": "0mx4h511c-000-testnode",
+            "completedAt": "0mx4h511c-000-testnode",
+            "myDay": "0mx4h511c-000-testnode",
+            "dueDate": "0mx4h511c-000-testnode",
+            "order": "0mx4h6bc0-000-testnode",
+            "createdAt": "0mx4h511c-000-testnode",
+            "deleted": "0mx4h511c-000-testnode"
+          }
+        },
+        {
+          "id": "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "three",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "W",
+            "createdAt": 1796115780000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gylk0-000-testnode",
+            "title": "0mx4gylk0-000-testnode",
+            "note": "0mx4gylk0-000-testnode",
+            "important": "0mx4gylk0-000-testnode",
+            "completedAt": "0mx4gylk0-000-testnode",
+            "myDay": "0mx4gylk0-000-testnode",
+            "dueDate": "0mx4gylk0-000-testnode",
+            "order": "0mx4gzvuo-000-testnode",
+            "createdAt": "0mx4gylk0-000-testnode",
+            "deleted": "0mx4gylk0-000-testnode"
+          }
+        },
+        {
+          "id": "778188e0-0340-4b44-92f5-d17dbcaafb35",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "two",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "U",
+            "createdAt": 1796115720000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gxb9c-000-testnode",
+            "title": "0mx4gxb9c-000-testnode",
+            "note": "0mx4gxb9c-000-testnode",
+            "important": "0mx4gxb9c-000-testnode",
+            "completedAt": "0mx4gxb9c-000-testnode",
+            "myDay": "0mx4gxb9c-000-testnode",
+            "dueDate": "0mx4gxb9c-000-testnode",
+            "order": "0mx4gxb9c-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4gxb9c-000-testnode"
+          }
+        },
+        {
+          "id": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "one",
+            "note": "",
+            "important": false,
+            "completedAt": 1796116020000,
+            "myDay": null,
+            "dueDate": null,
+            "order": "T",
+            "createdAt": 1796115660000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gw0yo-000-testnode",
+            "title": "0mx4gw0yo-000-testnode",
+            "note": "0mx4gw0yo-000-testnode",
+            "important": "0mx4gw0yo-000-testnode",
+            "completedAt": "0mx4h3qqo-000-testnode",
+            "myDay": "0mx4gw0yo-000-testnode",
+            "dueDate": "0mx4gw0yo-000-testnode",
+            "order": "0mx4h165c-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Steps: add, edit, complete, reorder, delete",
+      "node": "testnode",
+      "initial": [],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "Trip"
+            }
+          ],
+          "returns": "eca9a3a6-f585-4070-afec-a8b14761291e",
+          "changed": [
+            {
+              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Trip",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4gw0yo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115720000,
+          "op": "addStep",
+          "args": [
+            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            " Book train "
+          ],
+          "returns": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+          "changed": [
+            {
+              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "type": "step",
+              "f": {
+                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "title": "Book train",
+                "completed": false,
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "taskId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "completed": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115780000,
+          "op": "addStep",
+          "args": [
+            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "Pack"
+          ],
+          "returns": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+          "changed": [
+            {
+              "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+              "type": "step",
+              "f": {
+                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "title": "Pack",
+                "completed": false,
+                "order": "W",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "taskId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "completed": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115840000,
+          "op": "addStep",
+          "args": [
+            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "  "
+          ],
+          "returns": null,
+          "changed": []
+        },
+        {
+          "now": 1796115900000,
+          "op": "addStep",
+          "args": [
+            "no such task",
+            "x"
+          ],
+          "returns": null,
+          "changed": []
+        },
+        {
+          "now": 1796115960000,
+          "op": "updateStep",
+          "args": [
+            "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+            {
+              "completed": true
+            }
+          ],
+          "changed": [
+            {
+              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "type": "step",
+              "f": {
+                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "title": "Book train",
+                "completed": true,
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "taskId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "completed": "0mx4h2gg0-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116020000,
+          "op": "updateStep",
+          "args": [
+            "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+            {
+              "title": "Book the train",
+              "completed": true
+            }
+          ],
+          "changed": [
+            {
+              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "type": "step",
+              "f": {
+                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "title": "Book the train",
+                "completed": true,
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "taskId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4h3qqo-000-testnode",
+                "completed": "0mx4h2gg0-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116080000,
+          "op": "moveStep",
+          "args": [
+            "8460be85-f612-4754-b4fa-83cab99d6cd8",
+            {
+              "before": "63d8caa4-5aaf-471e-8664-faed8bfb3dae"
+            }
+          ],
+          "changed": [
+            {
+              "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+              "type": "step",
+              "f": {
+                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "title": "Pack",
+                "completed": false,
+                "order": "U",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "taskId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "completed": "0mx4gylk0-000-testnode",
+                "order": "0mx4h511c-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116140000,
+          "op": "deleteStep",
+          "args": [
+            "63d8caa4-5aaf-471e-8664-faed8bfb3dae"
+          ],
+          "changed": [
+            {
+              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "type": "step",
+              "f": {
+                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "title": "Book the train",
+                "completed": true,
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": true
+              },
+              "s": {
+                "taskId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4h3qqo-000-testnode",
+                "completed": "0mx4h2gg0-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4h6bc0-000-testnode"
+              }
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+          "type": "step",
+          "f": {
+            "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "title": "Book the train",
+            "completed": true,
+            "order": "V",
+            "createdAt": 1796115720000,
+            "deleted": true
+          },
+          "s": {
+            "taskId": "0mx4gxb9c-000-testnode",
+            "title": "0mx4h3qqo-000-testnode",
+            "completed": "0mx4h2gg0-000-testnode",
+            "order": "0mx4gxb9c-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4h6bc0-000-testnode"
+          }
+        },
+        {
+          "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+          "type": "step",
+          "f": {
+            "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "title": "Pack",
+            "completed": false,
+            "order": "U",
+            "createdAt": 1796115780000,
+            "deleted": false
+          },
+          "s": {
+            "taskId": "0mx4gylk0-000-testnode",
+            "title": "0mx4gylk0-000-testnode",
+            "completed": "0mx4gylk0-000-testnode",
+            "order": "0mx4h511c-000-testnode",
+            "createdAt": "0mx4gylk0-000-testnode",
+            "deleted": "0mx4gylk0-000-testnode"
+          }
+        },
+        {
+          "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "Trip",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 1796115660000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gw0yo-000-testnode",
+            "title": "0mx4gw0yo-000-testnode",
+            "note": "0mx4gw0yo-000-testnode",
+            "important": "0mx4gw0yo-000-testnode",
+            "completedAt": "0mx4gw0yo-000-testnode",
+            "myDay": "0mx4gw0yo-000-testnode",
+            "dueDate": "0mx4gw0yo-000-testnode",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Moving between two items that two devices gave the same key renumbers every sibling",
+      "node": "testnode",
+      "initial": [
+        {
+          "id": "a",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "a",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 1,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "b",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "b",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "c",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "c",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "W",
+            "createdAt": 3,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "d",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "d",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "U",
+            "createdAt": 4,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "moveTask",
+          "args": [
+            "c",
+            {
+              "before": "b"
+            }
+          ],
+          "changed": [
+            {
+              "id": "a",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "a",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "W",
+                "createdAt": 1,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mimdudc0-000-aaaaaaaa",
+                "title": "0mimdudc0-000-aaaaaaaa",
+                "note": "0mimdudc0-000-aaaaaaaa",
+                "important": "0mimdudc0-000-aaaaaaaa",
+                "completedAt": "0mimdudc0-000-aaaaaaaa",
+                "myDay": "0mimdudc0-000-aaaaaaaa",
+                "dueDate": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            },
+            {
+              "id": "b",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "b",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "Y",
+                "createdAt": 2,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mimdudc0-000-aaaaaaaa",
+                "title": "0mimdudc0-000-aaaaaaaa",
+                "note": "0mimdudc0-000-aaaaaaaa",
+                "important": "0mimdudc0-000-aaaaaaaa",
+                "completedAt": "0mimdudc0-000-aaaaaaaa",
+                "myDay": "0mimdudc0-000-aaaaaaaa",
+                "dueDate": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            },
+            {
+              "id": "c",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "c",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "X",
+                "createdAt": 3,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mimdudc0-000-aaaaaaaa",
+                "title": "0mimdudc0-000-aaaaaaaa",
+                "note": "0mimdudc0-000-aaaaaaaa",
+                "important": "0mimdudc0-000-aaaaaaaa",
+                "completedAt": "0mimdudc0-000-aaaaaaaa",
+                "myDay": "0mimdudc0-000-aaaaaaaa",
+                "dueDate": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            },
+            {
+              "id": "d",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "d",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 4,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mimdudc0-000-aaaaaaaa",
+                "title": "0mimdudc0-000-aaaaaaaa",
+                "note": "0mimdudc0-000-aaaaaaaa",
+                "important": "0mimdudc0-000-aaaaaaaa",
+                "completedAt": "0mimdudc0-000-aaaaaaaa",
+                "myDay": "0mimdudc0-000-aaaaaaaa",
+                "dueDate": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "id": "a",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "a",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "W",
+            "createdAt": 1,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "b",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "b",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "Y",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "c",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "c",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "X",
+            "createdAt": 3,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "d",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "d",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 4,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    }
+  ]
+}

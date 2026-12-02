@@ -1,0 +1,194 @@
+{
+  "about": "Stamps (formats.md section 2). `format`: the stamp for ms, counter and node id. `valid`: whether each value is a valid stamp. `clock`: a clock with node id \"testnode\" and state (0, 0) at the start; each step either issues a stamp at wall-clock time `now`, which must equal `stamp`, or observes a stamp.",
+  "format": [
+    {
+      "ms": 0,
+      "counter": 0,
+      "node": "00000000",
+      "stamp": "000000000-000-00000000"
+    },
+    {
+      "ms": 1,
+      "counter": 1,
+      "node": "abcdefgh",
+      "stamp": "000000001-001-abcdefgh"
+    },
+    {
+      "ms": 1764547200000,
+      "counter": 0,
+      "node": "k3v9q0zt",
+      "stamp": "0mimdudc0-000-k3v9q0zt"
+    },
+    {
+      "ms": 1764547200123,
+      "counter": 35,
+      "node": "0a1b2c3d",
+      "stamp": "0mimdudff-00z-0a1b2c3d"
+    },
+    {
+      "ms": 1764547200123,
+      "counter": 36,
+      "node": "0a1b2c3d",
+      "stamp": "0mimdudff-010-0a1b2c3d"
+    },
+    {
+      "ms": 101559956668415,
+      "counter": 46655,
+      "node": "zzzzzzzz",
+      "stamp": "zzzzzzzzz-zzz-zzzzzzzz"
+    }
+  ],
+  "valid": [
+    {
+      "stamp": "0mj1x2k9a-000-k3v9q0zt",
+      "valid": true
+    },
+    {
+      "stamp": "000000000-000-00000000",
+      "valid": true
+    },
+    {
+      "stamp": "zzzzzzzzz-zzz-zzzzzzzz",
+      "valid": true
+    },
+    {
+      "stamp": "",
+      "valid": false
+    },
+    {
+      "stamp": "0mj1x2k9a-000-k3v9q0z",
+      "valid": false
+    },
+    {
+      "stamp": "0mj1x2k9a-000-k3v9q0ztt",
+      "valid": false
+    },
+    {
+      "stamp": "0MJ1X2K9A-000-K3V9Q0ZT",
+      "valid": false
+    },
+    {
+      "stamp": "0mj1x2k9a_000_k3v9q0zt",
+      "valid": false
+    },
+    {
+      "stamp": "0mj1x2k9a-0000-k3v9q0z",
+      "valid": false
+    },
+    {
+      "stamp": " 0mj1x2k9a-000-k3v9q0zt",
+      "valid": false
+    },
+    {
+      "stamp": null,
+      "valid": false
+    },
+    {
+      "stamp": 42,
+      "valid": false
+    },
+    {
+      "stamp": true,
+      "valid": false
+    },
+    {
+      "stamp": [
+        "0mj1x2k9a-000-k3v9q0zt"
+      ],
+      "valid": false
+    },
+    {
+      "stamp": {},
+      "valid": false
+    }
+  ],
+  "clock": [
+    {
+      "about": "Time moving forward; several stamps in one millisecond; the wall clock going back",
+      "steps": [
+        {
+          "now": 1764547200000,
+          "stamp": "0mimdudc0-000-testnode"
+        },
+        {
+          "now": 1764547200000,
+          "stamp": "0mimdudc0-001-testnode"
+        },
+        {
+          "now": 1764547200000,
+          "stamp": "0mimdudc0-002-testnode"
+        },
+        {
+          "now": 1764547200001,
+          "stamp": "0mimdudc1-000-testnode"
+        },
+        {
+          "now": 1764547100000,
+          "stamp": "0mimdudc1-001-testnode"
+        },
+        {
+          "now": 1764547100000,
+          "stamp": "0mimdudc1-002-testnode"
+        },
+        {
+          "now": 1764547200002,
+          "stamp": "0mimdudc2-000-testnode"
+        }
+      ]
+    },
+    {
+      "about": "Observing stamps from other devices: later ones move the clock on, earlier ones do not",
+      "steps": [
+        {
+          "now": 1000,
+          "stamp": "0000000rs-000-testnode"
+        },
+        {
+          "observe": "0000003uw-007-othernod"
+        },
+        {
+          "now": 2000,
+          "stamp": "0000003uw-008-testnode"
+        },
+        {
+          "observe": "0000000rs-000-othernod"
+        },
+        {
+          "now": 3000,
+          "stamp": "0000003uw-009-testnode"
+        },
+        {
+          "observe": "0000003ux-000-othernod"
+        },
+        {
+          "now": 6000,
+          "stamp": "0000004mo-000-testnode"
+        },
+        {
+          "now": 6000,
+          "stamp": "0000004mo-001-testnode"
+        }
+      ]
+    },
+    {
+      "about": "The counter overflowing moves to the next millisecond",
+      "steps": [
+        {
+          "observe": "0000000rs-zzy-othernod"
+        },
+        {
+          "now": 1000,
+          "stamp": "0000000rs-zzz-testnode"
+        },
+        {
+          "now": 1000,
+          "stamp": "0000000rt-000-testnode"
+        },
+        {
+          "now": 1000,
+          "stamp": "0000000rt-001-testnode"
+        }
+      ]
+    }
+  ]
+}

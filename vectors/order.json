@@ -1,0 +1,2101 @@
+{
+  "about": "Order keys (formats.md section 4). `between`: keyBetween(before, after) = key; null means no neighbour. `errors`: inputs keyBetween must refuse. `sequences`: keys from repeated insertion. `valid`: whether each value is a valid key. `sort`: items sorted by order key then id.",
+  "between": [
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "V",
+      "after": null,
+      "key": "W"
+    },
+    {
+      "before": null,
+      "after": "V",
+      "key": "U"
+    },
+    {
+      "before": "z",
+      "after": null,
+      "key": "z1"
+    },
+    {
+      "before": "zz",
+      "after": null,
+      "key": "zz1"
+    },
+    {
+      "before": "zzz",
+      "after": null,
+      "key": "zzz1"
+    },
+    {
+      "before": "y",
+      "after": null,
+      "key": "z"
+    },
+    {
+      "before": "yz",
+      "after": null,
+      "key": "z"
+    },
+    {
+      "before": "1",
+      "after": null,
+      "key": "2"
+    },
+    {
+      "before": "01",
+      "after": null,
+      "key": "1"
+    },
+    {
+      "before": null,
+      "after": "1",
+      "key": "0z"
+    },
+    {
+      "before": null,
+      "after": "01",
+      "key": "00z"
+    },
+    {
+      "before": null,
+      "after": "001",
+      "key": "000z"
+    },
+    {
+      "before": null,
+      "after": "2",
+      "key": "1"
+    },
+    {
+      "before": null,
+      "after": "11",
+      "key": "1"
+    },
+    {
+      "before": null,
+      "after": "12",
+      "key": "1"
+    },
+    {
+      "before": null,
+      "after": "0z",
+      "key": "0y"
+    },
+    {
+      "before": null,
+      "after": "1z",
+      "key": "1"
+    },
+    {
+      "before": null,
+      "after": "a",
+      "key": "Z"
+    },
+    {
+      "before": "1",
+      "after": "2",
+      "key": "1V"
+    },
+    {
+      "before": "1",
+      "after": "3",
+      "key": "2"
+    },
+    {
+      "before": "V",
+      "after": "W",
+      "key": "VV"
+    },
+    {
+      "before": "V",
+      "after": "X",
+      "key": "W"
+    },
+    {
+      "before": "V",
+      "after": "V1",
+      "key": "V0V"
+    },
+    {
+      "before": "V1",
+      "after": "W",
+      "key": "VW"
+    },
+    {
+      "before": "Vz",
+      "after": "W",
+      "key": "VzV"
+    },
+    {
+      "before": "Vzz",
+      "after": "W",
+      "key": "VzzV"
+    },
+    {
+      "before": "0z",
+      "after": "1",
+      "key": "0zV"
+    },
+    {
+      "before": "01",
+      "after": "02",
+      "key": "01V"
+    },
+    {
+      "before": "1",
+      "after": "z",
+      "key": "V"
+    },
+    {
+      "before": "y",
+      "after": "z",
+      "key": "yV"
+    },
+    {
+      "before": "yz",
+      "after": "z",
+      "key": "yzV"
+    },
+    {
+      "before": "1",
+      "after": "11",
+      "key": "10V"
+    },
+    {
+      "before": "11",
+      "after": "12",
+      "key": "11V"
+    },
+    {
+      "before": "001",
+      "after": "01",
+      "key": "00W"
+    },
+    {
+      "before": "0001",
+      "after": "1",
+      "key": "0V"
+    },
+    {
+      "before": "V",
+      "after": "Vz",
+      "key": "VV"
+    },
+    {
+      "before": "V0001",
+      "after": "V001",
+      "key": "V000W"
+    },
+    {
+      "before": "mu0O",
+      "after": null,
+      "key": "n"
+    },
+    {
+      "before": "O",
+      "after": "mzA7",
+      "key": "a"
+    },
+    {
+      "before": "2oc",
+      "after": "d",
+      "key": "L"
+    },
+    {
+      "before": null,
+      "after": "A",
+      "key": "9"
+    },
+    {
+      "before": "pSd",
+      "after": "zzX",
+      "key": "u"
+    },
+    {
+      "before": "E",
+      "after": "p",
+      "key": "X"
+    },
+    {
+      "before": "0oH",
+      "after": "GE",
+      "key": "8"
+    },
+    {
+      "before": "1M",
+      "after": "Tl1",
+      "key": "F"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "29",
+      "after": null,
+      "key": "3"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "Y3a",
+      "after": "c11N",
+      "key": "a"
+    },
+    {
+      "before": "KQg",
+      "after": "KW",
+      "key": "KT"
+    },
+    {
+      "before": null,
+      "after": "kwr",
+      "key": "j"
+    },
+    {
+      "before": "50yP",
+      "after": "T",
+      "key": "H"
+    },
+    {
+      "before": null,
+      "after": "t",
+      "key": "s"
+    },
+    {
+      "before": "8j",
+      "after": "D1",
+      "key": "B"
+    },
+    {
+      "before": "k",
+      "after": "z0s",
+      "key": "s"
+    },
+    {
+      "before": null,
+      "after": "4g",
+      "key": "3"
+    },
+    {
+      "before": null,
+      "after": "p02",
+      "key": "o"
+    },
+    {
+      "before": "Qu",
+      "after": "n",
+      "key": "c"
+    },
+    {
+      "before": "0p9",
+      "after": "O11",
+      "key": "C"
+    },
+    {
+      "before": "z2T",
+      "after": "zI0R",
+      "key": "zA"
+    },
+    {
+      "before": "wnY",
+      "after": null,
+      "key": "x"
+    },
+    {
+      "before": "23y",
+      "after": "5",
+      "key": "4"
+    },
+    {
+      "before": "1U5",
+      "after": "8",
+      "key": "5"
+    },
+    {
+      "before": "gB",
+      "after": "nefo",
+      "key": "k"
+    },
+    {
+      "before": "LR9",
+      "after": "N19",
+      "key": "M"
+    },
+    {
+      "before": null,
+      "after": "HRQ",
+      "key": "G"
+    },
+    {
+      "before": "0TpI",
+      "after": "ZAX",
+      "key": "I"
+    },
+    {
+      "before": "WVHA",
+      "after": "lEtN",
+      "key": "e"
+    },
+    {
+      "before": "Bz",
+      "after": "kzWx",
+      "key": "T"
+    },
+    {
+      "before": "WKW",
+      "after": null,
+      "key": "X"
+    },
+    {
+      "before": "0QA",
+      "after": "lIJ",
+      "key": "O"
+    },
+    {
+      "before": "13",
+      "after": "6",
+      "key": "4"
+    },
+    {
+      "before": "L1",
+      "after": null,
+      "key": "M"
+    },
+    {
+      "before": "9K",
+      "after": "iD8",
+      "key": "R"
+    },
+    {
+      "before": "JgKQ",
+      "after": "P",
+      "key": "M"
+    },
+    {
+      "before": "Fs",
+      "after": null,
+      "key": "G"
+    },
+    {
+      "before": "0Syd",
+      "after": "21R",
+      "key": "1"
+    },
+    {
+      "before": "q4",
+      "after": "zeT7",
+      "key": "v"
+    },
+    {
+      "before": "0bd",
+      "after": null,
+      "key": "1"
+    },
+    {
+      "before": "1AR1",
+      "after": "z2zB",
+      "key": "V"
+    },
+    {
+      "before": "0zI",
+      "after": "z1H",
+      "key": "V"
+    },
+    {
+      "before": null,
+      "after": "jRq",
+      "key": "i"
+    },
+    {
+      "before": "0i",
+      "after": null,
+      "key": "1"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "EJ0b",
+      "after": "HSDk",
+      "key": "G"
+    },
+    {
+      "before": "Ot3",
+      "after": "ebI",
+      "key": "W"
+    },
+    {
+      "before": "116",
+      "after": null,
+      "key": "2"
+    },
+    {
+      "before": null,
+      "after": "qe",
+      "key": "p"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "q1Q2",
+      "after": null,
+      "key": "r"
+    },
+    {
+      "before": "I1s",
+      "after": "SX",
+      "key": "N"
+    },
+    {
+      "before": "1",
+      "after": null,
+      "key": "2"
+    },
+    {
+      "before": "KEzl",
+      "after": null,
+      "key": "L"
+    },
+    {
+      "before": "i1u",
+      "after": "nr",
+      "key": "l"
+    },
+    {
+      "before": "4",
+      "after": "t0kN",
+      "key": "U"
+    },
+    {
+      "before": "U",
+      "after": "w5Qf",
+      "key": "i"
+    },
+    {
+      "before": "U",
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "14",
+      "after": null,
+      "key": "2"
+    },
+    {
+      "before": "B0Ie",
+      "after": "B1zg",
+      "key": "B1"
+    },
+    {
+      "before": null,
+      "after": "F",
+      "key": "E"
+    },
+    {
+      "before": "cIzn",
+      "after": "dM",
+      "key": "d"
+    },
+    {
+      "before": "Q",
+      "after": "W1N",
+      "key": "T"
+    },
+    {
+      "before": "0wak",
+      "after": null,
+      "key": "1"
+    },
+    {
+      "before": "0Bk",
+      "after": "2FWQ",
+      "key": "1"
+    },
+    {
+      "before": "OxuC",
+      "after": "o",
+      "key": "b"
+    },
+    {
+      "before": "N0E",
+      "after": "c1Yz",
+      "key": "V"
+    },
+    {
+      "before": "9P",
+      "after": "z",
+      "key": "Z"
+    },
+    {
+      "before": "czso",
+      "after": null,
+      "key": "d"
+    },
+    {
+      "before": null,
+      "after": "I",
+      "key": "H"
+    },
+    {
+      "before": "1P",
+      "after": "WeL",
+      "key": "H"
+    },
+    {
+      "before": "Q5s",
+      "after": "qtzW",
+      "key": "d"
+    },
+    {
+      "before": "0Sz2",
+      "after": null,
+      "key": "1"
+    },
+    {
+      "before": null,
+      "after": "z8",
+      "key": "y"
+    },
+    {
+      "before": null,
+      "after": "s",
+      "key": "r"
+    },
+    {
+      "before": null,
+      "after": "wmzD",
+      "key": "v"
+    },
+    {
+      "before": "BF1A",
+      "after": "pQ",
+      "key": "V"
+    },
+    {
+      "before": "01x",
+      "after": "m",
+      "key": "O"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "Jj",
+      "after": "zh",
+      "key": "e"
+    },
+    {
+      "before": "0Ue5",
+      "after": null,
+      "key": "1"
+    },
+    {
+      "before": "00I",
+      "after": "16yw",
+      "key": "1"
+    },
+    {
+      "before": "m",
+      "after": "zA",
+      "key": "t"
+    },
+    {
+      "before": "nGI1",
+      "after": "sMe5",
+      "key": "q"
+    },
+    {
+      "before": null,
+      "after": "5",
+      "key": "4"
+    },
+    {
+      "before": "b0H6",
+      "after": null,
+      "key": "c"
+    },
+    {
+      "before": "2ILv",
+      "after": "zB",
+      "key": "W"
+    },
+    {
+      "before": "6",
+      "after": "zYww",
+      "key": "Y"
+    },
+    {
+      "before": "1p",
+      "after": "mk5c",
+      "key": "P"
+    },
+    {
+      "before": "75L",
+      "after": "Ys0F",
+      "key": "L"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "E",
+      "after": "QO",
+      "key": "K"
+    },
+    {
+      "before": "1e8",
+      "after": "URr",
+      "key": "G"
+    },
+    {
+      "before": "3C",
+      "after": "lXf",
+      "key": "P"
+    },
+    {
+      "before": "0K",
+      "after": "hB",
+      "key": "M"
+    },
+    {
+      "before": null,
+      "after": "G5",
+      "key": "F"
+    },
+    {
+      "before": null,
+      "after": "9",
+      "key": "8"
+    },
+    {
+      "before": "141",
+      "after": "9",
+      "key": "5"
+    },
+    {
+      "before": "I",
+      "after": "Snk",
+      "key": "N"
+    },
+    {
+      "before": "ECbS",
+      "after": null,
+      "key": "F"
+    },
+    {
+      "before": "X",
+      "after": "z1qA",
+      "key": "l"
+    },
+    {
+      "before": "M0s",
+      "after": "j",
+      "key": "Y"
+    },
+    {
+      "before": "Zp",
+      "after": "sf",
+      "key": "j"
+    },
+    {
+      "before": "Y",
+      "after": null,
+      "key": "Z"
+    },
+    {
+      "before": "K",
+      "after": "X",
+      "key": "R"
+    },
+    {
+      "before": "Pt1V",
+      "after": "m",
+      "key": "b"
+    },
+    {
+      "before": "0Y",
+      "after": "zzzt",
+      "key": "V"
+    },
+    {
+      "before": "Yx16",
+      "after": "o",
+      "key": "g"
+    },
+    {
+      "before": null,
+      "after": "0A1E",
+      "key": "09"
+    },
+    {
+      "before": "qzP",
+      "after": null,
+      "key": "r"
+    },
+    {
+      "before": "0s2",
+      "after": "tqb",
+      "key": "S"
+    },
+    {
+      "before": "3",
+      "after": "z5",
+      "key": "W"
+    },
+    {
+      "before": "0iO",
+      "after": "QU6",
+      "key": "D"
+    },
+    {
+      "before": "KOA",
+      "after": "U6Hi",
+      "key": "P"
+    },
+    {
+      "before": "08C",
+      "after": "rb",
+      "key": "R"
+    },
+    {
+      "before": "1w",
+      "after": "vw5",
+      "key": "T"
+    },
+    {
+      "before": null,
+      "after": "K",
+      "key": "J"
+    },
+    {
+      "before": "1F",
+      "after": "qza",
+      "key": "R"
+    },
+    {
+      "before": "zPEP",
+      "after": "zSg",
+      "key": "zR"
+    },
+    {
+      "before": "d",
+      "after": "s",
+      "key": "l"
+    },
+    {
+      "before": "15D",
+      "after": "X",
+      "key": "H"
+    },
+    {
+      "before": "R",
+      "after": "rcY",
+      "key": "e"
+    },
+    {
+      "before": "JaTg",
+      "after": "Sg",
+      "key": "O"
+    },
+    {
+      "before": "H9i",
+      "after": "Xn8",
+      "key": "P"
+    },
+    {
+      "before": "9",
+      "after": "x17q",
+      "key": "Y"
+    },
+    {
+      "before": "VUz",
+      "after": "nr",
+      "key": "e"
+    },
+    {
+      "before": "3kD7",
+      "after": "uzPH",
+      "key": "U"
+    },
+    {
+      "before": "03",
+      "after": "zzAW",
+      "key": "V"
+    },
+    {
+      "before": "K",
+      "after": "a8Z",
+      "key": "S"
+    },
+    {
+      "before": null,
+      "after": "7",
+      "key": "6"
+    },
+    {
+      "before": "5vkP",
+      "after": "DSw",
+      "key": "9"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "1r",
+      "after": "O",
+      "key": "D"
+    },
+    {
+      "before": "8Z",
+      "after": "xW",
+      "key": "Y"
+    },
+    {
+      "before": "zf",
+      "after": null,
+      "key": "zg"
+    },
+    {
+      "before": "7hXp",
+      "after": "gfn",
+      "key": "P"
+    },
+    {
+      "before": null,
+      "after": "CMEC",
+      "key": "B"
+    },
+    {
+      "before": "mq3f",
+      "after": null,
+      "key": "n"
+    },
+    {
+      "before": "0IA",
+      "after": "II",
+      "key": "9"
+    },
+    {
+      "before": "tq0z",
+      "after": "v01M",
+      "key": "u"
+    },
+    {
+      "before": "g1a",
+      "after": "rbM",
+      "key": "m"
+    },
+    {
+      "before": "z9",
+      "after": "zzUW",
+      "key": "zZ"
+    },
+    {
+      "before": "dH1l",
+      "after": "v",
+      "key": "m"
+    },
+    {
+      "before": "Wx",
+      "after": "aG6V",
+      "key": "Y"
+    },
+    {
+      "before": "5",
+      "after": "F",
+      "key": "A"
+    },
+    {
+      "before": "2",
+      "after": "t",
+      "key": "T"
+    },
+    {
+      "before": "r2",
+      "after": "v",
+      "key": "t"
+    },
+    {
+      "before": null,
+      "after": "z",
+      "key": "y"
+    },
+    {
+      "before": "mV1R",
+      "after": null,
+      "key": "n"
+    },
+    {
+      "before": "swW",
+      "after": null,
+      "key": "t"
+    },
+    {
+      "before": "jg2Z",
+      "after": null,
+      "key": "k"
+    },
+    {
+      "before": "6A1",
+      "after": "zSQ",
+      "key": "Y"
+    },
+    {
+      "before": "0l",
+      "after": "t",
+      "key": "S"
+    },
+    {
+      "before": "SQ",
+      "after": "sZ",
+      "key": "f"
+    },
+    {
+      "before": "406t",
+      "after": "s",
+      "key": "T"
+    },
+    {
+      "before": "9B",
+      "after": "s",
+      "key": "W"
+    },
+    {
+      "before": "1Jp",
+      "after": "L",
+      "key": "B"
+    },
+    {
+      "before": null,
+      "after": "0i05",
+      "key": "0h"
+    },
+    {
+      "before": "R",
+      "after": "g1oB",
+      "key": "Z"
+    },
+    {
+      "before": "xe",
+      "after": null,
+      "key": "y"
+    },
+    {
+      "before": "8YA",
+      "after": "Y",
+      "key": "L"
+    },
+    {
+      "before": "0a",
+      "after": "gA4l",
+      "key": "L"
+    },
+    {
+      "before": "CdzV",
+      "after": "s",
+      "key": "X"
+    },
+    {
+      "before": "1",
+      "after": "avKh",
+      "key": "J"
+    },
+    {
+      "before": null,
+      "after": "8",
+      "key": "7"
+    },
+    {
+      "before": "p",
+      "after": "zM8E",
+      "key": "u"
+    },
+    {
+      "before": null,
+      "after": "v30b",
+      "key": "u"
+    },
+    {
+      "before": "C",
+      "after": "V",
+      "key": "M"
+    },
+    {
+      "before": "a2r",
+      "after": "cuw",
+      "key": "b"
+    },
+    {
+      "before": "KbuX",
+      "after": "b",
+      "key": "T"
+    },
+    {
+      "before": "tj",
+      "after": "z9Ub",
+      "key": "w"
+    },
+    {
+      "before": "e",
+      "after": "fqRU",
+      "key": "f"
+    },
+    {
+      "before": "S",
+      "after": "oWXk",
+      "key": "d"
+    },
+    {
+      "before": "1q",
+      "after": "z504",
+      "key": "V"
+    },
+    {
+      "before": "R01",
+      "after": "r",
+      "key": "e"
+    },
+    {
+      "before": null,
+      "after": "8",
+      "key": "7"
+    },
+    {
+      "before": "9Y",
+      "after": "KI",
+      "key": "F"
+    },
+    {
+      "before": "N",
+      "after": "P10l",
+      "key": "O"
+    },
+    {
+      "before": "U",
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "tcS",
+      "after": "x1P",
+      "key": "v"
+    },
+    {
+      "before": null,
+      "after": "y",
+      "key": "x"
+    },
+    {
+      "before": null,
+      "after": "6",
+      "key": "5"
+    },
+    {
+      "before": "1zF",
+      "after": "C",
+      "key": "7"
+    },
+    {
+      "before": "11zU",
+      "after": null,
+      "key": "2"
+    },
+    {
+      "before": "z6",
+      "after": null,
+      "key": "z7"
+    },
+    {
+      "before": "j6",
+      "after": "m",
+      "key": "l"
+    },
+    {
+      "before": "zX",
+      "after": "zpgL",
+      "key": "zg"
+    },
+    {
+      "before": "12",
+      "after": "1fNh",
+      "key": "1M"
+    },
+    {
+      "before": null,
+      "after": "3Ep",
+      "key": "2"
+    },
+    {
+      "before": "01Vg",
+      "after": "6",
+      "key": "3"
+    },
+    {
+      "before": "0B4P",
+      "after": "2",
+      "key": "1"
+    },
+    {
+      "before": "KyK",
+      "after": "Whl",
+      "key": "Q"
+    },
+    {
+      "before": "19r",
+      "after": "Ru",
+      "key": "E"
+    },
+    {
+      "before": null,
+      "after": "Nhu",
+      "key": "M"
+    },
+    {
+      "before": "6",
+      "after": "IK",
+      "key": "C"
+    },
+    {
+      "before": "IS",
+      "after": "z0K",
+      "key": "e"
+    },
+    {
+      "before": null,
+      "after": "zzz9",
+      "key": "y"
+    },
+    {
+      "before": "4",
+      "after": "7",
+      "key": "6"
+    },
+    {
+      "before": "v5G",
+      "after": null,
+      "key": "w"
+    },
+    {
+      "before": "J28",
+      "after": "P",
+      "key": "M"
+    },
+    {
+      "before": "20a",
+      "after": "l",
+      "key": "P"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "0k0n",
+      "after": "H0s",
+      "key": "9"
+    },
+    {
+      "before": "K",
+      "after": "u",
+      "key": "c"
+    },
+    {
+      "before": "08",
+      "after": "Ksl",
+      "key": "A"
+    },
+    {
+      "before": "VzA",
+      "after": null,
+      "key": "W"
+    },
+    {
+      "before": null,
+      "after": "Ny",
+      "key": "M"
+    },
+    {
+      "before": "Z",
+      "after": "zu",
+      "key": "m"
+    },
+    {
+      "before": "A0NY",
+      "after": "Mza",
+      "key": "G"
+    },
+    {
+      "before": "0i",
+      "after": "z0U",
+      "key": "V"
+    },
+    {
+      "before": "3pe",
+      "after": "ze",
+      "key": "W"
+    },
+    {
+      "before": "sof",
+      "after": null,
+      "key": "t"
+    },
+    {
+      "before": "B918",
+      "after": "zz",
+      "key": "a"
+    },
+    {
+      "before": "2",
+      "after": "9RQ",
+      "key": "6"
+    },
+    {
+      "before": "8rNr",
+      "after": "v41L",
+      "key": "X"
+    },
+    {
+      "before": null,
+      "after": "gKG",
+      "key": "f"
+    },
+    {
+      "before": "Bl",
+      "after": "zjg",
+      "key": "a"
+    },
+    {
+      "before": "CXaL",
+      "after": "wqt",
+      "key": "Z"
+    },
+    {
+      "before": "q",
+      "after": null,
+      "key": "r"
+    },
+    {
+      "before": "2Xe",
+      "after": "zQ",
+      "key": "W"
+    },
+    {
+      "before": "i",
+      "after": "niH",
+      "key": "l"
+    },
+    {
+      "before": "cq",
+      "after": "zWtC",
+      "key": "o"
+    },
+    {
+      "before": "Jlk",
+      "after": "flE",
+      "key": "U"
+    },
+    {
+      "before": null,
+      "after": "drs",
+      "key": "c"
+    },
+    {
+      "before": "0sP",
+      "after": "hhrD",
+      "key": "M"
+    },
+    {
+      "before": "AV79",
+      "after": "hkR3",
+      "key": "R"
+    },
+    {
+      "before": "IziU",
+      "after": "zj",
+      "key": "e"
+    },
+    {
+      "before": "11P",
+      "after": "m",
+      "key": "P"
+    },
+    {
+      "before": "ck",
+      "after": "jz2",
+      "key": "g"
+    },
+    {
+      "before": "jE",
+      "after": null,
+      "key": "k"
+    },
+    {
+      "before": null,
+      "after": "LV",
+      "key": "K"
+    },
+    {
+      "before": "V",
+      "after": null,
+      "key": "W"
+    },
+    {
+      "before": "09",
+      "after": "L",
+      "key": "B"
+    },
+    {
+      "before": null,
+      "after": "C",
+      "key": "B"
+    },
+    {
+      "before": "2",
+      "after": "TN",
+      "key": "G"
+    },
+    {
+      "before": "LD8",
+      "after": "zrzo",
+      "key": "f"
+    },
+    {
+      "before": null,
+      "after": "w",
+      "key": "v"
+    },
+    {
+      "before": "Cjk",
+      "after": "x18m",
+      "key": "a"
+    },
+    {
+      "before": "IQ",
+      "after": "sF",
+      "key": "a"
+    },
+    {
+      "before": null,
+      "after": null,
+      "key": "V"
+    },
+    {
+      "before": "00oO",
+      "after": "KjjF",
+      "key": "A"
+    },
+    {
+      "before": "3F0e",
+      "after": "Oa7",
+      "key": "E"
+    },
+    {
+      "before": "10DF",
+      "after": "hT5Z",
+      "key": "M"
+    },
+    {
+      "before": "02l",
+      "after": "iH",
+      "key": "M"
+    },
+    {
+      "before": "m0x",
+      "after": "uzm",
+      "key": "q"
+    },
+    {
+      "before": "114",
+      "after": null,
+      "key": "2"
+    },
+    {
+      "before": "zBU7",
+      "after": null,
+      "key": "zC"
+    },
+    {
+      "before": "S",
+      "after": null,
+      "key": "T"
+    },
+    {
+      "before": "ATv",
+      "after": "umy",
+      "key": "X"
+    },
+    {
+      "before": "51o",
+      "after": "mf",
+      "key": "R"
+    },
+    {
+      "before": "113",
+      "after": "LTe",
+      "key": "B"
+    },
+    {
+      "before": "1",
+      "after": null,
+      "key": "2"
+    },
+    {
+      "before": null,
+      "after": "102",
+      "key": "1"
+    },
+    {
+      "before": "00eu",
+      "after": "0g",
+      "key": "0L"
+    },
+    {
+      "before": null,
+      "after": "zzD",
+      "key": "y"
+    },
+    {
+      "before": "1BZ",
+      "after": "t",
+      "key": "S"
+    },
+    {
+      "before": "Gbc2",
+      "after": "UE6e",
+      "key": "N"
+    },
+    {
+      "before": "0O1M",
+      "after": "kLL",
+      "key": "N"
+    },
+    {
+      "before": "rV",
+      "after": "vrg",
+      "key": "t"
+    }
+  ],
+  "errors": [
+    {
+      "before": "V",
+      "after": "V",
+      "error": "RangeError"
+    },
+    {
+      "before": "W",
+      "after": "V",
+      "error": "RangeError"
+    },
+    {
+      "before": "V0",
+      "after": null,
+      "error": "TypeError"
+    },
+    {
+      "before": null,
+      "after": "0",
+      "error": "TypeError"
+    },
+    {
+      "before": "",
+      "after": null,
+      "error": "TypeError"
+    },
+    {
+      "before": "V!",
+      "after": "W",
+      "error": "TypeError"
+    },
+    {
+      "before": "V",
+      "after": "W0",
+      "error": "TypeError"
+    }
+  ],
+  "sequences": [
+    {
+      "about": "Adding at the end 150 times, starting from an empty list: keyBetween(previous, null)",
+      "keys": [
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z",
+        "z1",
+        "z2",
+        "z3",
+        "z4",
+        "z5",
+        "z6",
+        "z7",
+        "z8",
+        "z9",
+        "zA",
+        "zB",
+        "zC",
+        "zD",
+        "zE",
+        "zF",
+        "zG",
+        "zH",
+        "zI",
+        "zJ",
+        "zK",
+        "zL",
+        "zM",
+        "zN",
+        "zO",
+        "zP",
+        "zQ",
+        "zR",
+        "zS",
+        "zT",
+        "zU",
+        "zV",
+        "zW",
+        "zX",
+        "zY",
+        "zZ",
+        "za",
+        "zb",
+        "zc",
+        "zd",
+        "ze",
+        "zf",
+        "zg",
+        "zh",
+        "zi",
+        "zj",
+        "zk",
+        "zl",
+        "zm",
+        "zn",
+        "zo",
+        "zp",
+        "zq",
+        "zr",
+        "zs",
+        "zt",
+        "zu",
+        "zv",
+        "zw",
+        "zx",
+        "zy",
+        "zz",
+        "zz1",
+        "zz2",
+        "zz3",
+        "zz4",
+        "zz5",
+        "zz6",
+        "zz7",
+        "zz8",
+        "zz9",
+        "zzA",
+        "zzB",
+        "zzC",
+        "zzD",
+        "zzE",
+        "zzF",
+        "zzG",
+        "zzH",
+        "zzI",
+        "zzJ",
+        "zzK",
+        "zzL",
+        "zzM",
+        "zzN",
+        "zzO",
+        "zzP",
+        "zzQ",
+        "zzR",
+        "zzS",
+        "zzT",
+        "zzU",
+        "zzV",
+        "zzW",
+        "zzX",
+        "zzY",
+        "zzZ",
+        "zza",
+        "zzb",
+        "zzc",
+        "zzd",
+        "zze",
+        "zzf",
+        "zzg",
+        "zzh",
+        "zzi",
+        "zzj",
+        "zzk",
+        "zzl",
+        "zzm",
+        "zzn",
+        "zzo",
+        "zzp",
+        "zzq",
+        "zzr",
+        "zzs",
+        "zzt",
+        "zzu",
+        "zzv",
+        "zzw"
+      ]
+    },
+    {
+      "about": "Adding at the start 150 times, starting from an empty list: keyBetween(null, previous)",
+      "keys": [
+        "V",
+        "U",
+        "T",
+        "S",
+        "R",
+        "Q",
+        "P",
+        "O",
+        "N",
+        "M",
+        "L",
+        "K",
+        "J",
+        "I",
+        "H",
+        "G",
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A",
+        "9",
+        "8",
+        "7",
+        "6",
+        "5",
+        "4",
+        "3",
+        "2",
+        "1",
+        "0z",
+        "0y",
+        "0x",
+        "0w",
+        "0v",
+        "0u",
+        "0t",
+        "0s",
+        "0r",
+        "0q",
+        "0p",
+        "0o",
+        "0n",
+        "0m",
+        "0l",
+        "0k",
+        "0j",
+        "0i",
+        "0h",
+        "0g",
+        "0f",
+        "0e",
+        "0d",
+        "0c",
+        "0b",
+        "0a",
+        "0Z",
+        "0Y",
+        "0X",
+        "0W",
+        "0V",
+        "0U",
+        "0T",
+        "0S",
+        "0R",
+        "0Q",
+        "0P",
+        "0O",
+        "0N",
+        "0M",
+        "0L",
+        "0K",
+        "0J",
+        "0I",
+        "0H",
+        "0G",
+        "0F",
+        "0E",
+        "0D",
+        "0C",
+        "0B",
+        "0A",
+        "09",
+        "08",
+        "07",
+        "06",
+        "05",
+        "04",
+        "03",
+        "02",
+        "01",
+        "00z",
+        "00y",
+        "00x",
+        "00w",
+        "00v",
+        "00u",
+        "00t",
+        "00s",
+        "00r",
+        "00q",
+        "00p",
+        "00o",
+        "00n",
+        "00m",
+        "00l",
+        "00k",
+        "00j",
+        "00i",
+        "00h",
+        "00g",
+        "00f",
+        "00e",
+        "00d",
+        "00c",
+        "00b",
+        "00a",
+        "00Z",
+        "00Y",
+        "00X",
+        "00W",
+        "00V",
+        "00U",
+        "00T",
+        "00S",
+        "00R",
+        "00Q",
+        "00P",
+        "00O",
+        "00N",
+        "00M",
+        "00L",
+        "00K",
+        "00J",
+        "00I",
+        "00H",
+        "00G",
+        "00F",
+        "00E",
+        "00D",
+        "00C",
+        "00B",
+        "00A",
+        "009",
+        "008",
+        "007",
+        "006",
+        "005",
+        "004"
+      ]
+    },
+    {
+      "about": "Inserting 60 times just after the first of two items keyed \"V\" and \"W\": keyBetween(\"V\", previous), starting with previous = \"W\"",
+      "keys": [
+        "VV",
+        "VG",
+        "V8",
+        "V4",
+        "V2",
+        "V1",
+        "V0V",
+        "V0G",
+        "V08",
+        "V04",
+        "V02",
+        "V01",
+        "V00V",
+        "V00G",
+        "V008",
+        "V004",
+        "V002",
+        "V001",
+        "V000V",
+        "V000G",
+        "V0008",
+        "V0004",
+        "V0002",
+        "V0001",
+        "V0000V",
+        "V0000G",
+        "V00008",
+        "V00004",
+        "V00002",
+        "V00001",
+        "V00000V",
+        "V00000G",
+        "V000008",
+        "V000004",
+        "V000002",
+        "V000001",
+        "V000000V",
+        "V000000G",
+        "V0000008",
+        "V0000004",
+        "V0000002",
+        "V0000001",
+        "V0000000V",
+        "V0000000G",
+        "V00000008",
+        "V00000004",
+        "V00000002",
+        "V00000001",
+        "V00000000V",
+        "V00000000G",
+        "V000000008",
+        "V000000004",
+        "V000000002",
+        "V000000001",
+        "V000000000V",
+        "V000000000G",
+        "V0000000008",
+        "V0000000004",
+        "V0000000002",
+        "V0000000001"
+      ]
+    },
+    {
+      "about": "Inserting 60 times just before the second of two items keyed \"V\" and \"W\": keyBetween(previous, \"W\"), starting with previous = \"V\"",
+      "keys": [
+        "VV",
+        "Vl",
+        "Vt",
+        "Vx",
+        "Vz",
+        "VzV",
+        "Vzl",
+        "Vzt",
+        "Vzx",
+        "Vzz",
+        "VzzV",
+        "Vzzl",
+        "Vzzt",
+        "Vzzx",
+        "Vzzz",
+        "VzzzV",
+        "Vzzzl",
+        "Vzzzt",
+        "Vzzzx",
+        "Vzzzz",
+        "VzzzzV",
+        "Vzzzzl",
+        "Vzzzzt",
+        "Vzzzzx",
+        "Vzzzzz",
+        "VzzzzzV",
+        "Vzzzzzl",
+        "Vzzzzzt",
+        "Vzzzzzx",
+        "Vzzzzzz",
+        "VzzzzzzV",
+        "Vzzzzzzl",
+        "Vzzzzzzt",
+        "Vzzzzzzx",
+        "Vzzzzzzz",
+        "VzzzzzzzV",
+        "Vzzzzzzzl",
+        "Vzzzzzzzt",
+        "Vzzzzzzzx",
+        "Vzzzzzzzz",
+        "VzzzzzzzzV",
+        "Vzzzzzzzzl",
+        "Vzzzzzzzzt",
+        "Vzzzzzzzzx",
+        "Vzzzzzzzzz",
+        "VzzzzzzzzzV",
+        "Vzzzzzzzzzl",
+        "Vzzzzzzzzzt",
+        "Vzzzzzzzzzx",
+        "Vzzzzzzzzzz",
+        "VzzzzzzzzzzV",
+        "Vzzzzzzzzzzl",
+        "Vzzzzzzzzzzt",
+        "Vzzzzzzzzzzx",
+        "Vzzzzzzzzzzz",
+        "VzzzzzzzzzzzV",
+        "Vzzzzzzzzzzzl",
+        "Vzzzzzzzzzzzt",
+        "Vzzzzzzzzzzzx",
+        "Vzzzzzzzzzzzz"
+      ]
+    }
+  ],
+  "valid": [
+    {
+      "key": "V",
+      "valid": true
+    },
+    {
+      "key": "1",
+      "valid": true
+    },
+    {
+      "key": "z",
+      "valid": true
+    },
+    {
+      "key": "01",
+      "valid": true
+    },
+    {
+      "key": "V1",
+      "valid": true
+    },
+    {
+      "key": "Vz",
+      "valid": true
+    },
+    {
+      "key": "000001",
+      "valid": true
+    },
+    {
+      "key": "",
+      "valid": false
+    },
+    {
+      "key": "0",
+      "valid": false
+    },
+    {
+      "key": "V0",
+      "valid": false
+    },
+    {
+      "key": "00",
+      "valid": false
+    },
+    {
+      "key": "V!",
+      "valid": false
+    },
+    {
+      "key": "v ",
+      "valid": false
+    },
+    {
+      "key": "é",
+      "valid": false
+    },
+    {
+      "key": null,
+      "valid": false
+    },
+    {
+      "key": 5,
+      "valid": false
+    }
+  ],
+  "sort": {
+    "items": [
+      {
+        "id": "c",
+        "order": "V"
+      },
+      {
+        "id": "a",
+        "order": "W"
+      },
+      {
+        "id": "b",
+        "order": "V"
+      },
+      {
+        "id": "d",
+        "order": "U"
+      },
+      {
+        "id": "e",
+        "order": "Vz"
+      },
+      {
+        "id": "B",
+        "order": "V"
+      },
+      {
+        "id": "f",
+        "order": "V0001"
+      },
+      {
+        "id": "g",
+        "order": "a"
+      },
+      {
+        "id": "h",
+        "order": "Z"
+      }
+    ],
+    "sorted": [
+      "d",
+      "B",
+      "b",
+      "c",
+      "f",
+      "e",
+      "a",
+      "h",
+      "g"
+    ]
+  }
+}

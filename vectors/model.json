@@ -1,0 +1,1021 @@
+{
+  "about": "Reading the model (formats.md section 5.2 to 5.4). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query. Views for ids that are not visible lists are included: they are empty.",
+  "now": 1796137200000,
+  "today": "2026-12-01",
+  "records": [
+    {
+      "id": "L1",
+      "type": "list",
+      "f": {
+        "name": "Groceries",
+        "order": "V",
+        "createdAt": 100,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "L2",
+      "type": "list",
+      "f": {
+        "name": "Work",
+        "order": "W",
+        "createdAt": 200,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "L3",
+      "type": "list",
+      "f": {
+        "name": "Deleted list",
+        "order": "X",
+        "createdAt": 300,
+        "deleted": true
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "L4",
+      "type": "list",
+      "f": {
+        "name": 7,
+        "order": "not a key!",
+        "createdAt": "yesterday"
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "L5",
+      "type": "list",
+      "f": {
+        "name": "Same key as Groceries",
+        "order": "V",
+        "createdAt": 150,
+        "deleted": "false"
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "L0",
+      "type": "list",
+      "f": {
+        "name": "Same key as Groceries, lower id",
+        "order": "V",
+        "createdAt": 150,
+        "deleted": 0
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t01",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Inbox task",
+        "note": "remember the Milk",
+        "important": false,
+        "completedAt": null,
+        "myDay": null,
+        "dueDate": null,
+        "order": "V",
+        "createdAt": 1000,
+        "deleted": false
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t02",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Inbox task above",
+        "note": "",
+        "important": true,
+        "completedAt": null,
+        "myDay": "2026-12-01",
+        "dueDate": "2026-12-01",
+        "order": "U",
+        "createdAt": 900,
+        "deleted": false
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t03",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Done earlier",
+        "note": "",
+        "important": true,
+        "completedAt": 5000,
+        "myDay": "2026-12-01",
+        "dueDate": "2026-11-01",
+        "order": "W",
+        "createdAt": 800,
+        "deleted": false
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t04",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Done later",
+        "note": "",
+        "important": false,
+        "completedAt": 6000,
+        "myDay": null,
+        "dueDate": null,
+        "order": "X",
+        "createdAt": 700,
+        "deleted": false
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t05",
+      "type": "task",
+      "f": {
+        "listId": "L1",
+        "title": "Bread",
+        "note": "",
+        "important": "false",
+        "completedAt": null,
+        "myDay": "2026-11-30",
+        "dueDate": "2026-12-02",
+        "order": "V",
+        "createdAt": 1100,
+        "deleted": false
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t06",
+      "type": "task",
+      "f": {
+        "listId": "L1",
+        "title": "Eggs",
+        "note": 5,
+        "important": 0,
+        "completedAt": 0,
+        "myDay": null,
+        "dueDate": "2026-02-30",
+        "order": "W",
+        "createdAt": 1200,
+        "deleted": false
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t07",
+      "type": "task",
+      "f": {
+        "listId": "L3",
+        "title": "In a deleted list",
+        "note": "",
+        "important": true,
+        "completedAt": null,
+        "myDay": "2026-12-01",
+        "dueDate": null,
+        "order": "V",
+        "createdAt": 1300,
+        "deleted": false
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t08",
+      "type": "task",
+      "f": {
+        "listId": "nowhere",
+        "title": "In a list that does not exist",
+        "note": "",
+        "important": true,
+        "completedAt": null,
+        "myDay": "2026-12-01",
+        "dueDate": null,
+        "order": "V",
+        "createdAt": 1400,
+        "deleted": false
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t09",
+      "type": "task",
+      "f": {
+        "listId": "",
+        "title": "Empty list id: the Tasks list",
+        "note": "",
+        "important": [],
+        "completedAt": "6000",
+        "myDay": null,
+        "dueDate": "2026-12-25",
+        "order": "Va",
+        "createdAt": 600,
+        "deleted": null
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t10",
+      "type": "task",
+      "f": {
+        "listId": "L2",
+        "title": "Deleted task",
+        "note": "",
+        "important": true,
+        "completedAt": null,
+        "myDay": "2026-12-01",
+        "dueDate": "2026-12-01",
+        "order": "V",
+        "createdAt": 1500,
+        "deleted": true
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t11",
+      "type": "task",
+      "f": {
+        "listId": "L2",
+        "title": "Report",
+        "note": "",
+        "important": {},
+        "completedAt": null,
+        "myDay": "2026-12-01",
+        "dueDate": "2026-12-01",
+        "order": "V",
+        "createdAt": 1500,
+        "deleted": false
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t12",
+      "type": "task",
+      "f": {
+        "listId": "L2",
+        "title": "Same key as Report",
+        "note": "",
+        "important": false,
+        "completedAt": null,
+        "myDay": null,
+        "dueDate": "2026-12-01",
+        "order": "V",
+        "createdAt": 1500,
+        "deleted": "no"
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t13",
+      "type": "task",
+      "f": {
+        "listId": "L2",
+        "title": "Same key as Report, kept",
+        "note": "",
+        "important": false,
+        "completedAt": null,
+        "myDay": null,
+        "dueDate": "2026-12-01",
+        "order": "V",
+        "createdAt": 1500
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "important": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t14",
+      "type": "task",
+      "f": {
+        "title": "Only a title"
+      },
+      "s": {
+        "title": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t15",
+      "type": "task",
+      "f": {
+        "listId": "L1",
+        "title": "ÉCLAIRS",
+        "note": "",
+        "completedAt": 6000,
+        "order": "V1",
+        "createdAt": 1600
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t16",
+      "type": "task",
+      "f": {
+        "listId": "L5",
+        "title": "In L5, whose deleted is the string \"false\"",
+        "order": "V",
+        "createdAt": 1
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t17",
+      "type": "task",
+      "f": {
+        "listId": "L2",
+        "title": "Completed, same time as another",
+        "completedAt": 6000,
+        "order": "U",
+        "createdAt": 1
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "s1",
+      "type": "step",
+      "f": {
+        "taskId": "t01",
+        "title": "Second step",
+        "completed": false,
+        "order": "W",
+        "createdAt": 1,
+        "deleted": false
+      },
+      "s": {
+        "taskId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "completed": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "s2",
+      "type": "step",
+      "f": {
+        "taskId": "t01",
+        "title": "First step: eclairs",
+        "completed": "yes",
+        "order": "V",
+        "createdAt": 2,
+        "deleted": false
+      },
+      "s": {
+        "taskId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "completed": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "s3",
+      "type": "step",
+      "f": {
+        "taskId": "t01",
+        "title": "Deleted step",
+        "completed": false,
+        "order": "U",
+        "createdAt": 3,
+        "deleted": true
+      },
+      "s": {
+        "taskId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "completed": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "s4",
+      "type": "step",
+      "f": {
+        "taskId": "t07",
+        "title": "Step of a hidden task",
+        "completed": false,
+        "order": "V",
+        "createdAt": 4,
+        "deleted": false
+      },
+      "s": {
+        "taskId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "completed": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "s5",
+      "type": "step",
+      "f": {
+        "taskId": "nothing",
+        "title": "Orphan step",
+        "completed": false,
+        "order": "V",
+        "createdAt": 5,
+        "deleted": false
+      },
+      "s": {
+        "taskId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "completed": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "s6",
+      "type": "step",
+      "f": {
+        "taskId": "t01",
+        "title": "Same key as second",
+        "completed": 1,
+        "order": "W",
+        "createdAt": 6
+      },
+      "s": {
+        "taskId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "completed": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "x1",
+      "type": "label",
+      "f": {
+        "name": "A type the model does not know",
+        "order": "A"
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa"
+      }
+    }
+  ],
+  "lists": [
+    {
+      "id": "L0",
+      "name": "Same key as Groceries, lower id",
+      "order": "V",
+      "createdAt": 150
+    },
+    {
+      "id": "L1",
+      "name": "Groceries",
+      "order": "V",
+      "createdAt": 100
+    },
+    {
+      "id": "L4",
+      "name": "",
+      "order": "V",
+      "createdAt": 0
+    },
+    {
+      "id": "L2",
+      "name": "Work",
+      "order": "W",
+      "createdAt": 200
+    }
+  ],
+  "tasks": {
+    "t02": {
+      "id": "t02",
+      "listId": "inbox",
+      "title": "Inbox task above",
+      "note": "",
+      "important": true,
+      "completed": false,
+      "completedAt": null,
+      "myDay": true,
+      "dueDate": "2026-12-01",
+      "order": "U",
+      "createdAt": 900,
+      "steps": []
+    },
+    "t01": {
+      "id": "t01",
+      "listId": "inbox",
+      "title": "Inbox task",
+      "note": "remember the Milk",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "dueDate": null,
+      "order": "V",
+      "createdAt": 1000,
+      "steps": [
+        {
+          "id": "s2",
+          "taskId": "t01",
+          "title": "First step: eclairs",
+          "completed": true,
+          "order": "V",
+          "createdAt": 2
+        },
+        {
+          "id": "s1",
+          "taskId": "t01",
+          "title": "Second step",
+          "completed": false,
+          "order": "W",
+          "createdAt": 1
+        },
+        {
+          "id": "s6",
+          "taskId": "t01",
+          "title": "Same key as second",
+          "completed": true,
+          "order": "W",
+          "createdAt": 6
+        }
+      ]
+    },
+    "t14": {
+      "id": "t14",
+      "listId": "inbox",
+      "title": "Only a title",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "dueDate": null,
+      "order": "V",
+      "createdAt": 0,
+      "steps": []
+    },
+    "t09": {
+      "id": "t09",
+      "listId": "inbox",
+      "title": "Empty list id: the Tasks list",
+      "note": "",
+      "important": true,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "dueDate": "2026-12-25",
+      "order": "Va",
+      "createdAt": 600,
+      "steps": []
+    },
+    "t04": {
+      "id": "t04",
+      "listId": "inbox",
+      "title": "Done later",
+      "note": "",
+      "important": false,
+      "completed": true,
+      "completedAt": 6000,
+      "myDay": false,
+      "dueDate": null,
+      "order": "X",
+      "createdAt": 700,
+      "steps": []
+    },
+    "t03": {
+      "id": "t03",
+      "listId": "inbox",
+      "title": "Done earlier",
+      "note": "",
+      "important": true,
+      "completed": true,
+      "completedAt": 5000,
+      "myDay": true,
+      "dueDate": "2026-11-01",
+      "order": "W",
+      "createdAt": 800,
+      "steps": []
+    },
+    "t05": {
+      "id": "t05",
+      "listId": "L1",
+      "title": "Bread",
+      "note": "",
+      "important": true,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "dueDate": "2026-12-02",
+      "order": "V",
+      "createdAt": 1100,
+      "steps": []
+    },
+    "t15": {
+      "id": "t15",
+      "listId": "L1",
+      "title": "ÉCLAIRS",
+      "note": "",
+      "important": false,
+      "completed": true,
+      "completedAt": 6000,
+      "myDay": false,
+      "dueDate": null,
+      "order": "V1",
+      "createdAt": 1600,
+      "steps": []
+    },
+    "t06": {
+      "id": "t06",
+      "listId": "L1",
+      "title": "Eggs",
+      "note": "",
+      "important": false,
+      "completed": true,
+      "completedAt": 0,
+      "myDay": false,
+      "dueDate": null,
+      "order": "W",
+      "createdAt": 1200,
+      "steps": []
+    },
+    "t11": {
+      "id": "t11",
+      "listId": "L2",
+      "title": "Report",
+      "note": "",
+      "important": true,
+      "completed": false,
+      "completedAt": null,
+      "myDay": true,
+      "dueDate": "2026-12-01",
+      "order": "V",
+      "createdAt": 1500,
+      "steps": []
+    },
+    "t13": {
+      "id": "t13",
+      "listId": "L2",
+      "title": "Same key as Report, kept",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "dueDate": "2026-12-01",
+      "order": "V",
+      "createdAt": 1500,
+      "steps": []
+    },
+    "t17": {
+      "id": "t17",
+      "listId": "L2",
+      "title": "Completed, same time as another",
+      "note": "",
+      "important": false,
+      "completed": true,
+      "completedAt": 6000,
+      "myDay": false,
+      "dueDate": null,
+      "order": "U",
+      "createdAt": 1,
+      "steps": []
+    }
+  },
+  "views": {
+    "myday": {
+      "open": [
+        "t11",
+        "t02"
+      ],
+      "completed": [
+        "t03"
+      ]
+    },
+    "important": {
+      "open": [
+        "t11",
+        "t05",
+        "t02",
+        "t09"
+      ],
+      "completed": []
+    },
+    "planned": {
+      "open": [
+        "t11",
+        "t13",
+        "t02",
+        "t05",
+        "t09"
+      ],
+      "completed": []
+    },
+    "inbox": {
+      "open": [
+        "t02",
+        "t01",
+        "t14",
+        "t09"
+      ],
+      "completed": [
+        "t04",
+        "t03"
+      ]
+    },
+    "L0": {
+      "open": [],
+      "completed": []
+    },
+    "L1": {
+      "open": [
+        "t05"
+      ],
+      "completed": [
+        "t15",
+        "t06"
+      ]
+    },
+    "L4": {
+      "open": [],
+      "completed": []
+    },
+    "L2": {
+      "open": [
+        "t11",
+        "t13"
+      ],
+      "completed": [
+        "t17"
+      ]
+    },
+    "L3": {
+      "open": [],
+      "completed": []
+    },
+    "nowhere": {
+      "open": [],
+      "completed": []
+    }
+  },
+  "counts": {
+    "myday": 2,
+    "important": 4,
+    "planned": 5,
+    "inbox": 4,
+    "L0": 0,
+    "L1": 1,
+    "L4": 0,
+    "L2": 2
+  },
+  "search": {
+    "milk": {
+      "open": [
+        "t01"
+      ],
+      "completed": []
+    },
+    "MILK": {
+      "open": [
+        "t01"
+      ],
+      "completed": []
+    },
+    "  milk  ": {
+      "open": [
+        "t01"
+      ],
+      "completed": []
+    },
+    "éclairs": {
+      "open": [],
+      "completed": [
+        "t15"
+      ]
+    },
+    "eclairs": {
+      "open": [
+        "t01"
+      ],
+      "completed": []
+    },
+    "step": {
+      "open": [
+        "t01"
+      ],
+      "completed": []
+    },
+    "report": {
+      "open": [
+        "t11",
+        "t13"
+      ],
+      "completed": []
+    },
+    "": {
+      "open": [],
+      "completed": []
+    },
+    "   ": {
+      "open": [],
+      "completed": []
+    },
+    "no such thing": {
+      "open": [],
+      "completed": []
+    }
+  }
+}

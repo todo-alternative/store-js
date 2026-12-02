@@ -1,0 +1,993 @@
+{
+  "about": "Records and merging (formats.md section 1). `valid`: whether each value is a valid record. `merge`: starting from the `local` records, merging `incoming` (skipping invalid ones) gives `result` (sorted by id); `changed` is the ids of records that changed.",
+  "valid": [
+    {
+      "about": "a task",
+      "record": {
+        "id": "r1",
+        "type": "task",
+        "f": {
+          "title": "x"
+        },
+        "s": {
+          "title": "0mimdudc0-000-aaaaaaaa"
+        }
+      },
+      "valid": true
+    },
+    {
+      "about": "a type this version does not know",
+      "record": {
+        "id": "r1",
+        "type": "label",
+        "f": {
+          "colour": "red"
+        },
+        "s": {
+          "colour": "0mimdudc0-000-aaaaaaaa"
+        }
+      },
+      "valid": true
+    },
+    {
+      "about": "no fields",
+      "record": {
+        "id": "r1",
+        "type": "list",
+        "f": {},
+        "s": {}
+      },
+      "valid": true
+    },
+    {
+      "about": "a value with no stamp",
+      "record": {
+        "id": "r1",
+        "type": "task",
+        "f": {
+          "title": "x",
+          "note": "y"
+        },
+        "s": {
+          "title": "0mimdudc0-000-aaaaaaaa"
+        }
+      },
+      "valid": true
+    },
+    {
+      "about": "empty id",
+      "record": {
+        "id": "",
+        "type": "task",
+        "f": {
+          "title": "x"
+        },
+        "s": {
+          "title": "0mimdudc0-000-aaaaaaaa"
+        }
+      },
+      "valid": false
+    },
+    {
+      "about": "numeric id",
+      "record": {
+        "id": 7,
+        "type": "task",
+        "f": {
+          "title": "x"
+        },
+        "s": {
+          "title": "0mimdudc0-000-aaaaaaaa"
+        }
+      },
+      "valid": false
+    },
+    {
+      "about": "no type",
+      "record": {
+        "id": "r1",
+        "f": {
+          "title": "x"
+        },
+        "s": {
+          "title": "0mimdudc0-000-aaaaaaaa"
+        }
+      },
+      "valid": false
+    },
+    {
+      "about": "empty type",
+      "record": {
+        "id": "r1",
+        "type": "",
+        "f": {
+          "title": "x"
+        },
+        "s": {
+          "title": "0mimdudc0-000-aaaaaaaa"
+        }
+      },
+      "valid": false
+    },
+    {
+      "about": "no f",
+      "record": {
+        "id": "r1",
+        "type": "task",
+        "s": {}
+      },
+      "valid": false
+    },
+    {
+      "about": "f is null",
+      "record": {
+        "id": "r1",
+        "type": "task",
+        "f": null,
+        "s": {
+          "title": "0mimdudc0-000-aaaaaaaa"
+        }
+      },
+      "valid": false
+    },
+    {
+      "about": "no s",
+      "record": {
+        "id": "r1",
+        "type": "task",
+        "f": {}
+      },
+      "valid": false
+    },
+    {
+      "about": "s is a string",
+      "record": {
+        "id": "r1",
+        "type": "task",
+        "f": {
+          "title": "x"
+        },
+        "s": "x"
+      },
+      "valid": false
+    },
+    {
+      "about": "a stamp that is not a stamp",
+      "record": {
+        "id": "r1",
+        "type": "task",
+        "f": {
+          "title": "x"
+        },
+        "s": {
+          "title": "yesterday"
+        }
+      },
+      "valid": false
+    },
+    {
+      "about": "a stamp that is a number",
+      "record": {
+        "id": "r1",
+        "type": "task",
+        "f": {
+          "title": "x"
+        },
+        "s": {
+          "title": 1764547200000
+        }
+      },
+      "valid": false
+    },
+    {
+      "about": "null",
+      "record": null,
+      "valid": false
+    },
+    {
+      "about": "a string",
+      "record": "r1",
+      "valid": false
+    },
+    {
+      "about": "an array",
+      "record": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "x"
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "valid": false
+    }
+  ],
+  "merge": [
+    {
+      "about": "A record not held locally is taken as it is",
+      "local": [],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r1"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "A record not held locally keeps even a value with no stamp, as it is",
+      "local": [],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "x",
+            "note": "n"
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r1"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "x",
+            "note": "n"
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "A higher stamp wins, field by field",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy oat milk",
+            "important": true
+          },
+          "s": {
+            "title": "0mimdudc5-000-aaaaaaaa",
+            "important": "0mimdudbv-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r1"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy oat milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc5-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "A higher counter wins in the same millisecond",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "later"
+          },
+          "s": {
+            "title": "0mimdudc0-001-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r1"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "later",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-001-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "The node id breaks ties of time and counter",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "b node"
+          },
+          "s": {
+            "title": "0mimdudc0-000-bbbbbbbb"
+          }
+        },
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "note": "a node"
+          },
+          "s": {
+            "note": "0mimdudc0-000-0aaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r1"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "b node",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-bbbbbbbb",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "An equal stamp keeps the local value",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "something else"
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "A field not held locally is added",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "dueDate": "2025-12-24",
+            "futureField": {
+              "any": [
+                "json",
+                1.5,
+                null
+              ]
+            }
+          },
+          "s": {
+            "dueDate": "0mikyeio0-000-aaaaaaaa",
+            "futureField": "0mikyeio0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r1"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false,
+            "dueDate": "2025-12-24",
+            "futureField": {
+              "any": [
+                "json",
+                1.5,
+                null
+              ]
+            }
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mikyeio0-000-aaaaaaaa",
+            "futureField": "0mikyeio0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "An incoming value with no stamp is ignored when the record is held",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "x",
+            "note": "ignored"
+          },
+          "s": {
+            "title": "0mimdudc1-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r1"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "x",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc1-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "A record of a different type with the same id is ignored",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "list",
+          "f": {
+            "name": "A list"
+          },
+          "s": {
+            "name": "0mimdudc9-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Invalid records are skipped; valid ones in the same batch still merge",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "bad"
+          },
+          "s": {
+            "title": "not a stamp"
+          }
+        },
+        null,
+        {
+          "id": "r2",
+          "type": "step",
+          "f": {
+            "taskId": "r1",
+            "title": "ok"
+          },
+          "s": {
+            "taskId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r2"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "r2",
+          "type": "step",
+          "f": {
+            "taskId": "r1",
+            "title": "ok"
+          },
+          "s": {
+            "taskId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Several versions of one record in one batch all merge",
+      "local": [],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "one"
+          },
+          "s": {
+            "title": "0mimdudc1-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "two",
+            "note": "n"
+          },
+          "s": {
+            "title": "0mimdudc3-000-aaaaaaaa",
+            "note": "0mimdudc3-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "three"
+          },
+          "s": {
+            "title": "0mimdudc2-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r1"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "two",
+            "note": "n"
+          },
+          "s": {
+            "title": "0mimdudc3-000-aaaaaaaa",
+            "note": "0mimdudc3-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Merging what is already held changes nothing",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "Buy milk",
+            "note": "",
+            "important": false
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Types and fields this version does not know are kept, with their values exactly",
+      "local": [],
+      "incoming": [
+        {
+          "id": "x9",
+          "type": "label",
+          "f": {
+            "colour": "red",
+            "weight": 0.1,
+            "big": 9007199254740991,
+            "nested": {
+              "a": [
+                1,
+                {
+                  "b": true
+                }
+              ]
+            },
+            "text": "Ünïcödé ✓ 🙂 \"quoted\" \\ /",
+            "none": null
+          },
+          "s": {
+            "colour": "0mimdudc0-000-aaaaaaaa",
+            "weight": "0mimdudc0-000-aaaaaaaa",
+            "big": "0mimdudc0-000-aaaaaaaa",
+            "nested": "0mimdudc0-000-aaaaaaaa",
+            "text": "0mimdudc0-000-aaaaaaaa",
+            "none": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "x9"
+      ],
+      "result": [
+        {
+          "id": "x9",
+          "type": "label",
+          "f": {
+            "colour": "red",
+            "weight": 0.1,
+            "big": 9007199254740991,
+            "nested": {
+              "a": [
+                1,
+                {
+                  "b": true
+                }
+              ]
+            },
+            "text": "Ünïcödé ✓ 🙂 \"quoted\" \\ /",
+            "none": null
+          },
+          "s": {
+            "colour": "0mimdudc0-000-aaaaaaaa",
+            "weight": "0mimdudc0-000-aaaaaaaa",
+            "big": "0mimdudc0-000-aaaaaaaa",
+            "nested": "0mimdudc0-000-aaaaaaaa",
+            "text": "0mimdudc0-000-aaaaaaaa",
+            "none": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Deletion is a field like any other: a later edit to another field does not undo it",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "x",
+            "deleted": true
+          },
+          "s": {
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudca-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "y"
+          },
+          "s": {
+            "title": "0mimdudck-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [
+        "r1"
+      ],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "title": "y",
+            "deleted": true
+          },
+          "s": {
+            "title": "0mimdudck-000-aaaaaaaa",
+            "deleted": "0mimdudca-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "An earlier deletion does not win over a later restore",
+      "local": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "deleted": false
+          },
+          "s": {
+            "deleted": "0mimdudca-000-aaaaaaaa"
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "deleted": true
+          },
+          "s": {
+            "deleted": "0mimdudc5-000-aaaaaaaa"
+          }
+        }
+      ],
+      "changed": [],
+      "result": [
+        {
+          "id": "r1",
+          "type": "task",
+          "f": {
+            "deleted": false
+          },
+          "s": {
+            "deleted": "0mimdudca-000-aaaaaaaa"
+          }
+        }
+      ]
+    }
+  ]
+}
