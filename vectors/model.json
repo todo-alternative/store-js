@@ -558,6 +558,128 @@
       }
     },
     {
+      "id": "t20",
+      "type": "task",
+      "f": {
+        "listId": "L1",
+        "title": "Placed second in My Day",
+        "myDay": "2026-12-01",
+        "myDayOrder": "W",
+        "order": "A",
+        "createdAt": 50
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t21",
+      "type": "task",
+      "f": {
+        "listId": "L2",
+        "title": "Placed first in My Day, though last in its list",
+        "myDay": "2026-12-01",
+        "myDayOrder": "V",
+        "order": "z",
+        "createdAt": 40
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t22",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Same place in My Day as t20: by list order, then id",
+        "myDay": "2026-12-01",
+        "myDayOrder": "W",
+        "order": "B",
+        "createdAt": 9000
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t23",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "A place in My Day that is not a key: as if it had none",
+        "myDay": "2026-12-01",
+        "myDayOrder": "not a key!",
+        "order": "C",
+        "createdAt": 9500
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t24",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "A place in My Day left from yesterday",
+        "myDay": "2026-11-30",
+        "myDayOrder": "A",
+        "order": "D",
+        "createdAt": 30
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t25",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Done, with a place in My Day",
+        "completedAt": 7000,
+        "myDay": "2026-12-01",
+        "myDayOrder": "A",
+        "order": "E",
+        "createdAt": 20
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "myDay": "0mimdudc0-000-aaaaaaaa",
+        "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
       "id": "s1",
       "type": "step",
       "f": {
@@ -715,6 +837,51 @@
     }
   ],
   "tasks": {
+    "t22": {
+      "id": "t22",
+      "listId": "inbox",
+      "title": "Same place in My Day as t20: by list order, then id",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": true,
+      "myDayOrder": "W",
+      "dueDate": null,
+      "order": "B",
+      "createdAt": 9000,
+      "steps": []
+    },
+    "t23": {
+      "id": "t23",
+      "listId": "inbox",
+      "title": "A place in My Day that is not a key: as if it had none",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": true,
+      "myDayOrder": null,
+      "dueDate": null,
+      "order": "C",
+      "createdAt": 9500,
+      "steps": []
+    },
+    "t24": {
+      "id": "t24",
+      "listId": "inbox",
+      "title": "A place in My Day left from yesterday",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": "A",
+      "dueDate": null,
+      "order": "D",
+      "createdAt": 30,
+      "steps": []
+    },
     "t02": {
       "id": "t02",
       "listId": "inbox",
@@ -724,6 +891,7 @@
       "completed": false,
       "completedAt": null,
       "myDay": true,
+      "myDayOrder": null,
       "dueDate": "2026-12-01",
       "order": "U",
       "createdAt": 900,
@@ -738,6 +906,7 @@
       "completed": false,
       "completedAt": null,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": null,
       "order": "V",
       "createdAt": 1000,
@@ -777,6 +946,7 @@
       "completed": false,
       "completedAt": null,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": null,
       "order": "V",
       "createdAt": 0,
@@ -791,6 +961,7 @@
       "completed": false,
       "completedAt": null,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": null,
       "order": "V2",
       "createdAt": 1795964400000,
@@ -805,6 +976,7 @@
       "completed": false,
       "completedAt": null,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": null,
       "order": "V3",
       "createdAt": 1795446000000,
@@ -819,9 +991,25 @@
       "completed": false,
       "completedAt": null,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": "2026-12-25",
       "order": "Va",
       "createdAt": 600,
+      "steps": []
+    },
+    "t25": {
+      "id": "t25",
+      "listId": "inbox",
+      "title": "Done, with a place in My Day",
+      "note": "",
+      "important": false,
+      "completed": true,
+      "completedAt": 7000,
+      "myDay": true,
+      "myDayOrder": "A",
+      "dueDate": null,
+      "order": "E",
+      "createdAt": 20,
       "steps": []
     },
     "t04": {
@@ -833,6 +1021,7 @@
       "completed": true,
       "completedAt": 6000,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": null,
       "order": "X",
       "createdAt": 700,
@@ -847,9 +1036,25 @@
       "completed": true,
       "completedAt": 5000,
       "myDay": true,
+      "myDayOrder": null,
       "dueDate": "2026-11-01",
       "order": "W",
       "createdAt": 800,
+      "steps": []
+    },
+    "t20": {
+      "id": "t20",
+      "listId": "L1",
+      "title": "Placed second in My Day",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": true,
+      "myDayOrder": "W",
+      "dueDate": null,
+      "order": "A",
+      "createdAt": 50,
       "steps": []
     },
     "t05": {
@@ -861,6 +1066,7 @@
       "completed": false,
       "completedAt": null,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": "2026-12-02",
       "order": "V",
       "createdAt": 1100,
@@ -875,6 +1081,7 @@
       "completed": true,
       "completedAt": 6000,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": null,
       "order": "V1",
       "createdAt": 1600,
@@ -889,6 +1096,7 @@
       "completed": true,
       "completedAt": 0,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": null,
       "order": "W",
       "createdAt": 1200,
@@ -903,6 +1111,7 @@
       "completed": false,
       "completedAt": null,
       "myDay": true,
+      "myDayOrder": null,
       "dueDate": "2026-12-01",
       "order": "V",
       "createdAt": 1500,
@@ -917,9 +1126,25 @@
       "completed": false,
       "completedAt": null,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": "2026-12-01",
       "order": "V",
       "createdAt": 1500,
+      "steps": []
+    },
+    "t21": {
+      "id": "t21",
+      "listId": "L2",
+      "title": "Placed first in My Day, though last in its list",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": true,
+      "myDayOrder": "V",
+      "dueDate": null,
+      "order": "z",
+      "createdAt": 40,
       "steps": []
     },
     "t17": {
@@ -931,6 +1156,7 @@
       "completed": true,
       "completedAt": 6000,
       "myDay": false,
+      "myDayOrder": null,
       "dueDate": null,
       "order": "U",
       "createdAt": 1,
@@ -940,10 +1166,15 @@
   "views": {
     "myday": {
       "open": [
+        "t21",
+        "t20",
+        "t22",
+        "t23",
         "t11",
         "t02"
       ],
       "completed": [
+        "t25",
         "t03"
       ]
     },
@@ -968,6 +1199,9 @@
     },
     "inbox": {
       "open": [
+        "t22",
+        "t23",
+        "t24",
         "t02",
         "t01",
         "t14",
@@ -976,6 +1210,7 @@
         "t09"
       ],
       "completed": [
+        "t25",
         "t04",
         "t03"
       ]
@@ -986,6 +1221,7 @@
     },
     "L1": {
       "open": [
+        "t20",
         "t05"
       ],
       "completed": [
@@ -1000,7 +1236,8 @@
     "L2": {
       "open": [
         "t11",
-        "t13"
+        "t13",
+        "t21"
       ],
       "completed": [
         "t17"
@@ -1016,14 +1253,14 @@
     }
   },
   "counts": {
-    "myday": 2,
+    "myday": 6,
     "important": 4,
     "planned": 5,
-    "inbox": 6,
+    "inbox": 9,
     "L0": 0,
-    "L1": 1,
+    "L1": 2,
     "L4": 0,
-    "L2": 2
+    "L2": 3
   },
   "search": {
     "milk": {
@@ -1086,7 +1323,8 @@
     {
       "group": "yesterday",
       "tasks": [
-        "t05"
+        "t05",
+        "t24"
       ]
     },
     {

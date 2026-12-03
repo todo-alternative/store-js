@@ -349,6 +349,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115720000,
@@ -361,6 +362,7 @@
                 "important": "0mx4gxb9c-000-testnode",
                 "completedAt": "0mx4gxb9c-000-testnode",
                 "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
@@ -390,6 +392,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115780000,
@@ -402,6 +405,7 @@
                 "important": "0mx4gylk0-000-testnode",
                 "completedAt": "0mx4gylk0-000-testnode",
                 "myDay": "0mx4gylk0-000-testnode",
+                "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
@@ -435,6 +439,7 @@
                 "important": true,
                 "completedAt": null,
                 "myDay": "2026-12-01",
+                "myDayOrder": "V",
                 "dueDate": "2026-12-03",
                 "order": "U",
                 "createdAt": 1796115840000,
@@ -447,6 +452,7 @@
                 "important": "0mx4gzvuo-000-testnode",
                 "completedAt": "0mx4gzvuo-000-testnode",
                 "myDay": "0mx4gzvuo-000-testnode",
+                "myDayOrder": "0mx4gzvuo-000-testnode",
                 "dueDate": "0mx4gzvuo-000-testnode",
                 "order": "0mx4gzvuo-000-testnode",
                 "createdAt": "0mx4gzvuo-000-testnode",
@@ -487,6 +493,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115720000,
@@ -499,6 +506,7 @@
                 "important": "0mx4gxb9c-000-testnode",
                 "completedAt": "0mx4gxb9c-000-testnode",
                 "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
@@ -550,6 +558,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": "2026-12-02",
                 "order": "V",
                 "createdAt": 1796115720000,
@@ -562,6 +571,7 @@
                 "important": "0mx4gxb9c-000-testnode",
                 "completedAt": "0mx4gxb9c-000-testnode",
                 "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4h6bc0-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
@@ -590,6 +600,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115720000,
@@ -602,6 +613,7 @@
                 "important": "0mx4gxb9c-000-testnode",
                 "completedAt": "0mx4gxb9c-000-testnode",
                 "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4h7lmo-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
@@ -630,6 +642,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "T",
                 "createdAt": 1796115720000,
@@ -642,6 +655,7 @@
                 "important": "0mx4gxb9c-000-testnode",
                 "completedAt": "0mx4gxb9c-000-testnode",
                 "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4h7lmo-000-testnode",
                 "order": "0mx4h8vxc-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
@@ -679,6 +693,7 @@
                 "important": false,
                 "completedAt": 1796116380000,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115780000,
@@ -691,6 +706,7 @@
                 "important": "0mx4gylk0-000-testnode",
                 "completedAt": "0mx4hbgio-000-testnode",
                 "myDay": "0mx4gylk0-000-testnode",
+                "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
@@ -726,6 +742,7 @@
                 "important": true,
                 "completedAt": 1796116380000,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115780000,
@@ -738,6 +755,7 @@
                 "important": "0mx4he140-000-testnode",
                 "completedAt": "0mx4hbgio-000-testnode",
                 "myDay": "0mx4gylk0-000-testnode",
+                "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
@@ -764,6 +782,7 @@
                 "important": true,
                 "completedAt": 1796116380000,
                 "myDay": "2026-12-01",
+                "myDayOrder": "U",
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115780000,
@@ -776,6 +795,7 @@
                 "important": "0mx4he140-000-testnode",
                 "completedAt": "0mx4hbgio-000-testnode",
                 "myDay": "0mx4hfbeo-000-testnode",
+                "myDayOrder": "0mx4hfbeo-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
@@ -786,6 +806,15 @@
         },
         {
           "now": 1796116620000,
+          "op": "setMyDay",
+          "args": [
+            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            true
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116680000,
           "op": "setMyDay",
           "args": [
             "9de616b9-acba-43df-b8d3-421515f24d23",
@@ -802,6 +831,7 @@
                 "important": true,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": "V",
                 "dueDate": "2026-12-03",
                 "order": "U",
                 "createdAt": 1796115840000,
@@ -813,7 +843,8 @@
                 "note": "0mx4gzvuo-000-testnode",
                 "important": "0mx4gzvuo-000-testnode",
                 "completedAt": "0mx4gzvuo-000-testnode",
-                "myDay": "0mx4hglpc-000-testnode",
+                "myDay": "0mx4hhw00-000-testnode",
+                "myDayOrder": "0mx4gzvuo-000-testnode",
                 "dueDate": "0mx4gzvuo-000-testnode",
                 "order": "0mx4gzvuo-000-testnode",
                 "createdAt": "0mx4gzvuo-000-testnode",
@@ -823,7 +854,16 @@
           ]
         },
         {
-          "now": 1796116680000,
+          "now": 1796116740000,
+          "op": "setMyDay",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23",
+            false
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116800000,
           "op": "setCompleted",
           "args": [
             "9133ea75-58d0-440c-b930-eae6b1cd41bd",
@@ -840,6 +880,7 @@
                 "important": true,
                 "completedAt": null,
                 "myDay": "2026-12-01",
+                "myDayOrder": "U",
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115780000,
@@ -850,8 +891,9 @@
                 "title": "0mx4gylk0-000-testnode",
                 "note": "0mx4gylk0-000-testnode",
                 "important": "0mx4he140-000-testnode",
-                "completedAt": "0mx4hhw00-000-testnode",
+                "completedAt": "0mx4hkglc-000-testnode",
                 "myDay": "0mx4hfbeo-000-testnode",
+                "myDayOrder": "0mx4hfbeo-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
@@ -861,7 +903,7 @@
           ]
         },
         {
-          "now": 1796116740000,
+          "now": 1796116860000,
           "op": "deleteTask",
           "args": [
             "9de616b9-acba-43df-b8d3-421515f24d23"
@@ -877,6 +919,7 @@
                 "important": true,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": "V",
                 "dueDate": "2026-12-03",
                 "order": "U",
                 "createdAt": 1796115840000,
@@ -888,17 +931,18 @@
                 "note": "0mx4gzvuo-000-testnode",
                 "important": "0mx4gzvuo-000-testnode",
                 "completedAt": "0mx4gzvuo-000-testnode",
-                "myDay": "0mx4hglpc-000-testnode",
+                "myDay": "0mx4hhw00-000-testnode",
+                "myDayOrder": "0mx4gzvuo-000-testnode",
                 "dueDate": "0mx4gzvuo-000-testnode",
                 "order": "0mx4gzvuo-000-testnode",
                 "createdAt": "0mx4gzvuo-000-testnode",
-                "deleted": "0mx4hj6ao-000-testnode"
+                "deleted": "0mx4hlqw0-000-testnode"
               }
             }
           ]
         },
         {
-          "now": 1796116800000,
+          "now": 1796116920000,
           "op": "setImportant",
           "args": [
             "9de616b9-acba-43df-b8d3-421515f24d23",
@@ -918,6 +962,7 @@
             "important": false,
             "completedAt": null,
             "myDay": null,
+            "myDayOrder": null,
             "dueDate": null,
             "order": "T",
             "createdAt": 1796115720000,
@@ -930,6 +975,7 @@
             "important": "0mx4gxb9c-000-testnode",
             "completedAt": "0mx4gxb9c-000-testnode",
             "myDay": "0mx4gxb9c-000-testnode",
+            "myDayOrder": "0mx4gxb9c-000-testnode",
             "dueDate": "0mx4h7lmo-000-testnode",
             "order": "0mx4h8vxc-000-testnode",
             "createdAt": "0mx4gxb9c-000-testnode",
@@ -946,6 +992,7 @@
             "important": true,
             "completedAt": null,
             "myDay": "2026-12-01",
+            "myDayOrder": "U",
             "dueDate": null,
             "order": "V",
             "createdAt": 1796115780000,
@@ -956,8 +1003,9 @@
             "title": "0mx4gylk0-000-testnode",
             "note": "0mx4gylk0-000-testnode",
             "important": "0mx4he140-000-testnode",
-            "completedAt": "0mx4hhw00-000-testnode",
+            "completedAt": "0mx4hkglc-000-testnode",
             "myDay": "0mx4hfbeo-000-testnode",
+            "myDayOrder": "0mx4hfbeo-000-testnode",
             "dueDate": "0mx4gylk0-000-testnode",
             "order": "0mx4gylk0-000-testnode",
             "createdAt": "0mx4gylk0-000-testnode",
@@ -974,6 +1022,7 @@
             "important": true,
             "completedAt": null,
             "myDay": null,
+            "myDayOrder": "V",
             "dueDate": "2026-12-03",
             "order": "U",
             "createdAt": 1796115840000,
@@ -985,11 +1034,12 @@
             "note": "0mx4gzvuo-000-testnode",
             "important": "0mx4gzvuo-000-testnode",
             "completedAt": "0mx4gzvuo-000-testnode",
-            "myDay": "0mx4hglpc-000-testnode",
+            "myDay": "0mx4hhw00-000-testnode",
+            "myDayOrder": "0mx4gzvuo-000-testnode",
             "dueDate": "0mx4gzvuo-000-testnode",
             "order": "0mx4gzvuo-000-testnode",
             "createdAt": "0mx4gzvuo-000-testnode",
-            "deleted": "0mx4hj6ao-000-testnode"
+            "deleted": "0mx4hlqw0-000-testnode"
           }
         },
         {
@@ -1035,6 +1085,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115660000,
@@ -1047,6 +1098,7 @@
                 "important": "0mx4gw0yo-000-testnode",
                 "completedAt": "0mx4gw0yo-000-testnode",
                 "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
@@ -1075,6 +1127,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "U",
                 "createdAt": 1796115720000,
@@ -1087,6 +1140,7 @@
                 "important": "0mx4gxb9c-000-testnode",
                 "completedAt": "0mx4gxb9c-000-testnode",
                 "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
@@ -1115,6 +1169,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "T",
                 "createdAt": 1796115780000,
@@ -1127,6 +1182,7 @@
                 "important": "0mx4gylk0-000-testnode",
                 "completedAt": "0mx4gylk0-000-testnode",
                 "myDay": "0mx4gylk0-000-testnode",
+                "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
@@ -1155,6 +1211,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "W",
                 "createdAt": 1796115780000,
@@ -1167,6 +1224,7 @@
                 "important": "0mx4gylk0-000-testnode",
                 "completedAt": "0mx4gylk0-000-testnode",
                 "myDay": "0mx4gylk0-000-testnode",
+                "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
                 "order": "0mx4gzvuo-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
@@ -1195,6 +1253,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "T",
                 "createdAt": 1796115660000,
@@ -1207,6 +1266,7 @@
                 "important": "0mx4gw0yo-000-testnode",
                 "completedAt": "0mx4gw0yo-000-testnode",
                 "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
                 "order": "0mx4h165c-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
@@ -1244,6 +1304,7 @@
                 "important": false,
                 "completedAt": 1796116020000,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "T",
                 "createdAt": 1796115660000,
@@ -1256,6 +1317,7 @@
                 "important": "0mx4gw0yo-000-testnode",
                 "completedAt": "0mx4h3qqo-000-testnode",
                 "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
                 "order": "0mx4h165c-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
@@ -1284,6 +1346,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "T",
                 "createdAt": 1796116080000,
@@ -1296,6 +1359,7 @@
                 "important": "0mx4h511c-000-testnode",
                 "completedAt": "0mx4h511c-000-testnode",
                 "myDay": "0mx4h511c-000-testnode",
+                "myDayOrder": "0mx4h511c-000-testnode",
                 "dueDate": "0mx4h511c-000-testnode",
                 "order": "0mx4h511c-000-testnode",
                 "createdAt": "0mx4h511c-000-testnode",
@@ -1324,6 +1388,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "X",
                 "createdAt": 1796116080000,
@@ -1336,6 +1401,7 @@
                 "important": "0mx4h511c-000-testnode",
                 "completedAt": "0mx4h511c-000-testnode",
                 "myDay": "0mx4h511c-000-testnode",
+                "myDayOrder": "0mx4h511c-000-testnode",
                 "dueDate": "0mx4h511c-000-testnode",
                 "order": "0mx4h6bc0-000-testnode",
                 "createdAt": "0mx4h511c-000-testnode",
@@ -1356,6 +1422,7 @@
             "important": false,
             "completedAt": null,
             "myDay": null,
+            "myDayOrder": null,
             "dueDate": null,
             "order": "X",
             "createdAt": 1796116080000,
@@ -1368,6 +1435,7 @@
             "important": "0mx4h511c-000-testnode",
             "completedAt": "0mx4h511c-000-testnode",
             "myDay": "0mx4h511c-000-testnode",
+            "myDayOrder": "0mx4h511c-000-testnode",
             "dueDate": "0mx4h511c-000-testnode",
             "order": "0mx4h6bc0-000-testnode",
             "createdAt": "0mx4h511c-000-testnode",
@@ -1384,6 +1452,7 @@
             "important": false,
             "completedAt": null,
             "myDay": null,
+            "myDayOrder": null,
             "dueDate": null,
             "order": "W",
             "createdAt": 1796115780000,
@@ -1396,6 +1465,7 @@
             "important": "0mx4gylk0-000-testnode",
             "completedAt": "0mx4gylk0-000-testnode",
             "myDay": "0mx4gylk0-000-testnode",
+            "myDayOrder": "0mx4gylk0-000-testnode",
             "dueDate": "0mx4gylk0-000-testnode",
             "order": "0mx4gzvuo-000-testnode",
             "createdAt": "0mx4gylk0-000-testnode",
@@ -1412,6 +1482,7 @@
             "important": false,
             "completedAt": null,
             "myDay": null,
+            "myDayOrder": null,
             "dueDate": null,
             "order": "U",
             "createdAt": 1796115720000,
@@ -1424,6 +1495,7 @@
             "important": "0mx4gxb9c-000-testnode",
             "completedAt": "0mx4gxb9c-000-testnode",
             "myDay": "0mx4gxb9c-000-testnode",
+            "myDayOrder": "0mx4gxb9c-000-testnode",
             "dueDate": "0mx4gxb9c-000-testnode",
             "order": "0mx4gxb9c-000-testnode",
             "createdAt": "0mx4gxb9c-000-testnode",
@@ -1440,6 +1512,7 @@
             "important": false,
             "completedAt": 1796116020000,
             "myDay": null,
+            "myDayOrder": null,
             "dueDate": null,
             "order": "T",
             "createdAt": 1796115660000,
@@ -1452,8 +1525,659 @@
             "important": "0mx4gw0yo-000-testnode",
             "completedAt": "0mx4h3qqo-000-testnode",
             "myDay": "0mx4gw0yo-000-testnode",
+            "myDayOrder": "0mx4gw0yo-000-testnode",
             "dueDate": "0mx4gw0yo-000-testnode",
             "order": "0mx4h165c-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        }
+      ]
+    },
+    {
+      "about": "My Day order: tasks go to the top of My Day when added to it; moving within My Day leaves the order in the list alone",
+      "node": "testnode",
+      "initial": [],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "one",
+              "myDay": true
+            }
+          ],
+          "returns": "eca9a3a6-f585-4070-afec-a8b14761291e",
+          "changed": [
+            {
+              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "one",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "V",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4gw0yo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115720000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "two"
+            }
+          ],
+          "returns": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+          "changed": [
+            {
+              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "two",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "myDayOrder": null,
+                "dueDate": null,
+                "order": "U",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "note": "0mx4gxb9c-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115780000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "three",
+              "myDay": true
+            }
+          ],
+          "returns": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+          "changed": [
+            {
+              "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "three",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "U",
+                "dueDate": null,
+                "order": "T",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "note": "0mx4gylk0-000-testnode",
+                "important": "0mx4gylk0-000-testnode",
+                "completedAt": "0mx4gylk0-000-testnode",
+                "myDay": "0mx4gylk0-000-testnode",
+                "myDayOrder": "0mx4gylk0-000-testnode",
+                "dueDate": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115840000,
+          "op": "setMyDay",
+          "args": [
+            "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+            true
+          ],
+          "changed": [
+            {
+              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "two",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "T",
+                "dueDate": null,
+                "order": "U",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "note": "0mx4gxb9c-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gzvuo-000-testnode",
+                "myDayOrder": "0mx4gzvuo-000-testnode",
+                "dueDate": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115900000,
+          "op": "moveInMyDay",
+          "args": [
+            "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+            {
+              "before": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "two",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "W",
+                "dueDate": null,
+                "order": "U",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "note": "0mx4gxb9c-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gzvuo-000-testnode",
+                "myDayOrder": "0mx4h165c-000-testnode",
+                "dueDate": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115960000,
+          "op": "moveInMyDay",
+          "args": [
+            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            {
+              "before": "8460be85-f612-4754-b4fa-83cab99d6cd8"
+            }
+          ],
+          "changed": [
+            {
+              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "one",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "T",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4gw0yo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4h2gg0-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116020000,
+          "op": "moveInMyDay",
+          "args": [
+            "8460be85-f612-4754-b4fa-83cab99d6cd8",
+            {
+              "before": "8460be85-f612-4754-b4fa-83cab99d6cd8"
+            }
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116080000,
+          "op": "moveInMyDay",
+          "args": [
+            "8460be85-f612-4754-b4fa-83cab99d6cd8",
+            {
+              "before": "no such task"
+            }
+          ],
+          "changed": [
+            {
+              "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "three",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "X",
+                "dueDate": null,
+                "order": "T",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gylk0-000-testnode",
+                "title": "0mx4gylk0-000-testnode",
+                "note": "0mx4gylk0-000-testnode",
+                "important": "0mx4gylk0-000-testnode",
+                "completedAt": "0mx4gylk0-000-testnode",
+                "myDay": "0mx4gylk0-000-testnode",
+                "myDayOrder": "0mx4h511c-000-testnode",
+                "dueDate": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116140000,
+          "op": "setMyDay",
+          "args": [
+            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            false
+          ],
+          "changed": [
+            {
+              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "one",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "myDayOrder": "T",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4gw0yo-000-testnode",
+                "myDay": "0mx4h6bc0-000-testnode",
+                "myDayOrder": "0mx4h2gg0-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116200000,
+          "op": "moveInMyDay",
+          "args": [
+            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            {
+              "before": "63d8caa4-5aaf-471e-8664-faed8bfb3dae"
+            }
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116260000,
+          "op": "setMyDay",
+          "args": [
+            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            true
+          ],
+          "changed": [
+            {
+              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "one",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "V",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4gw0yo-000-testnode",
+                "myDay": "0mx4h8vxc-000-testnode",
+                "myDayOrder": "0mx4h8vxc-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116320000,
+          "op": "setCompleted",
+          "args": [
+            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            true
+          ],
+          "changed": [
+            {
+              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "one",
+                "note": "",
+                "important": false,
+                "completedAt": 1796116320000,
+                "myDay": "2026-12-01",
+                "myDayOrder": "V",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4ha680-000-testnode",
+                "myDay": "0mx4h8vxc-000-testnode",
+                "myDayOrder": "0mx4h8vxc-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116380000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "four",
+              "myDay": true
+            }
+          ],
+          "returns": "dc7ec726-df22-457a-af95-ef4ee56b2065",
+          "changed": [
+            {
+              "id": "dc7ec726-df22-457a-af95-ef4ee56b2065",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "four",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "V",
+                "dueDate": null,
+                "order": "S",
+                "createdAt": 1796116380000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4hbgio-000-testnode",
+                "title": "0mx4hbgio-000-testnode",
+                "note": "0mx4hbgio-000-testnode",
+                "important": "0mx4hbgio-000-testnode",
+                "completedAt": "0mx4hbgio-000-testnode",
+                "myDay": "0mx4hbgio-000-testnode",
+                "myDayOrder": "0mx4hbgio-000-testnode",
+                "dueDate": "0mx4hbgio-000-testnode",
+                "order": "0mx4hbgio-000-testnode",
+                "createdAt": "0mx4hbgio-000-testnode",
+                "deleted": "0mx4hbgio-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116440000,
+          "op": "moveTask",
+          "args": [
+            "dc7ec726-df22-457a-af95-ef4ee56b2065",
+            {
+              "before": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "dc7ec726-df22-457a-af95-ef4ee56b2065",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "four",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "V",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1796116380000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4hbgio-000-testnode",
+                "title": "0mx4hbgio-000-testnode",
+                "note": "0mx4hbgio-000-testnode",
+                "important": "0mx4hbgio-000-testnode",
+                "completedAt": "0mx4hbgio-000-testnode",
+                "myDay": "0mx4hbgio-000-testnode",
+                "myDayOrder": "0mx4hbgio-000-testnode",
+                "dueDate": "0mx4hbgio-000-testnode",
+                "order": "0mx4hcqtc-000-testnode",
+                "createdAt": "0mx4hbgio-000-testnode",
+                "deleted": "0mx4hbgio-000-testnode"
+              }
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "two",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "W",
+            "dueDate": null,
+            "order": "U",
+            "createdAt": 1796115720000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gxb9c-000-testnode",
+            "title": "0mx4gxb9c-000-testnode",
+            "note": "0mx4gxb9c-000-testnode",
+            "important": "0mx4gxb9c-000-testnode",
+            "completedAt": "0mx4gxb9c-000-testnode",
+            "myDay": "0mx4gzvuo-000-testnode",
+            "myDayOrder": "0mx4h165c-000-testnode",
+            "dueDate": "0mx4gxb9c-000-testnode",
+            "order": "0mx4gxb9c-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4gxb9c-000-testnode"
+          }
+        },
+        {
+          "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "three",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "X",
+            "dueDate": null,
+            "order": "T",
+            "createdAt": 1796115780000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gylk0-000-testnode",
+            "title": "0mx4gylk0-000-testnode",
+            "note": "0mx4gylk0-000-testnode",
+            "important": "0mx4gylk0-000-testnode",
+            "completedAt": "0mx4gylk0-000-testnode",
+            "myDay": "0mx4gylk0-000-testnode",
+            "myDayOrder": "0mx4h511c-000-testnode",
+            "dueDate": "0mx4gylk0-000-testnode",
+            "order": "0mx4gylk0-000-testnode",
+            "createdAt": "0mx4gylk0-000-testnode",
+            "deleted": "0mx4gylk0-000-testnode"
+          }
+        },
+        {
+          "id": "dc7ec726-df22-457a-af95-ef4ee56b2065",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "four",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "V",
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 1796116380000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4hbgio-000-testnode",
+            "title": "0mx4hbgio-000-testnode",
+            "note": "0mx4hbgio-000-testnode",
+            "important": "0mx4hbgio-000-testnode",
+            "completedAt": "0mx4hbgio-000-testnode",
+            "myDay": "0mx4hbgio-000-testnode",
+            "myDayOrder": "0mx4hbgio-000-testnode",
+            "dueDate": "0mx4hbgio-000-testnode",
+            "order": "0mx4hcqtc-000-testnode",
+            "createdAt": "0mx4hbgio-000-testnode",
+            "deleted": "0mx4hbgio-000-testnode"
+          }
+        },
+        {
+          "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "one",
+            "note": "",
+            "important": false,
+            "completedAt": 1796116320000,
+            "myDay": "2026-12-01",
+            "myDayOrder": "V",
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 1796115660000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gw0yo-000-testnode",
+            "title": "0mx4gw0yo-000-testnode",
+            "note": "0mx4gw0yo-000-testnode",
+            "important": "0mx4gw0yo-000-testnode",
+            "completedAt": "0mx4ha680-000-testnode",
+            "myDay": "0mx4h8vxc-000-testnode",
+            "myDayOrder": "0mx4h8vxc-000-testnode",
+            "dueDate": "0mx4gw0yo-000-testnode",
+            "order": "0mx4gw0yo-000-testnode",
             "createdAt": "0mx4gw0yo-000-testnode",
             "deleted": "0mx4gw0yo-000-testnode"
           }
@@ -1473,10 +2197,10 @@
               "title": "Trip"
             }
           ],
-          "returns": "eca9a3a6-f585-4070-afec-a8b14761291e",
+          "returns": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
           "changed": [
             {
-              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "id": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1485,6 +2209,7 @@
                 "important": false,
                 "completedAt": null,
                 "myDay": null,
+                "myDayOrder": null,
                 "dueDate": null,
                 "order": "V",
                 "createdAt": 1796115660000,
@@ -1497,6 +2222,7 @@
                 "important": "0mx4gw0yo-000-testnode",
                 "completedAt": "0mx4gw0yo-000-testnode",
                 "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
@@ -1509,16 +2235,16 @@
           "now": 1796115720000,
           "op": "addStep",
           "args": [
-            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
             " Book train "
           ],
-          "returns": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+          "returns": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
           "changed": [
             {
-              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
               "type": "step",
               "f": {
-                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
                 "title": "Book train",
                 "completed": false,
                 "order": "V",
@@ -1540,16 +2266,16 @@
           "now": 1796115780000,
           "op": "addStep",
           "args": [
-            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
             "Pack"
           ],
-          "returns": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+          "returns": "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
           "changed": [
             {
-              "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+              "id": "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
               "type": "step",
               "f": {
-                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
                 "title": "Pack",
                 "completed": false,
                 "order": "W",
@@ -1571,7 +2297,7 @@
           "now": 1796115840000,
           "op": "addStep",
           "args": [
-            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
             "  "
           ],
           "returns": null,
@@ -1591,17 +2317,17 @@
           "now": 1796115960000,
           "op": "updateStep",
           "args": [
-            "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+            "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
             {
               "completed": true
             }
           ],
           "changed": [
             {
-              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
               "type": "step",
               "f": {
-                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
                 "title": "Book train",
                 "completed": true,
                 "order": "V",
@@ -1623,7 +2349,7 @@
           "now": 1796116020000,
           "op": "updateStep",
           "args": [
-            "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+            "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
             {
               "title": "Book the train",
               "completed": true
@@ -1631,10 +2357,10 @@
           ],
           "changed": [
             {
-              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
               "type": "step",
               "f": {
-                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
                 "title": "Book the train",
                 "completed": true,
                 "order": "V",
@@ -1656,17 +2382,17 @@
           "now": 1796116080000,
           "op": "moveStep",
           "args": [
-            "8460be85-f612-4754-b4fa-83cab99d6cd8",
+            "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
             {
-              "before": "63d8caa4-5aaf-471e-8664-faed8bfb3dae"
+              "before": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a"
             }
           ],
           "changed": [
             {
-              "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+              "id": "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
               "type": "step",
               "f": {
-                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
                 "title": "Pack",
                 "completed": false,
                 "order": "U",
@@ -1688,14 +2414,14 @@
           "now": 1796116140000,
           "op": "deleteStep",
           "args": [
-            "63d8caa4-5aaf-471e-8664-faed8bfb3dae"
+            "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a"
           ],
           "changed": [
             {
-              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
               "type": "step",
               "f": {
-                "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
                 "title": "Book the train",
                 "completed": true,
                 "order": "V",
@@ -1716,30 +2442,10 @@
       ],
       "final": [
         {
-          "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+          "id": "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
           "type": "step",
           "f": {
-            "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
-            "title": "Book the train",
-            "completed": true,
-            "order": "V",
-            "createdAt": 1796115720000,
-            "deleted": true
-          },
-          "s": {
-            "taskId": "0mx4gxb9c-000-testnode",
-            "title": "0mx4h3qqo-000-testnode",
-            "completed": "0mx4h2gg0-000-testnode",
-            "order": "0mx4gxb9c-000-testnode",
-            "createdAt": "0mx4gxb9c-000-testnode",
-            "deleted": "0mx4h6bc0-000-testnode"
-          }
-        },
-        {
-          "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
-          "type": "step",
-          "f": {
-            "taskId": "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
             "title": "Pack",
             "completed": false,
             "order": "U",
@@ -1756,7 +2462,7 @@
           }
         },
         {
-          "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+          "id": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -1765,6 +2471,7 @@
             "important": false,
             "completedAt": null,
             "myDay": null,
+            "myDayOrder": null,
             "dueDate": null,
             "order": "V",
             "createdAt": 1796115660000,
@@ -1777,10 +2484,31 @@
             "important": "0mx4gw0yo-000-testnode",
             "completedAt": "0mx4gw0yo-000-testnode",
             "myDay": "0mx4gw0yo-000-testnode",
+            "myDayOrder": "0mx4gw0yo-000-testnode",
             "dueDate": "0mx4gw0yo-000-testnode",
             "order": "0mx4gw0yo-000-testnode",
             "createdAt": "0mx4gw0yo-000-testnode",
             "deleted": "0mx4gw0yo-000-testnode"
+          }
+        },
+        {
+          "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
+          "type": "step",
+          "f": {
+            "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+            "title": "Book the train",
+            "completed": true,
+            "order": "V",
+            "createdAt": 1796115720000,
+            "deleted": true
+          },
+          "s": {
+            "taskId": "0mx4gxb9c-000-testnode",
+            "title": "0mx4h3qqo-000-testnode",
+            "completed": "0mx4h2gg0-000-testnode",
+            "order": "0mx4gxb9c-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4h6bc0-000-testnode"
           }
         }
       ]
@@ -2137,6 +2865,626 @@
             "myDay": "0mimdudc0-000-aaaaaaaa",
             "dueDate": "0mimdudc0-000-aaaaaaaa",
             "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Moving within My Day when a task there has no place of its own (it was added before there were any) gives every open task there one",
+      "node": "testnode",
+      "initial": [
+        {
+          "id": "a",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "a",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 1,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "b",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "b",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "V",
+            "dueDate": null,
+            "order": "W",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "c",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "c",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "W",
+            "dueDate": null,
+            "order": "X",
+            "createdAt": 3,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "d",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "d",
+            "note": "",
+            "important": false,
+            "completedAt": 5,
+            "myDay": "2026-12-01",
+            "dueDate": null,
+            "order": "Y",
+            "createdAt": 4,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "moveInMyDay",
+          "args": [
+            "c",
+            {
+              "before": "b"
+            }
+          ],
+          "changed": [
+            {
+              "id": "a",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "a",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1,
+                "deleted": false,
+                "myDayOrder": "X"
+              },
+              "s": {
+                "listId": "0mimdudc0-000-aaaaaaaa",
+                "title": "0mimdudc0-000-aaaaaaaa",
+                "note": "0mimdudc0-000-aaaaaaaa",
+                "important": "0mimdudc0-000-aaaaaaaa",
+                "completedAt": "0mimdudc0-000-aaaaaaaa",
+                "myDay": "0mimdudc0-000-aaaaaaaa",
+                "dueDate": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mimdudc0-000-aaaaaaaa",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa",
+                "myDayOrder": "0mx4gw0yo-000-testnode"
+              }
+            },
+            {
+              "id": "b",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "b",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "W",
+                "dueDate": null,
+                "order": "W",
+                "createdAt": 2,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mimdudc0-000-aaaaaaaa",
+                "title": "0mimdudc0-000-aaaaaaaa",
+                "note": "0mimdudc0-000-aaaaaaaa",
+                "important": "0mimdudc0-000-aaaaaaaa",
+                "completedAt": "0mimdudc0-000-aaaaaaaa",
+                "myDay": "0mimdudc0-000-aaaaaaaa",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mimdudc0-000-aaaaaaaa",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            },
+            {
+              "id": "c",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "c",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "V",
+                "dueDate": null,
+                "order": "X",
+                "createdAt": 3,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mimdudc0-000-aaaaaaaa",
+                "title": "0mimdudc0-000-aaaaaaaa",
+                "note": "0mimdudc0-000-aaaaaaaa",
+                "important": "0mimdudc0-000-aaaaaaaa",
+                "completedAt": "0mimdudc0-000-aaaaaaaa",
+                "myDay": "0mimdudc0-000-aaaaaaaa",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mimdudc0-000-aaaaaaaa",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115720000,
+          "op": "moveInMyDay",
+          "args": [
+            "a",
+            {
+              "before": "c"
+            }
+          ],
+          "changed": [
+            {
+              "id": "a",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "a",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "dueDate": null,
+                "order": "V",
+                "createdAt": 1,
+                "deleted": false,
+                "myDayOrder": "U"
+              },
+              "s": {
+                "listId": "0mimdudc0-000-aaaaaaaa",
+                "title": "0mimdudc0-000-aaaaaaaa",
+                "note": "0mimdudc0-000-aaaaaaaa",
+                "important": "0mimdudc0-000-aaaaaaaa",
+                "completedAt": "0mimdudc0-000-aaaaaaaa",
+                "myDay": "0mimdudc0-000-aaaaaaaa",
+                "dueDate": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mimdudc0-000-aaaaaaaa",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa",
+                "myDayOrder": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "id": "a",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "a",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 1,
+            "deleted": false,
+            "myDayOrder": "U"
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mx4gxb9c-000-testnode"
+          }
+        },
+        {
+          "id": "b",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "b",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "W",
+            "dueDate": null,
+            "order": "W",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mx4gw0yo-000-testnode",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "c",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "c",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "V",
+            "dueDate": null,
+            "order": "X",
+            "createdAt": 3,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mx4gw0yo-000-testnode",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "d",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "d",
+            "note": "",
+            "important": false,
+            "completedAt": 5,
+            "myDay": "2026-12-01",
+            "dueDate": null,
+            "order": "Y",
+            "createdAt": 4,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Moving within My Day between two tasks that two devices gave the same place renumbers every open task there",
+      "node": "testnode",
+      "initial": [
+        {
+          "id": "a",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "a",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "V",
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 1,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "b",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "b",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "V",
+            "dueDate": null,
+            "order": "W",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "c",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "c",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "W",
+            "dueDate": null,
+            "order": "X",
+            "createdAt": 3,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "moveInMyDay",
+          "args": [
+            "c",
+            {
+              "before": "b"
+            }
+          ],
+          "changed": [
+            {
+              "id": "b",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "b",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": "2026-12-01",
+                "myDayOrder": "X",
+                "dueDate": null,
+                "order": "W",
+                "createdAt": 2,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mimdudc0-000-aaaaaaaa",
+                "title": "0mimdudc0-000-aaaaaaaa",
+                "note": "0mimdudc0-000-aaaaaaaa",
+                "important": "0mimdudc0-000-aaaaaaaa",
+                "completedAt": "0mimdudc0-000-aaaaaaaa",
+                "myDay": "0mimdudc0-000-aaaaaaaa",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mimdudc0-000-aaaaaaaa",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "id": "a",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "a",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "V",
+            "dueDate": null,
+            "order": "V",
+            "createdAt": 1,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "b",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "b",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "X",
+            "dueDate": null,
+            "order": "W",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mx4gw0yo-000-testnode",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "c",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "c",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "W",
+            "dueDate": null,
+            "order": "X",
+            "createdAt": 3,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mimdudc0-000-aaaaaaaa",
+            "title": "0mimdudc0-000-aaaaaaaa",
+            "note": "0mimdudc0-000-aaaaaaaa",
+            "important": "0mimdudc0-000-aaaaaaaa",
+            "completedAt": "0mimdudc0-000-aaaaaaaa",
+            "myDay": "0mimdudc0-000-aaaaaaaa",
+            "myDayOrder": "0mimdudc0-000-aaaaaaaa",
+            "dueDate": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
             "createdAt": "0mimdudc0-000-aaaaaaaa",
             "deleted": "0mimdudc0-000-aaaaaaaa"
           }

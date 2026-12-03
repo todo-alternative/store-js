@@ -312,6 +312,12 @@ async function model() {
     rec('t17', 'task', { listId: 'L2', title: 'Completed, same time as another', completedAt: 6000, order: 'U', createdAt: 1 }),
     rec('t18', 'task', { listId: INBOX, title: 'Added two days ago', myDay: '2026-11-29', order: 'V2', createdAt: now - 2 * 86_400_000 }),
     rec('t19', 'task', { listId: INBOX, title: 'Added eight days ago', order: 'V3', createdAt: now - 8 * 86_400_000 }),
+    rec('t20', 'task', { listId: 'L1', title: 'Placed second in My Day', myDay: today, myDayOrder: 'W', order: 'A', createdAt: 50 }),
+    rec('t21', 'task', { listId: 'L2', title: 'Placed first in My Day, though last in its list', myDay: today, myDayOrder: 'V', order: 'z', createdAt: 40 }),
+    rec('t22', 'task', { listId: INBOX, title: 'Same place in My Day as t20: by list order, then id', myDay: today, myDayOrder: 'W', order: 'B', createdAt: 9000 }),
+    rec('t23', 'task', { listId: INBOX, title: 'A place in My Day that is not a key: as if it had none', myDay: today, myDayOrder: 'not a key!', order: 'C', createdAt: 9500 }),
+    rec('t24', 'task', { listId: INBOX, title: 'A place in My Day left from yesterday', myDay: '2026-11-30', myDayOrder: 'A', order: 'D', createdAt: 30 }),
+    rec('t25', 'task', { listId: INBOX, title: 'Done, with a place in My Day', completedAt: 7000, myDay: today, myDayOrder: 'A', order: 'E', createdAt: 20 }),
     rec('s1', 'step', { taskId: 't01', title: 'Second step', completed: false, order: 'W', createdAt: 1, deleted: false }),
     rec('s2', 'step', { taskId: 't01', title: 'First step: eclairs', completed: 'yes', order: 'V', createdAt: 2, deleted: false }),
     rec('s3', 'step', { taskId: 't01', title: 'Deleted step', completed: false, order: 'U', createdAt: 3, deleted: true }),
@@ -417,6 +423,8 @@ async function actions() {
       { op: 'setCompleted', args: ['$t2', true] },
       { op: 'setImportant', args: ['$t2', true] },
       { op: 'setMyDay', args: ['$t2', true] },
+      { op: 'setMyDay', args: ['$t2', true] },
+      { op: 'setMyDay', args: ['$t3', false] },
       { op: 'setMyDay', args: ['$t3', false] },
       { op: 'setCompleted', args: ['$t2', false] },
       { op: 'deleteTask', args: ['$t3'] },
@@ -432,6 +440,22 @@ async function actions() {
       { op: 'setCompleted', args: ['$1', true] },
       { op: 'addTask', args: [{ title: 'four' }], as: '$4' },
       { op: 'moveTask', args: ['$4', { before: 'no such task' }] },
+    ]),
+    await run('My Day order: tasks go to the top of My Day when added to it; moving within My Day leaves the order in the list alone', [], [
+      { op: 'addTask', args: [{ title: 'one', myDay: true }], as: '$1' },
+      { op: 'addTask', args: [{ title: 'two' }], as: '$2' },
+      { op: 'addTask', args: [{ title: 'three', myDay: true }], as: '$3' },
+      { op: 'setMyDay', args: ['$2', true] },
+      { op: 'moveInMyDay', args: ['$2', { before: null }] },
+      { op: 'moveInMyDay', args: ['$1', { before: '$3' }] },
+      { op: 'moveInMyDay', args: ['$3', { before: '$3' }] },
+      { op: 'moveInMyDay', args: ['$3', { before: 'no such task' }] },
+      { op: 'setMyDay', args: ['$1', false] },
+      { op: 'moveInMyDay', args: ['$1', { before: '$2' }] },
+      { op: 'setMyDay', args: ['$1', true] },
+      { op: 'setCompleted', args: ['$1', true] },
+      { op: 'addTask', args: [{ title: 'four', myDay: true }], as: '$4' },
+      { op: 'moveTask', args: ['$4', { before: null }] },
     ]),
     await run('Steps: add, edit, complete, reorder, delete', [], [
       { op: 'addTask', args: [{ title: 'Trip' }], as: '$t' },
@@ -451,6 +475,22 @@ async function actions() {
       rec('d', 'task', { listId: INBOX, title: 'd', note: '', important: false, completedAt: null, myDay: null, dueDate: null, order: 'U', createdAt: 4, deleted: false }),
     ], [
       { op: 'moveTask', args: ['c', { before: 'b' }] },
+    ]),
+    await run('Moving within My Day when a task there has no place of its own (it was added before there were any) gives every open task there one', [
+      rec('a', 'task', { listId: INBOX, title: 'a', note: '', important: false, completedAt: null, myDay: '2026-12-01', dueDate: null, order: 'V', createdAt: 1, deleted: false }),
+      rec('b', 'task', { listId: INBOX, title: 'b', note: '', important: false, completedAt: null, myDay: '2026-12-01', myDayOrder: 'V', dueDate: null, order: 'W', createdAt: 2, deleted: false }),
+      rec('c', 'task', { listId: INBOX, title: 'c', note: '', important: false, completedAt: null, myDay: '2026-12-01', myDayOrder: 'W', dueDate: null, order: 'X', createdAt: 3, deleted: false }),
+      rec('d', 'task', { listId: INBOX, title: 'd', note: '', important: false, completedAt: 5, myDay: '2026-12-01', dueDate: null, order: 'Y', createdAt: 4, deleted: false }),
+    ], [
+      { op: 'moveInMyDay', args: ['c', { before: 'b' }] },
+      { op: 'moveInMyDay', args: ['a', { before: 'c' }] },
+    ]),
+    await run('Moving within My Day between two tasks that two devices gave the same place renumbers every open task there', [
+      rec('a', 'task', { listId: INBOX, title: 'a', note: '', important: false, completedAt: null, myDay: '2026-12-01', myDayOrder: 'V', dueDate: null, order: 'V', createdAt: 1, deleted: false }),
+      rec('b', 'task', { listId: INBOX, title: 'b', note: '', important: false, completedAt: null, myDay: '2026-12-01', myDayOrder: 'V', dueDate: null, order: 'W', createdAt: 2, deleted: false }),
+      rec('c', 'task', { listId: INBOX, title: 'c', note: '', important: false, completedAt: null, myDay: '2026-12-01', myDayOrder: 'W', dueDate: null, order: 'X', createdAt: 3, deleted: false }),
+    ], [
+      { op: 'moveInMyDay', args: ['c', { before: 'b' }] },
     ]),
   ];
   return {
