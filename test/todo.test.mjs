@@ -121,6 +121,68 @@ test('My Day empties itself the next day', async () => {
   assert.equal(store.tasksIn(INBOX).open.length, 1, 'the task itself is still in its list');
 });
 
+test('My Day is arranged by hand, separately from the lists', async () => {
+  const { store, clock } = await makeStore();
+  const list = store.createList('Work');
+  const a = store.addTask({ title: 'a', listId: list });
+  const b = store.addTask({ title: 'b', listId: list });
+  const c = store.addTask({ title: 'c' });
+  const myDay = () => titles(store.tasksIn('myday').open);
+
+  // Each goes to the top as it is added, whenever it was created.
+  for (const id of [b, c, a]) store.setMyDay(id, true);
+  assert.deepEqual(myDay(), ['a', 'c', 'b']);
+  store.addTask({ title: 'd', myDay: true });
+  assert.deepEqual(myDay(), ['d', 'a', 'c', 'b']);
+
+  store.moveInMyDay(b, { before: a });
+  assert.deepEqual(myDay(), ['d', 'b', 'a', 'c']);
+  store.moveInMyDay(store.tasksIn('myday').open[0].id, { before: null });
+  assert.deepEqual(myDay(), ['b', 'a', 'c', 'd']);
+  // The list is as it was, and moving within the list does not disturb My Day.
+  assert.deepEqual(titles(store.tasksIn(list).open), ['b', 'a']);
+  store.moveTask(a, { before: b });
+  assert.deepEqual(titles(store.tasksIn(list).open), ['a', 'b']);
+  assert.deepEqual(myDay(), ['b', 'a', 'c', 'd']);
+
+  // Adding one that is already there does not move it; a task that left
+  // and came back is at the top; one not in My Day cannot be moved in it.
+  store.setMyDay(c, true);
+  assert.deepEqual(myDay(), ['b', 'a', 'c', 'd']);
+  store.setMyDay(c, false);
+  store.moveInMyDay(c, { before: b });
+  store.setMyDay(c, true);
+  assert.deepEqual(myDay(), ['c', 'b', 'a', 'd']);
+
+  // Completed tasks keep their place for when they are reopened.
+  store.setCompleted(b, true);
+  assert.deepEqual(myDay(), ['c', 'a', 'd']);
+  store.setCompleted(b, false);
+  assert.deepEqual(myDay(), ['c', 'b', 'a', 'd']);
+
+  // Tomorrow's My Day starts afresh: yesterday's places mean nothing.
+  clock.t += DAY;
+  assert.deepEqual(myDay(), []);
+  store.setMyDay(a, true);
+  store.setMyDay(c, true);
+  assert.deepEqual(myDay(), ['c', 'a']);
+});
+
+test('tasks put in My Day before it could be arranged come last, and get a place when anything is moved', async () => {
+  const { store } = await makeStore();
+  const today = store.today();
+  const old = (id, createdAt) => ({ id, type: 'task', f: { listId: INBOX, title: id, myDay: today, order: 'V', createdAt }, s: { listId: '000000001-000-aaaaaaaa', title: '000000001-000-aaaaaaaa', myDay: '000000001-000-aaaaaaaa', order: '000000001-000-aaaaaaaa', createdAt: '000000001-000-aaaaaaaa' } });
+  store.replica.merge([old('older', 1), old('newer', 2)]);
+  const placed = store.addTask({ title: 'placed', myDay: true });
+  const myDay = () => titles(store.tasksIn('myday').open);
+  assert.deepEqual(myDay(), ['placed', 'newer', 'older']);
+  store.moveInMyDay('older', { before: placed });
+  assert.deepEqual(myDay(), ['older', 'placed', 'newer']);
+  assert.ok(store.tasksIn('myday').open.every((t) => t.myDayOrder));
+  store.moveInMyDay('newer', { before: placed });
+  assert.deepEqual(myDay(), ['older', 'newer', 'placed']);
+});
+
 test('My Day suggestions: yesterday, due dates, then recently added', async () => {
   const { store, clock } = await makeStore();
   const groups = () => store.suggestions().map(({ group, tasks }) => [group, titles(tasks)]);
