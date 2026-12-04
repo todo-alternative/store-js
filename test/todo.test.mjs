@@ -245,6 +245,53 @@ test('Important and Planned show open tasks only', async () => {
   assert.throws(() => store.updateTask(later, { dueDate: '2026-02-30' }), TypeError);
 });
 
+test('reminders: set, moved, cleared, and only acted on while the task is open', async () => {
+  const { store, clock } = await makeStore();
+  const at = clock.t + 3_600_000;
+  const a = store.addTask({ title: 'a', reminder: at });
+  const b = store.addTask({ title: 'b' });
+  const c = store.addTask({ title: 'c' });
+  assert.deepEqual([store.getTask(a).reminder, store.getTask(b).reminder], [at, null]);
+  assert.equal(store.replica.get(b).f.reminder, null, 'written from the start, so that the field has a stamp');
+
+  store.setReminder(b, at - 1000);
+  store.setReminder(c, at - 1000);
+  assert.deepEqual(titles(store.reminders()), ['c', 'b', 'a'], 'soonest first, then newest');
+
+  // Completing leaves the reminder as it is: it only stops counting.
+  store.setCompleted(b, true);
+  assert.deepEqual(titles(store.reminders()), ['c', 'a']);
+  assert.equal(store.getTask(b).reminder, at - 1000);
+  store.setCompleted(b, false);
+  assert.deepEqual(titles(store.reminders()), ['c', 'b', 'a'], 'reopened, it counts again');
+
+  // Nothing happens to it when its time passes.
+  clock.t = at + DAY;
+  assert.deepEqual(titles(store.reminders()), ['c', 'b', 'a']);
+  assert.equal(store.getTask(a).reminder, at);
+
+  // Snoozing is setting it again.
+  store.setReminder(a, clock.t + 600_000);
+  assert.equal(store.reminders().at(-1).id, a);
+  store.setReminder(c, null);
+  store.deleteTask(b);
+  assert.deepEqual(titles(store.reminders()), ['a']);
+
+  const stamp = store.replica.get(a).s.reminder;
+  store.setReminder(a, store.getTask(a).reminder);
+  assert.equal(store.replica.get(a).s.reminder, stamp, 'setting it to what it is writes nothing');
+  assert.doesNotThrow(() => store.setReminder('no such task', at));
+  assert.throws(() => store.setReminder(a, '2026-12-01T15:00'), TypeError);
+  assert.throws(() => store.setReminder(a, NaN), TypeError);
+  assert.throws(() => store.addTask({ title: 'x', reminder: Infinity }), TypeError);
+
+  // A value from elsewhere that is not a time reads as none.
+  const { s } = store.replica.get(a);
+  store.replica.merge([{ id: a, type: 'task', f: { reminder: 'soon' }, s: { reminder: s.reminder.replace(/^./, 'z') } }]);
+  assert.equal(store.getTask(a).reminder, null);
+  assert.deepEqual(store.reminders(), []);
+});
+
 test('steps', async () => {
   const { store } = await makeStore();
   const t = store.addTask({ title: 'trip' });

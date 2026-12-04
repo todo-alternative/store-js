@@ -318,6 +318,18 @@ async function model() {
     rec('t23', 'task', { listId: INBOX, title: 'A place in My Day that is not a key: as if it had none', myDay: today, myDayOrder: 'not a key!', order: 'C', createdAt: 9500 }),
     rec('t24', 'task', { listId: INBOX, title: 'A place in My Day left from yesterday', myDay: '2026-11-30', myDayOrder: 'A', order: 'D', createdAt: 30 }),
     rec('t25', 'task', { listId: INBOX, title: 'Done, with a place in My Day', completedAt: 7000, myDay: today, myDayOrder: 'A', order: 'E', createdAt: 20 }),
+    rec('t26', 'task', { listId: INBOX, title: 'Reminder to come', reminder: now + 3_600_000, order: 'F', createdAt: 10 }),
+    rec('t27', 'task', { listId: 'L1', title: 'Reminder sooner, in a list', reminder: now + 60_000, order: 'B', createdAt: 11 }),
+    rec('t28', 'task', { listId: INBOX, title: 'Reminder whose time has passed', reminder: now - 86_400_000, order: 'G', createdAt: 12 }),
+    rec('t29', 'task', { listId: INBOX, title: 'Reminder at the same time as t26: newest first', reminder: now + 3_600_000, order: 'H', createdAt: 13 }),
+    rec('t30', 'task', { listId: INBOX, title: 'Done, with a reminder to come', completedAt: 8000, reminder: now + 120_000, order: 'I', createdAt: 14 }),
+    rec('t31', 'task', { listId: INBOX, title: 'Reminder that is a string: none', reminder: '2026-12-01T16:00:00Z', order: 'J', createdAt: 15 }),
+    rec('t32', 'task', { listId: INBOX, title: 'Reminder that is a date: none', reminder: '2026-12-02', order: 'K', createdAt: 16 }),
+    rec('t33', 'task', { listId: INBOX, title: 'Reminder at time 0: a time like any other', reminder: 0, order: 'L', createdAt: 17 }),
+    rec('t34', 'task', { listId: INBOX, title: 'Reminder that is true: none', reminder: true, order: 'M', createdAt: 18 }),
+    rec('t35', 'task', { listId: INBOX, title: 'Reminder with a fraction of a millisecond', reminder: now + 1500.5, order: 'N', createdAt: 19 }),
+    rec('t36', 'task', { listId: 'L3', title: 'Reminder, in a deleted list', reminder: now + 60_000, order: 'W', createdAt: 20 }),
+    rec('t37', 'task', { listId: INBOX, title: 'Reminder, deleted', reminder: now + 60_000, order: 'O', createdAt: 21, deleted: true }),
     rec('s1', 'step', { taskId: 't01', title: 'Second step', completed: false, order: 'W', createdAt: 1, deleted: false }),
     rec('s2', 'step', { taskId: 't01', title: 'First step: eclairs', completed: 'yes', order: 'V', createdAt: 2, deleted: false }),
     rec('s3', 'step', { taskId: 't01', title: 'Deleted step', completed: false, order: 'U', createdAt: 3, deleted: true }),
@@ -343,7 +355,7 @@ async function model() {
     tasks[t.id] = { ...t, steps: t.steps };
   }
   return {
-    about: 'Reading the model (formats.md section 5.2 to 5.4). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order. Views for ids that are not visible lists are included: they are empty.',
+    about: 'Reading the model (formats.md section 5.2 to 5.4, and 5.6). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order; `reminders` the ids of the open tasks with a reminder, in order, whether or not its time has passed. Views for ids that are not visible lists are included: they are empty.',
     now,
     today,
     records: r,
@@ -353,6 +365,7 @@ async function model() {
     counts: store.counts(),
     search,
     suggestions,
+    reminders: ids(store.reminders()),
   };
 }
 
@@ -491,6 +504,20 @@ async function actions() {
       rec('c', 'task', { listId: INBOX, title: 'c', note: '', important: false, completedAt: null, myDay: '2026-12-01', myDayOrder: 'W', dueDate: null, order: 'X', createdAt: 3, deleted: false }),
     ], [
       { op: 'moveInMyDay', args: ['c', { before: 'b' }] },
+    ]),
+    await run('Reminders: set when a task is created or later, moved, cleared; completing and reopening leave them alone', [], [
+      { op: 'addTask', args: [{ title: 'Call the dentist', reminder: Date.UTC(2026, 11, 1, 15, 0, 0) }], as: '$t1' },
+      { op: 'addTask', args: [{ title: 'Water the plants' }], as: '$t2' },
+      { op: 'setReminder', args: ['$t2', Date.UTC(2026, 11, 2, 8, 30, 0)] },
+      { op: 'setReminder', args: ['$t2', Date.UTC(2026, 11, 2, 8, 30, 0)] },
+      { op: 'setReminder', args: ['$t1', Date.UTC(2026, 11, 1, 15, 10, 0)] },
+      { op: 'setCompleted', args: ['$t1', true] },
+      { op: 'setCompleted', args: ['$t1', false] },
+      { op: 'setReminder', args: ['$t2', null] },
+      { op: 'setReminder', args: ['$t2', null] },
+      { op: 'setReminder', args: ['no such task', Date.UTC(2026, 11, 2, 8, 30, 0)] },
+      { op: 'deleteTask', args: ['$t1'] },
+      { op: 'setReminder', args: ['$t1', Date.UTC(2026, 11, 3, 8, 0, 0)] },
     ]),
   ];
   return {
