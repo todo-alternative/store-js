@@ -351,6 +351,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115720000,
                 "deleted": false
@@ -364,6 +365,7 @@
                 "myDay": "0mx4gxb9c-000-testnode",
                 "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4gxb9c-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -394,6 +396,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115780000,
                 "deleted": false
@@ -407,6 +410,7 @@
                 "myDay": "0mx4gylk0-000-testnode",
                 "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -441,6 +445,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "V",
                 "dueDate": "2026-12-03",
+                "reminder": null,
                 "order": "U",
                 "createdAt": 1796115840000,
                 "deleted": false
@@ -454,6 +459,7 @@
                 "myDay": "0mx4gzvuo-000-testnode",
                 "myDayOrder": "0mx4gzvuo-000-testnode",
                 "dueDate": "0mx4gzvuo-000-testnode",
+                "reminder": "0mx4gzvuo-000-testnode",
                 "order": "0mx4gzvuo-000-testnode",
                 "createdAt": "0mx4gzvuo-000-testnode",
                 "deleted": "0mx4gzvuo-000-testnode"
@@ -495,6 +501,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115720000,
                 "deleted": false
@@ -508,6 +515,7 @@
                 "myDay": "0mx4gxb9c-000-testnode",
                 "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4gxb9c-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -560,6 +568,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": "2026-12-02",
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115720000,
                 "deleted": false
@@ -573,6 +582,7 @@
                 "myDay": "0mx4gxb9c-000-testnode",
                 "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4h6bc0-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -602,6 +612,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115720000,
                 "deleted": false
@@ -615,6 +626,7 @@
                 "myDay": "0mx4gxb9c-000-testnode",
                 "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4h7lmo-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -644,6 +656,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "T",
                 "createdAt": 1796115720000,
                 "deleted": false
@@ -657,6 +670,7 @@
                 "myDay": "0mx4gxb9c-000-testnode",
                 "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4h7lmo-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
                 "order": "0mx4h8vxc-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -695,6 +709,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115780000,
                 "deleted": false
@@ -708,6 +723,7 @@
                 "myDay": "0mx4gylk0-000-testnode",
                 "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -744,6 +760,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115780000,
                 "deleted": false
@@ -757,6 +774,7 @@
                 "myDay": "0mx4gylk0-000-testnode",
                 "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -784,6 +802,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "U",
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115780000,
                 "deleted": false
@@ -797,6 +816,7 @@
                 "myDay": "0mx4hfbeo-000-testnode",
                 "myDayOrder": "0mx4hfbeo-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -833,6 +853,7 @@
                 "myDay": null,
                 "myDayOrder": "V",
                 "dueDate": "2026-12-03",
+                "reminder": null,
                 "order": "U",
                 "createdAt": 1796115840000,
                 "deleted": false
@@ -846,6 +867,7 @@
                 "myDay": "0mx4hhw00-000-testnode",
                 "myDayOrder": "0mx4gzvuo-000-testnode",
                 "dueDate": "0mx4gzvuo-000-testnode",
+                "reminder": "0mx4gzvuo-000-testnode",
                 "order": "0mx4gzvuo-000-testnode",
                 "createdAt": "0mx4gzvuo-000-testnode",
                 "deleted": "0mx4gzvuo-000-testnode"
@@ -882,6 +904,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "U",
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115780000,
                 "deleted": false
@@ -895,6 +918,7 @@
                 "myDay": "0mx4hfbeo-000-testnode",
                 "myDayOrder": "0mx4hfbeo-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -921,6 +945,7 @@
                 "myDay": null,
                 "myDayOrder": "V",
                 "dueDate": "2026-12-03",
+                "reminder": null,
                 "order": "U",
                 "createdAt": 1796115840000,
                 "deleted": true
@@ -934,6 +959,7 @@
                 "myDay": "0mx4hhw00-000-testnode",
                 "myDayOrder": "0mx4gzvuo-000-testnode",
                 "dueDate": "0mx4gzvuo-000-testnode",
+                "reminder": "0mx4gzvuo-000-testnode",
                 "order": "0mx4gzvuo-000-testnode",
                 "createdAt": "0mx4gzvuo-000-testnode",
                 "deleted": "0mx4hlqw0-000-testnode"
@@ -964,6 +990,7 @@
             "myDay": null,
             "myDayOrder": null,
             "dueDate": null,
+            "reminder": null,
             "order": "T",
             "createdAt": 1796115720000,
             "deleted": false
@@ -977,6 +1004,7 @@
             "myDay": "0mx4gxb9c-000-testnode",
             "myDayOrder": "0mx4gxb9c-000-testnode",
             "dueDate": "0mx4h7lmo-000-testnode",
+            "reminder": "0mx4gxb9c-000-testnode",
             "order": "0mx4h8vxc-000-testnode",
             "createdAt": "0mx4gxb9c-000-testnode",
             "deleted": "0mx4gxb9c-000-testnode"
@@ -994,6 +1022,7 @@
             "myDay": "2026-12-01",
             "myDayOrder": "U",
             "dueDate": null,
+            "reminder": null,
             "order": "V",
             "createdAt": 1796115780000,
             "deleted": false
@@ -1007,6 +1036,7 @@
             "myDay": "0mx4hfbeo-000-testnode",
             "myDayOrder": "0mx4hfbeo-000-testnode",
             "dueDate": "0mx4gylk0-000-testnode",
+            "reminder": "0mx4gylk0-000-testnode",
             "order": "0mx4gylk0-000-testnode",
             "createdAt": "0mx4gylk0-000-testnode",
             "deleted": "0mx4gylk0-000-testnode"
@@ -1024,6 +1054,7 @@
             "myDay": null,
             "myDayOrder": "V",
             "dueDate": "2026-12-03",
+            "reminder": null,
             "order": "U",
             "createdAt": 1796115840000,
             "deleted": true
@@ -1037,6 +1068,7 @@
             "myDay": "0mx4hhw00-000-testnode",
             "myDayOrder": "0mx4gzvuo-000-testnode",
             "dueDate": "0mx4gzvuo-000-testnode",
+            "reminder": "0mx4gzvuo-000-testnode",
             "order": "0mx4gzvuo-000-testnode",
             "createdAt": "0mx4gzvuo-000-testnode",
             "deleted": "0mx4hlqw0-000-testnode"
@@ -1087,6 +1119,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
@@ -1100,6 +1133,7 @@
                 "myDay": "0mx4gw0yo-000-testnode",
                 "myDayOrder": "0mx4gw0yo-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -1129,6 +1163,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "U",
                 "createdAt": 1796115720000,
                 "deleted": false
@@ -1142,6 +1177,7 @@
                 "myDay": "0mx4gxb9c-000-testnode",
                 "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4gxb9c-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -1171,6 +1207,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "T",
                 "createdAt": 1796115780000,
                 "deleted": false
@@ -1184,6 +1221,7 @@
                 "myDay": "0mx4gylk0-000-testnode",
                 "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -1213,6 +1251,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "W",
                 "createdAt": 1796115780000,
                 "deleted": false
@@ -1226,6 +1265,7 @@
                 "myDay": "0mx4gylk0-000-testnode",
                 "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
                 "order": "0mx4gzvuo-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -1255,6 +1295,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "T",
                 "createdAt": 1796115660000,
                 "deleted": false
@@ -1268,6 +1309,7 @@
                 "myDay": "0mx4gw0yo-000-testnode",
                 "myDayOrder": "0mx4gw0yo-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
                 "order": "0mx4h165c-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -1306,6 +1348,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "T",
                 "createdAt": 1796115660000,
                 "deleted": false
@@ -1319,6 +1362,7 @@
                 "myDay": "0mx4gw0yo-000-testnode",
                 "myDayOrder": "0mx4gw0yo-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
                 "order": "0mx4h165c-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -1348,6 +1392,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "T",
                 "createdAt": 1796116080000,
                 "deleted": false
@@ -1361,6 +1406,7 @@
                 "myDay": "0mx4h511c-000-testnode",
                 "myDayOrder": "0mx4h511c-000-testnode",
                 "dueDate": "0mx4h511c-000-testnode",
+                "reminder": "0mx4h511c-000-testnode",
                 "order": "0mx4h511c-000-testnode",
                 "createdAt": "0mx4h511c-000-testnode",
                 "deleted": "0mx4h511c-000-testnode"
@@ -1390,6 +1436,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "X",
                 "createdAt": 1796116080000,
                 "deleted": false
@@ -1403,6 +1450,7 @@
                 "myDay": "0mx4h511c-000-testnode",
                 "myDayOrder": "0mx4h511c-000-testnode",
                 "dueDate": "0mx4h511c-000-testnode",
+                "reminder": "0mx4h511c-000-testnode",
                 "order": "0mx4h6bc0-000-testnode",
                 "createdAt": "0mx4h511c-000-testnode",
                 "deleted": "0mx4h511c-000-testnode"
@@ -1424,6 +1472,7 @@
             "myDay": null,
             "myDayOrder": null,
             "dueDate": null,
+            "reminder": null,
             "order": "X",
             "createdAt": 1796116080000,
             "deleted": false
@@ -1437,6 +1486,7 @@
             "myDay": "0mx4h511c-000-testnode",
             "myDayOrder": "0mx4h511c-000-testnode",
             "dueDate": "0mx4h511c-000-testnode",
+            "reminder": "0mx4h511c-000-testnode",
             "order": "0mx4h6bc0-000-testnode",
             "createdAt": "0mx4h511c-000-testnode",
             "deleted": "0mx4h511c-000-testnode"
@@ -1454,6 +1504,7 @@
             "myDay": null,
             "myDayOrder": null,
             "dueDate": null,
+            "reminder": null,
             "order": "W",
             "createdAt": 1796115780000,
             "deleted": false
@@ -1467,6 +1518,7 @@
             "myDay": "0mx4gylk0-000-testnode",
             "myDayOrder": "0mx4gylk0-000-testnode",
             "dueDate": "0mx4gylk0-000-testnode",
+            "reminder": "0mx4gylk0-000-testnode",
             "order": "0mx4gzvuo-000-testnode",
             "createdAt": "0mx4gylk0-000-testnode",
             "deleted": "0mx4gylk0-000-testnode"
@@ -1484,6 +1536,7 @@
             "myDay": null,
             "myDayOrder": null,
             "dueDate": null,
+            "reminder": null,
             "order": "U",
             "createdAt": 1796115720000,
             "deleted": false
@@ -1497,6 +1550,7 @@
             "myDay": "0mx4gxb9c-000-testnode",
             "myDayOrder": "0mx4gxb9c-000-testnode",
             "dueDate": "0mx4gxb9c-000-testnode",
+            "reminder": "0mx4gxb9c-000-testnode",
             "order": "0mx4gxb9c-000-testnode",
             "createdAt": "0mx4gxb9c-000-testnode",
             "deleted": "0mx4gxb9c-000-testnode"
@@ -1514,6 +1568,7 @@
             "myDay": null,
             "myDayOrder": null,
             "dueDate": null,
+            "reminder": null,
             "order": "T",
             "createdAt": 1796115660000,
             "deleted": false
@@ -1527,6 +1582,7 @@
             "myDay": "0mx4gw0yo-000-testnode",
             "myDayOrder": "0mx4gw0yo-000-testnode",
             "dueDate": "0mx4gw0yo-000-testnode",
+            "reminder": "0mx4gw0yo-000-testnode",
             "order": "0mx4h165c-000-testnode",
             "createdAt": "0mx4gw0yo-000-testnode",
             "deleted": "0mx4gw0yo-000-testnode"
@@ -1562,6 +1618,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "V",
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
@@ -1575,6 +1632,7 @@
                 "myDay": "0mx4gw0yo-000-testnode",
                 "myDayOrder": "0mx4gw0yo-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -1604,6 +1662,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "U",
                 "createdAt": 1796115720000,
                 "deleted": false
@@ -1617,6 +1676,7 @@
                 "myDay": "0mx4gxb9c-000-testnode",
                 "myDayOrder": "0mx4gxb9c-000-testnode",
                 "dueDate": "0mx4gxb9c-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -1647,6 +1707,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "U",
                 "dueDate": null,
+                "reminder": null,
                 "order": "T",
                 "createdAt": 1796115780000,
                 "deleted": false
@@ -1660,6 +1721,7 @@
                 "myDay": "0mx4gylk0-000-testnode",
                 "myDayOrder": "0mx4gylk0-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -1687,6 +1749,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "T",
                 "dueDate": null,
+                "reminder": null,
                 "order": "U",
                 "createdAt": 1796115720000,
                 "deleted": false
@@ -1700,6 +1763,7 @@
                 "myDay": "0mx4gzvuo-000-testnode",
                 "myDayOrder": "0mx4gzvuo-000-testnode",
                 "dueDate": "0mx4gxb9c-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -1729,6 +1793,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "W",
                 "dueDate": null,
+                "reminder": null,
                 "order": "U",
                 "createdAt": 1796115720000,
                 "deleted": false
@@ -1742,6 +1807,7 @@
                 "myDay": "0mx4gzvuo-000-testnode",
                 "myDayOrder": "0mx4h165c-000-testnode",
                 "dueDate": "0mx4gxb9c-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -1771,6 +1837,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "T",
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
@@ -1784,6 +1851,7 @@
                 "myDay": "0mx4gw0yo-000-testnode",
                 "myDayOrder": "0mx4h2gg0-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -1824,6 +1892,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "X",
                 "dueDate": null,
+                "reminder": null,
                 "order": "T",
                 "createdAt": 1796115780000,
                 "deleted": false
@@ -1837,6 +1906,7 @@
                 "myDay": "0mx4gylk0-000-testnode",
                 "myDayOrder": "0mx4h511c-000-testnode",
                 "dueDate": "0mx4gylk0-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -1864,6 +1934,7 @@
                 "myDay": null,
                 "myDayOrder": "T",
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
@@ -1877,6 +1948,7 @@
                 "myDay": "0mx4h6bc0-000-testnode",
                 "myDayOrder": "0mx4h2gg0-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -1915,6 +1987,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "V",
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
@@ -1928,6 +2001,7 @@
                 "myDay": "0mx4h8vxc-000-testnode",
                 "myDayOrder": "0mx4h8vxc-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -1955,6 +2029,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "V",
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
@@ -1968,6 +2043,7 @@
                 "myDay": "0mx4h8vxc-000-testnode",
                 "myDayOrder": "0mx4h8vxc-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -1998,6 +2074,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "V",
                 "dueDate": null,
+                "reminder": null,
                 "order": "S",
                 "createdAt": 1796116380000,
                 "deleted": false
@@ -2011,6 +2088,7 @@
                 "myDay": "0mx4hbgio-000-testnode",
                 "myDayOrder": "0mx4hbgio-000-testnode",
                 "dueDate": "0mx4hbgio-000-testnode",
+                "reminder": "0mx4hbgio-000-testnode",
                 "order": "0mx4hbgio-000-testnode",
                 "createdAt": "0mx4hbgio-000-testnode",
                 "deleted": "0mx4hbgio-000-testnode"
@@ -2040,6 +2118,7 @@
                 "myDay": "2026-12-01",
                 "myDayOrder": "V",
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796116380000,
                 "deleted": false
@@ -2053,6 +2132,7 @@
                 "myDay": "0mx4hbgio-000-testnode",
                 "myDayOrder": "0mx4hbgio-000-testnode",
                 "dueDate": "0mx4hbgio-000-testnode",
+                "reminder": "0mx4hbgio-000-testnode",
                 "order": "0mx4hcqtc-000-testnode",
                 "createdAt": "0mx4hbgio-000-testnode",
                 "deleted": "0mx4hbgio-000-testnode"
@@ -2074,6 +2154,7 @@
             "myDay": "2026-12-01",
             "myDayOrder": "W",
             "dueDate": null,
+            "reminder": null,
             "order": "U",
             "createdAt": 1796115720000,
             "deleted": false
@@ -2087,6 +2168,7 @@
             "myDay": "0mx4gzvuo-000-testnode",
             "myDayOrder": "0mx4h165c-000-testnode",
             "dueDate": "0mx4gxb9c-000-testnode",
+            "reminder": "0mx4gxb9c-000-testnode",
             "order": "0mx4gxb9c-000-testnode",
             "createdAt": "0mx4gxb9c-000-testnode",
             "deleted": "0mx4gxb9c-000-testnode"
@@ -2104,6 +2186,7 @@
             "myDay": "2026-12-01",
             "myDayOrder": "X",
             "dueDate": null,
+            "reminder": null,
             "order": "T",
             "createdAt": 1796115780000,
             "deleted": false
@@ -2117,6 +2200,7 @@
             "myDay": "0mx4gylk0-000-testnode",
             "myDayOrder": "0mx4h511c-000-testnode",
             "dueDate": "0mx4gylk0-000-testnode",
+            "reminder": "0mx4gylk0-000-testnode",
             "order": "0mx4gylk0-000-testnode",
             "createdAt": "0mx4gylk0-000-testnode",
             "deleted": "0mx4gylk0-000-testnode"
@@ -2134,6 +2218,7 @@
             "myDay": "2026-12-01",
             "myDayOrder": "V",
             "dueDate": null,
+            "reminder": null,
             "order": "V",
             "createdAt": 1796116380000,
             "deleted": false
@@ -2147,6 +2232,7 @@
             "myDay": "0mx4hbgio-000-testnode",
             "myDayOrder": "0mx4hbgio-000-testnode",
             "dueDate": "0mx4hbgio-000-testnode",
+            "reminder": "0mx4hbgio-000-testnode",
             "order": "0mx4hcqtc-000-testnode",
             "createdAt": "0mx4hbgio-000-testnode",
             "deleted": "0mx4hbgio-000-testnode"
@@ -2164,6 +2250,7 @@
             "myDay": "2026-12-01",
             "myDayOrder": "V",
             "dueDate": null,
+            "reminder": null,
             "order": "V",
             "createdAt": 1796115660000,
             "deleted": false
@@ -2177,6 +2264,7 @@
             "myDay": "0mx4h8vxc-000-testnode",
             "myDayOrder": "0mx4h8vxc-000-testnode",
             "dueDate": "0mx4gw0yo-000-testnode",
+            "reminder": "0mx4gw0yo-000-testnode",
             "order": "0mx4gw0yo-000-testnode",
             "createdAt": "0mx4gw0yo-000-testnode",
             "deleted": "0mx4gw0yo-000-testnode"
@@ -2211,6 +2299,7 @@
                 "myDay": null,
                 "myDayOrder": null,
                 "dueDate": null,
+                "reminder": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
@@ -2224,6 +2313,7 @@
                 "myDay": "0mx4gw0yo-000-testnode",
                 "myDayOrder": "0mx4gw0yo-000-testnode",
                 "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -2473,6 +2563,7 @@
             "myDay": null,
             "myDayOrder": null,
             "dueDate": null,
+            "reminder": null,
             "order": "V",
             "createdAt": 1796115660000,
             "deleted": false
@@ -2486,6 +2577,7 @@
             "myDay": "0mx4gw0yo-000-testnode",
             "myDayOrder": "0mx4gw0yo-000-testnode",
             "dueDate": "0mx4gw0yo-000-testnode",
+            "reminder": "0mx4gw0yo-000-testnode",
             "order": "0mx4gw0yo-000-testnode",
             "createdAt": "0mx4gw0yo-000-testnode",
             "deleted": "0mx4gw0yo-000-testnode"
@@ -3487,6 +3579,455 @@
             "order": "0mimdudc0-000-aaaaaaaa",
             "createdAt": "0mimdudc0-000-aaaaaaaa",
             "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Reminders: set when a task is created or later, moved, cleared; completing and reopening leave them alone",
+      "node": "testnode",
+      "initial": [],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "Call the dentist",
+              "reminder": 1796137200000
+            }
+          ],
+          "returns": "1d3d9411-8b25-4b83-a477-90564a108cee",
+          "changed": [
+            {
+              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Call the dentist",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "myDayOrder": null,
+                "dueDate": null,
+                "reminder": 1796137200000,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4gw0yo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115720000,
+          "op": "addTask",
+          "args": [
+            {
+              "title": "Water the plants"
+            }
+          ],
+          "returns": "ed224e55-6516-4d49-833c-132329b2146f",
+          "changed": [
+            {
+              "id": "ed224e55-6516-4d49-833c-132329b2146f",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Water the plants",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "myDayOrder": null,
+                "dueDate": null,
+                "reminder": null,
+                "order": "U",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "note": "0mx4gxb9c-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4gxb9c-000-testnode",
+                "reminder": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115780000,
+          "op": "setReminder",
+          "args": [
+            "ed224e55-6516-4d49-833c-132329b2146f",
+            1796200200000
+          ],
+          "changed": [
+            {
+              "id": "ed224e55-6516-4d49-833c-132329b2146f",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Water the plants",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "myDayOrder": null,
+                "dueDate": null,
+                "reminder": 1796200200000,
+                "order": "U",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "note": "0mx4gxb9c-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4gxb9c-000-testnode",
+                "reminder": "0mx4gylk0-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115840000,
+          "op": "setReminder",
+          "args": [
+            "ed224e55-6516-4d49-833c-132329b2146f",
+            1796200200000
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796115900000,
+          "op": "setReminder",
+          "args": [
+            "1d3d9411-8b25-4b83-a477-90564a108cee",
+            1796137800000
+          ],
+          "changed": [
+            {
+              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Call the dentist",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "myDayOrder": null,
+                "dueDate": null,
+                "reminder": 1796137800000,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4gw0yo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4h165c-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115960000,
+          "op": "setCompleted",
+          "args": [
+            "1d3d9411-8b25-4b83-a477-90564a108cee",
+            true
+          ],
+          "changed": [
+            {
+              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Call the dentist",
+                "note": "",
+                "important": false,
+                "completedAt": 1796115960000,
+                "myDay": null,
+                "myDayOrder": null,
+                "dueDate": null,
+                "reminder": 1796137800000,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4h2gg0-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4h165c-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116020000,
+          "op": "setCompleted",
+          "args": [
+            "1d3d9411-8b25-4b83-a477-90564a108cee",
+            false
+          ],
+          "changed": [
+            {
+              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Call the dentist",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "myDayOrder": null,
+                "dueDate": null,
+                "reminder": 1796137800000,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4h3qqo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4h165c-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116080000,
+          "op": "setReminder",
+          "args": [
+            "ed224e55-6516-4d49-833c-132329b2146f",
+            null
+          ],
+          "changed": [
+            {
+              "id": "ed224e55-6516-4d49-833c-132329b2146f",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Water the plants",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "myDayOrder": null,
+                "dueDate": null,
+                "reminder": null,
+                "order": "U",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "listId": "0mx4gxb9c-000-testnode",
+                "title": "0mx4gxb9c-000-testnode",
+                "note": "0mx4gxb9c-000-testnode",
+                "important": "0mx4gxb9c-000-testnode",
+                "completedAt": "0mx4gxb9c-000-testnode",
+                "myDay": "0mx4gxb9c-000-testnode",
+                "myDayOrder": "0mx4gxb9c-000-testnode",
+                "dueDate": "0mx4gxb9c-000-testnode",
+                "reminder": "0mx4h511c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116140000,
+          "op": "setReminder",
+          "args": [
+            "ed224e55-6516-4d49-833c-132329b2146f",
+            null
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116200000,
+          "op": "setReminder",
+          "args": [
+            "no such task",
+            1796200200000
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116260000,
+          "op": "deleteTask",
+          "args": [
+            "1d3d9411-8b25-4b83-a477-90564a108cee"
+          ],
+          "changed": [
+            {
+              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "type": "task",
+              "f": {
+                "listId": "inbox",
+                "title": "Call the dentist",
+                "note": "",
+                "important": false,
+                "completedAt": null,
+                "myDay": null,
+                "myDayOrder": null,
+                "dueDate": null,
+                "reminder": 1796137800000,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": true
+              },
+              "s": {
+                "listId": "0mx4gw0yo-000-testnode",
+                "title": "0mx4gw0yo-000-testnode",
+                "note": "0mx4gw0yo-000-testnode",
+                "important": "0mx4gw0yo-000-testnode",
+                "completedAt": "0mx4h3qqo-000-testnode",
+                "myDay": "0mx4gw0yo-000-testnode",
+                "myDayOrder": "0mx4gw0yo-000-testnode",
+                "dueDate": "0mx4gw0yo-000-testnode",
+                "reminder": "0mx4h165c-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4h8vxc-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116320000,
+          "op": "setReminder",
+          "args": [
+            "1d3d9411-8b25-4b83-a477-90564a108cee",
+            1796284800000
+          ],
+          "changed": []
+        }
+      ],
+      "final": [
+        {
+          "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "Call the dentist",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "myDayOrder": null,
+            "dueDate": null,
+            "reminder": 1796137800000,
+            "order": "V",
+            "createdAt": 1796115660000,
+            "deleted": true
+          },
+          "s": {
+            "listId": "0mx4gw0yo-000-testnode",
+            "title": "0mx4gw0yo-000-testnode",
+            "note": "0mx4gw0yo-000-testnode",
+            "important": "0mx4gw0yo-000-testnode",
+            "completedAt": "0mx4h3qqo-000-testnode",
+            "myDay": "0mx4gw0yo-000-testnode",
+            "myDayOrder": "0mx4gw0yo-000-testnode",
+            "dueDate": "0mx4gw0yo-000-testnode",
+            "reminder": "0mx4h165c-000-testnode",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4h8vxc-000-testnode"
+          }
+        },
+        {
+          "id": "ed224e55-6516-4d49-833c-132329b2146f",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "Water the plants",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "myDayOrder": null,
+            "dueDate": null,
+            "reminder": null,
+            "order": "U",
+            "createdAt": 1796115720000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gxb9c-000-testnode",
+            "title": "0mx4gxb9c-000-testnode",
+            "note": "0mx4gxb9c-000-testnode",
+            "important": "0mx4gxb9c-000-testnode",
+            "completedAt": "0mx4gxb9c-000-testnode",
+            "myDay": "0mx4gxb9c-000-testnode",
+            "myDayOrder": "0mx4gxb9c-000-testnode",
+            "dueDate": "0mx4gxb9c-000-testnode",
+            "reminder": "0mx4h511c-000-testnode",
+            "order": "0mx4gxb9c-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4gxb9c-000-testnode"
           }
         }
       ]

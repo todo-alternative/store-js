@@ -28,7 +28,11 @@ function makeDump() {
     recurrence: { days_of_week: [], interval: 1, start_date: utc('2026-12-01T00:00:00.0000000'), type: 'AbsoluteMonthly' },
     reminder: { reminder_type: 'TimeBased', snooze_time: 0, is_snoozed: false, reminder_date: utc('2026-12-01T15:00:00.0000000') },
   });
-  const withSteps = task({ title: 'Trip', list_id: 'LIST-HOME', position: 60 });
+  const withSteps = task({
+    title: 'Trip', list_id: 'LIST-HOME', position: 60,
+    reminder: { reminder_type: 'TimeBased', snooze_time: 0, is_snoozed: false, reminder_date: utc('2026-11-20T08:30:00.0000000') },
+  });
+  const elsewhere = task({ title: 'Buy stamps', list_id: 'LIST-HOME', position: 40, reminder: { reminder_type: 'LocationBased', snooze_time: 0, is_snoozed: false } });
   return {
     SuiteUxMePhotoCache: { PhotoUrlEntries: [] },
     todo_abc123: {
@@ -38,7 +42,7 @@ function makeDump() {
         { id: 'LIST-WORK', remote_id: 'LIST-WORK', title: 'Work', position: 800 },
       ],
       tasks: [
-        bottom, top, middle, repeating, withSteps,
+        bottom, top, middle, repeating, withSteps, elsewhere,
         done('2026-11-28', { title: 'Done lately' }),
         done('2026-11-01', { title: 'Done this month', list_id: 'LIST-WORK' }),
         done('2023-05-05', { title: 'Done long ago' }),
@@ -73,7 +77,7 @@ test('a dump is recognised and summarised', () => {
   assert.ok(isMsTodoDump(dump));
   assert.ok(!isMsTodoDump({ format: 'todo-alternative-export', records: [] }));
   assert.ok(!isMsTodoDump(null) && !isMsTodoDump({ todo_x: { lists: 'no' } }));
-  assert.deepEqual(summarizeMsTodoDump(dump), { lists: 3, open: 7, completed: 3, oldestCompleted: '2023-05-05', newestCompleted: '2026-11-28' });
+  assert.deepEqual(summarizeMsTodoDump(dump), { lists: 3, open: 8, completed: 3, oldestCompleted: '2023-05-05', newestCompleted: '2026-11-28' });
   assert.throws(() => summarizeMsTodoDump({}), /not a Microsoft To Do export/);
 });
 
@@ -82,8 +86,9 @@ test('everything comes across, in order', async () => {
   const result = await importMsTodo(store, makeDump());
   assert.deepEqual(result, {
     lists: { added: 2, existing: 0 },
-    tasks: { added: 8, existing: 0 },
+    tasks: { added: 9, existing: 0 },
     steps: { added: 2, existing: 0 },
+    reminders: 1,
     skippedOldCompleted: 0,
     keptForLater: { repeating: 1, reminders: 1 },
     notImported: { attachments: 1 },
@@ -106,20 +111,26 @@ test('everything comes across, in order', async () => {
   assert.equal(new Date(completed.completedAt).toDateString(), new Date(2026, 10, 28).toDateString(), 'completed on that day, in local time');
 
   const home = store.lists().find((l) => l.name === 'Home');
-  const [trip, rent] = store.tasksIn(home.id).open;
+  const [trip, rent, stamps] = store.tasksIn(home.id).open;
+  assert.equal(rent.reminder, Date.UTC(2026, 11, 1, 15), 'a reminder still to come is the task\'s reminder: a time in UTC');
+  assert.equal(trip.reminder, null, 'one whose time has passed is not');
+  assert.equal(stamps.reminder, null, 'nor one that is not at a time');
+  assert.deepEqual(titles(store.reminders()), ['Pay rent']);
+  assert.equal(store.replica.get(trip.id).f.imported.reminder.reminder_type, 'TimeBased', 'but it is kept as it was');
+  assert.equal(store.replica.get(stamps.id).f.imported.reminder.reminder_type, 'LocationBased');
   assert.deepEqual(trip.steps.map((s) => [s.title, s.completed]), [['First', false], ['Second', true]]);
   const record = store.replica.get(rent.id);
   assert.equal(record.f.imported.from, 'microsoft-todo');
   assert.equal(record.f.imported.recurrence.type, 'AbsoluteMonthly');
   assert.equal(record.f.imported.reminder.reminder_type, 'TimeBased');
-  assert.equal(store.replica.get(trip.id).f.imported, undefined);
+  assert.equal(store.replica.get(store.tasksIn(INBOX).open[0].id).f.imported, undefined);
 });
 
 test('old completed tasks can be left behind', async () => {
   const store = await open();
   const result = await importMsTodo(store, makeDump(), { completedSince: '2026-11-01' });
   assert.equal(result.skippedOldCompleted, 1);
-  assert.equal(result.tasks.added, 7);
+  assert.equal(result.tasks.added, 8);
   assert.deepEqual(titles(store.tasksIn(INBOX).completed), ['Done lately']);
   assert.equal(store.tasksIn(INBOX).open.length, 3, 'open tasks always come, however old');
   await assert.rejects(importMsTodo(store, makeDump(), { completedSince: 'last week' }), TypeError);
@@ -136,15 +147,16 @@ test('importing again adds nothing and undoes nothing', async () => {
   const before = JSON.stringify([...store.replica.all()]);
 
   const again = await importMsTodo(store, makeDump(), { completedSince: '2026-11-01' });
-  assert.deepEqual([again.lists, again.tasks, again.steps], [{ added: 0, existing: 2 }, { added: 0, existing: 7 }, { added: 0, existing: 2 }]);
+  assert.deepEqual([again.lists, again.tasks, again.steps], [{ added: 0, existing: 2 }, { added: 0, existing: 8 }, { added: 0, existing: 2 }]);
   assert.deepEqual(again.keptForLater, { repeating: 0, reminders: 0 });
+  assert.equal(again.reminders, 0);
   assert.equal(JSON.stringify([...store.replica.all()]), before);
 
   // A later export with more in it adds just the new things.
   const later = makeDump();
   later.todo_abc123.tasks.push(task({ title: 'Added in To Do since', position: 9500 }));
   const more = await importMsTodo(store, later);
-  assert.deepEqual(more.tasks, { added: 2, existing: 7 }, 'the new task, and the old completed one now that all history is wanted');
+  assert.deepEqual(more.tasks, { added: 2, existing: 8 }, 'the new task, and the old completed one now that all history is wanted');
   assert.deepEqual(titles(store.tasksIn(INBOX).open), ['Added in To Do since', 'Renamed here']);
 });
 

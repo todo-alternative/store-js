@@ -1,5 +1,5 @@
 {
-  "about": "Reading the model (formats.md section 5.2 to 5.4). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order. Views for ids that are not visible lists are included: they are empty.",
+  "about": "Reading the model (formats.md section 5.2 to 5.4, and 5.6). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order; `reminders` the ids of the open tasks with a reminder, in order, whether or not its time has passed. Views for ids that are not visible lists are included: they are empty.",
   "now": 1796137200000,
   "today": "2026-12-01",
   "records": [
@@ -680,6 +680,226 @@
       }
     },
     {
+      "id": "t26",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Reminder to come",
+        "reminder": 1796140800000,
+        "order": "F",
+        "createdAt": 10
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t27",
+      "type": "task",
+      "f": {
+        "listId": "L1",
+        "title": "Reminder sooner, in a list",
+        "reminder": 1796137260000,
+        "order": "B",
+        "createdAt": 11
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t28",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Reminder whose time has passed",
+        "reminder": 1796050800000,
+        "order": "G",
+        "createdAt": 12
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t29",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Reminder at the same time as t26: newest first",
+        "reminder": 1796140800000,
+        "order": "H",
+        "createdAt": 13
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t30",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Done, with a reminder to come",
+        "completedAt": 8000,
+        "reminder": 1796137320000,
+        "order": "I",
+        "createdAt": 14
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "completedAt": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t31",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Reminder that is a string: none",
+        "reminder": "2026-12-01T16:00:00Z",
+        "order": "J",
+        "createdAt": 15
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t32",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Reminder that is a date: none",
+        "reminder": "2026-12-02",
+        "order": "K",
+        "createdAt": 16
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t33",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Reminder at time 0: a time like any other",
+        "reminder": 0,
+        "order": "L",
+        "createdAt": 17
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t34",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Reminder that is true: none",
+        "reminder": true,
+        "order": "M",
+        "createdAt": 18
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t35",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Reminder with a fraction of a millisecond",
+        "reminder": 1796137201500.5,
+        "order": "N",
+        "createdAt": 19
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t36",
+      "type": "task",
+      "f": {
+        "listId": "L3",
+        "title": "Reminder, in a deleted list",
+        "reminder": 1796137260000,
+        "order": "W",
+        "createdAt": 20
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t37",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Reminder, deleted",
+        "reminder": 1796137260000,
+        "order": "O",
+        "createdAt": 21,
+        "deleted": true
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "reminder": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
       "id": "s1",
       "type": "step",
       "f": {
@@ -848,6 +1068,7 @@
       "myDay": true,
       "myDayOrder": "W",
       "dueDate": null,
+      "reminder": null,
       "order": "B",
       "createdAt": 9000,
       "steps": []
@@ -863,6 +1084,7 @@
       "myDay": true,
       "myDayOrder": null,
       "dueDate": null,
+      "reminder": null,
       "order": "C",
       "createdAt": 9500,
       "steps": []
@@ -878,8 +1100,137 @@
       "myDay": false,
       "myDayOrder": "A",
       "dueDate": null,
+      "reminder": null,
       "order": "D",
       "createdAt": 30,
+      "steps": []
+    },
+    "t26": {
+      "id": "t26",
+      "listId": "inbox",
+      "title": "Reminder to come",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": 1796140800000,
+      "order": "F",
+      "createdAt": 10,
+      "steps": []
+    },
+    "t28": {
+      "id": "t28",
+      "listId": "inbox",
+      "title": "Reminder whose time has passed",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": 1796050800000,
+      "order": "G",
+      "createdAt": 12,
+      "steps": []
+    },
+    "t29": {
+      "id": "t29",
+      "listId": "inbox",
+      "title": "Reminder at the same time as t26: newest first",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": 1796140800000,
+      "order": "H",
+      "createdAt": 13,
+      "steps": []
+    },
+    "t31": {
+      "id": "t31",
+      "listId": "inbox",
+      "title": "Reminder that is a string: none",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": null,
+      "order": "J",
+      "createdAt": 15,
+      "steps": []
+    },
+    "t32": {
+      "id": "t32",
+      "listId": "inbox",
+      "title": "Reminder that is a date: none",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": null,
+      "order": "K",
+      "createdAt": 16,
+      "steps": []
+    },
+    "t33": {
+      "id": "t33",
+      "listId": "inbox",
+      "title": "Reminder at time 0: a time like any other",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": 0,
+      "order": "L",
+      "createdAt": 17,
+      "steps": []
+    },
+    "t34": {
+      "id": "t34",
+      "listId": "inbox",
+      "title": "Reminder that is true: none",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": null,
+      "order": "M",
+      "createdAt": 18,
+      "steps": []
+    },
+    "t35": {
+      "id": "t35",
+      "listId": "inbox",
+      "title": "Reminder with a fraction of a millisecond",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": 1796137201500.5,
+      "order": "N",
+      "createdAt": 19,
       "steps": []
     },
     "t02": {
@@ -893,6 +1244,7 @@
       "myDay": true,
       "myDayOrder": null,
       "dueDate": "2026-12-01",
+      "reminder": null,
       "order": "U",
       "createdAt": 900,
       "steps": []
@@ -908,6 +1260,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": null,
+      "reminder": null,
       "order": "V",
       "createdAt": 1000,
       "steps": [
@@ -948,6 +1301,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": null,
+      "reminder": null,
       "order": "V",
       "createdAt": 0,
       "steps": []
@@ -963,6 +1317,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": null,
+      "reminder": null,
       "order": "V2",
       "createdAt": 1795964400000,
       "steps": []
@@ -978,6 +1333,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": null,
+      "reminder": null,
       "order": "V3",
       "createdAt": 1795446000000,
       "steps": []
@@ -993,8 +1349,25 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": "2026-12-25",
+      "reminder": null,
       "order": "Va",
       "createdAt": 600,
+      "steps": []
+    },
+    "t30": {
+      "id": "t30",
+      "listId": "inbox",
+      "title": "Done, with a reminder to come",
+      "note": "",
+      "important": false,
+      "completed": true,
+      "completedAt": 8000,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": 1796137320000,
+      "order": "I",
+      "createdAt": 14,
       "steps": []
     },
     "t25": {
@@ -1008,6 +1381,7 @@
       "myDay": true,
       "myDayOrder": "A",
       "dueDate": null,
+      "reminder": null,
       "order": "E",
       "createdAt": 20,
       "steps": []
@@ -1023,6 +1397,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": null,
+      "reminder": null,
       "order": "X",
       "createdAt": 700,
       "steps": []
@@ -1038,6 +1413,7 @@
       "myDay": true,
       "myDayOrder": null,
       "dueDate": "2026-11-01",
+      "reminder": null,
       "order": "W",
       "createdAt": 800,
       "steps": []
@@ -1053,8 +1429,25 @@
       "myDay": true,
       "myDayOrder": "W",
       "dueDate": null,
+      "reminder": null,
       "order": "A",
       "createdAt": 50,
+      "steps": []
+    },
+    "t27": {
+      "id": "t27",
+      "listId": "L1",
+      "title": "Reminder sooner, in a list",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": 1796137260000,
+      "order": "B",
+      "createdAt": 11,
       "steps": []
     },
     "t05": {
@@ -1068,6 +1461,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": "2026-12-02",
+      "reminder": null,
       "order": "V",
       "createdAt": 1100,
       "steps": []
@@ -1083,6 +1477,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": null,
+      "reminder": null,
       "order": "V1",
       "createdAt": 1600,
       "steps": []
@@ -1098,6 +1493,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": null,
+      "reminder": null,
       "order": "W",
       "createdAt": 1200,
       "steps": []
@@ -1113,6 +1509,7 @@
       "myDay": true,
       "myDayOrder": null,
       "dueDate": "2026-12-01",
+      "reminder": null,
       "order": "V",
       "createdAt": 1500,
       "steps": []
@@ -1128,6 +1525,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": "2026-12-01",
+      "reminder": null,
       "order": "V",
       "createdAt": 1500,
       "steps": []
@@ -1143,6 +1541,7 @@
       "myDay": true,
       "myDayOrder": "V",
       "dueDate": null,
+      "reminder": null,
       "order": "z",
       "createdAt": 40,
       "steps": []
@@ -1158,6 +1557,7 @@
       "myDay": false,
       "myDayOrder": null,
       "dueDate": null,
+      "reminder": null,
       "order": "U",
       "createdAt": 1,
       "steps": []
@@ -1202,6 +1602,14 @@
         "t22",
         "t23",
         "t24",
+        "t26",
+        "t28",
+        "t29",
+        "t31",
+        "t32",
+        "t33",
+        "t34",
+        "t35",
         "t02",
         "t01",
         "t14",
@@ -1210,6 +1618,7 @@
         "t09"
       ],
       "completed": [
+        "t30",
         "t25",
         "t04",
         "t03"
@@ -1222,6 +1631,7 @@
     "L1": {
       "open": [
         "t20",
+        "t27",
         "t05"
       ],
       "completed": [
@@ -1256,9 +1666,9 @@
     "myday": 6,
     "important": 4,
     "planned": 5,
-    "inbox": 9,
+    "inbox": 17,
     "L0": 0,
-    "L1": 2,
+    "L1": 3,
     "L4": 0,
     "L2": 3
   },
@@ -1345,5 +1755,13 @@
         "t18"
       ]
     }
+  ],
+  "reminders": [
+    "t33",
+    "t28",
+    "t35",
+    "t27",
+    "t29",
+    "t26"
   ]
 }
