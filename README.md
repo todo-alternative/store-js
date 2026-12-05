@@ -14,6 +14,7 @@ const store = await TodoStore.open({ backend: await IndexedDBBackend.open() });
 const id = store.addTask({ title: 'Buy milk', myDay: true });
 store.addStep(id, 'Check the fridge first');
 store.setImportant(id, true);
+store.setRepeat(id, { every: 'week', weekdays: [1, 4] });   // completing it makes the next one
 
 store.tasksIn('myday');   // { open: [...], completed: [...] }
 store.tasksIn(INBOX);     // the built-in Tasks list
@@ -34,6 +35,8 @@ With no `backend`, data is kept in memory only, which is what the tests use.
 | `src/hlc.js` | The clock that stamps writes. |
 | `src/order.js` | Keys for manual ordering. |
 | `src/dates.js` | Calendar-date helpers. |
+| `src/repeat.js` | Repeating tasks: the rule stored on a task, and the next due date it gives. |
+| `src/sha256.js` | A synchronous SHA-256, for ids derived inside a write (the next occurrence of a repeating task). |
 | `src/import/mstodo.js` | Import from Microsoft To Do, from a dump of the To Do web app's local database. The comment at the top describes the source format and what is and is not brought across. |
 | `src/backends/` | Storage: `indexeddb.js` for browsers, `memory.js` for tests. `memory.js` documents the contract for writing another. |
 

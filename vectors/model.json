@@ -900,6 +900,125 @@
       }
     },
     {
+      "id": "t38",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Repeats on weekdays",
+        "dueDate": "2026-12-01",
+        "repeat": {
+          "every": "week",
+          "interval": 1,
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "order": "P",
+        "createdAt": 22
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "repeat": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t39",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Repeat with stray values",
+        "dueDate": "2026-12-01",
+        "repeat": {
+          "every": "month",
+          "interval": -2,
+          "weekdays": [
+            3
+          ],
+          "monthDay": 0,
+          "extra": true
+        },
+        "order": "Q",
+        "createdAt": 23
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "dueDate": "0mimdudc0-000-aaaaaaaa",
+        "repeat": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t40",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Repeat that is not a rule: none",
+        "repeat": {
+          "every": "hourly",
+          "interval": 1
+        },
+        "order": "R",
+        "createdAt": 24
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "repeat": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t41",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Repeat that is a string: none",
+        "repeat": "daily",
+        "order": "S",
+        "createdAt": 25
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "repeat": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t42",
+      "type": "task",
+      "f": {
+        "listId": "inbox",
+        "title": "Repeats, with no due date",
+        "repeat": {
+          "every": "year",
+          "interval": 2,
+          "monthDay": 29
+        },
+        "order": "T",
+        "createdAt": 26
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "repeat": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
       "id": "s1",
       "type": "step",
       "f": {
@@ -1069,6 +1188,7 @@
       "myDayOrder": "W",
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "B",
       "createdAt": 9000,
       "steps": []
@@ -1085,6 +1205,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "C",
       "createdAt": 9500,
       "steps": []
@@ -1101,6 +1222,7 @@
       "myDayOrder": "A",
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "D",
       "createdAt": 30,
       "steps": []
@@ -1117,6 +1239,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": 1796140800000,
+      "repeat": null,
       "order": "F",
       "createdAt": 10,
       "steps": []
@@ -1133,6 +1256,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": 1796050800000,
+      "repeat": null,
       "order": "G",
       "createdAt": 12,
       "steps": []
@@ -1149,6 +1273,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": 1796140800000,
+      "repeat": null,
       "order": "H",
       "createdAt": 13,
       "steps": []
@@ -1165,6 +1290,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "J",
       "createdAt": 15,
       "steps": []
@@ -1181,6 +1307,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "K",
       "createdAt": 16,
       "steps": []
@@ -1197,6 +1324,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": 0,
+      "repeat": null,
       "order": "L",
       "createdAt": 17,
       "steps": []
@@ -1213,6 +1341,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "M",
       "createdAt": 18,
       "steps": []
@@ -1229,8 +1358,111 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": 1796137201500.5,
+      "repeat": null,
       "order": "N",
       "createdAt": 19,
+      "steps": []
+    },
+    "t38": {
+      "id": "t38",
+      "listId": "inbox",
+      "title": "Repeats on weekdays",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": "2026-12-01",
+      "reminder": null,
+      "repeat": {
+        "every": "week",
+        "interval": 1,
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "order": "P",
+      "createdAt": 22,
+      "steps": []
+    },
+    "t39": {
+      "id": "t39",
+      "listId": "inbox",
+      "title": "Repeat with stray values",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": "2026-12-01",
+      "reminder": null,
+      "repeat": {
+        "every": "month",
+        "interval": 1
+      },
+      "order": "Q",
+      "createdAt": 23,
+      "steps": []
+    },
+    "t40": {
+      "id": "t40",
+      "listId": "inbox",
+      "title": "Repeat that is not a rule: none",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": null,
+      "repeat": null,
+      "order": "R",
+      "createdAt": 24,
+      "steps": []
+    },
+    "t41": {
+      "id": "t41",
+      "listId": "inbox",
+      "title": "Repeat that is a string: none",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": null,
+      "repeat": null,
+      "order": "S",
+      "createdAt": 25,
+      "steps": []
+    },
+    "t42": {
+      "id": "t42",
+      "listId": "inbox",
+      "title": "Repeats, with no due date",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": null,
+      "repeat": {
+        "every": "year",
+        "interval": 2,
+        "monthDay": 29
+      },
+      "order": "T",
+      "createdAt": 26,
       "steps": []
     },
     "t02": {
@@ -1245,6 +1477,7 @@
       "myDayOrder": null,
       "dueDate": "2026-12-01",
       "reminder": null,
+      "repeat": null,
       "order": "U",
       "createdAt": 900,
       "steps": []
@@ -1261,6 +1494,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "V",
       "createdAt": 1000,
       "steps": [
@@ -1302,6 +1536,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "V",
       "createdAt": 0,
       "steps": []
@@ -1318,6 +1553,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "V2",
       "createdAt": 1795964400000,
       "steps": []
@@ -1334,6 +1570,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "V3",
       "createdAt": 1795446000000,
       "steps": []
@@ -1350,6 +1587,7 @@
       "myDayOrder": null,
       "dueDate": "2026-12-25",
       "reminder": null,
+      "repeat": null,
       "order": "Va",
       "createdAt": 600,
       "steps": []
@@ -1366,6 +1604,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": 1796137320000,
+      "repeat": null,
       "order": "I",
       "createdAt": 14,
       "steps": []
@@ -1382,6 +1621,7 @@
       "myDayOrder": "A",
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "E",
       "createdAt": 20,
       "steps": []
@@ -1398,6 +1638,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "X",
       "createdAt": 700,
       "steps": []
@@ -1414,6 +1655,7 @@
       "myDayOrder": null,
       "dueDate": "2026-11-01",
       "reminder": null,
+      "repeat": null,
       "order": "W",
       "createdAt": 800,
       "steps": []
@@ -1430,6 +1672,7 @@
       "myDayOrder": "W",
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "A",
       "createdAt": 50,
       "steps": []
@@ -1446,6 +1689,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": 1796137260000,
+      "repeat": null,
       "order": "B",
       "createdAt": 11,
       "steps": []
@@ -1462,6 +1706,7 @@
       "myDayOrder": null,
       "dueDate": "2026-12-02",
       "reminder": null,
+      "repeat": null,
       "order": "V",
       "createdAt": 1100,
       "steps": []
@@ -1478,6 +1723,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "V1",
       "createdAt": 1600,
       "steps": []
@@ -1494,6 +1740,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "W",
       "createdAt": 1200,
       "steps": []
@@ -1510,6 +1757,7 @@
       "myDayOrder": null,
       "dueDate": "2026-12-01",
       "reminder": null,
+      "repeat": null,
       "order": "V",
       "createdAt": 1500,
       "steps": []
@@ -1526,6 +1774,7 @@
       "myDayOrder": null,
       "dueDate": "2026-12-01",
       "reminder": null,
+      "repeat": null,
       "order": "V",
       "createdAt": 1500,
       "steps": []
@@ -1542,6 +1791,7 @@
       "myDayOrder": "V",
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "z",
       "createdAt": 40,
       "steps": []
@@ -1558,6 +1808,7 @@
       "myDayOrder": null,
       "dueDate": null,
       "reminder": null,
+      "repeat": null,
       "order": "U",
       "createdAt": 1,
       "steps": []
@@ -1592,6 +1843,8 @@
         "t11",
         "t13",
         "t02",
+        "t39",
+        "t38",
         "t05",
         "t09"
       ],
@@ -1610,6 +1863,11 @@
         "t33",
         "t34",
         "t35",
+        "t38",
+        "t39",
+        "t40",
+        "t41",
+        "t42",
         "t02",
         "t01",
         "t14",
@@ -1665,8 +1923,8 @@
   "counts": {
     "myday": 6,
     "important": 4,
-    "planned": 5,
-    "inbox": 17,
+    "planned": 7,
+    "inbox": 22,
     "L0": 0,
     "L1": 3,
     "L4": 0,
@@ -1740,7 +1998,9 @@
     {
       "group": "today",
       "tasks": [
-        "t13"
+        "t13",
+        "t39",
+        "t38"
       ]
     },
     {

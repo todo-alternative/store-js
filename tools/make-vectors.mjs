@@ -48,6 +48,8 @@ const { Replica } = await import('../src/replica.js');
 const { MemoryBackend } = await import('../src/backends/memory.js');
 const { TodoStore, INBOX } = await import('../src/todo.js');
 const { isDate, addDays, dueBucket, localDate } = await import('../src/dates.js');
+const { readRepeat, nextDue, weekday, shiftTime } = await import('../src/repeat.js');
+const { derivedId } = await import('../src/ids.js');
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 export const dir = join(root, 'vectors');
@@ -281,6 +283,44 @@ function dates() {
   };
 }
 
+// ------------------------------------------------------------ repeating tasks
+
+function repeat() {
+  const read = [
+    { every: 'day', interval: 1 }, { every: 'week', interval: 2, weekdays: [5, 1, 1, 9, -1, 'x', 2.5] }, { every: 'week', interval: 1, weekdays: [] },
+    { every: 'week', weekdays: 'mon' }, { every: 'month', interval: 0, monthDay: 31, weekdays: [1] }, { every: 'year', interval: 999, monthDay: 29 },
+    { every: 'year', interval: 1000, monthDay: 32 }, { every: 'day', interval: 1.5, monthDay: 3 }, { every: 'day', interval: '2' },
+    { every: 'Day' }, { every: 'fortnight' }, {}, [], 'day', null, 7, { interval: 1 },
+  ].map((value) => ({ value, rule: readRepeat(value) }));
+  const weekdays = ['2026-12-01', '2026-12-06', '2000-01-01', '2000-02-29', '1900-03-01', '0001-01-01', '9999-12-31']
+    .map((date) => ({ date, weekday: weekday(date) }));
+  const weekdaysOnly = [1, 2, 3, 4, 5];
+  const next = [
+    [{ every: 'day', interval: 1 }, '2026-12-31'], [{ every: 'day', interval: 3 }, '2024-02-27'], [{ every: 'day', interval: 999 }, '2026-12-01'],
+    [{ every: 'week', interval: 1 }, '2026-12-01'], [{ every: 'week', interval: 2 }, '2026-12-29'],
+    ...['2026-12-01', '2026-12-04', '2026-12-05', '2026-12-06'].map((d) => [{ every: 'week', interval: 1, weekdays: weekdaysOnly }, d]),
+    [{ every: 'week', interval: 2, weekdays: [1, 4] }, '2026-12-03'], [{ every: 'week', interval: 2, weekdays: [1, 4] }, '2026-12-01'],
+    [{ every: 'week', interval: 3, weekdays: [0] }, '2026-12-06'], [{ every: 'week', interval: 1, weekdays: [6] }, '2026-12-05'],
+    [{ every: 'month', interval: 1, monthDay: 31 }, '2026-01-31'], [{ every: 'month', interval: 1, monthDay: 31 }, '2026-02-28'],
+    [{ every: 'month', interval: 1, monthDay: 31 }, '2026-03-31'], [{ every: 'month', interval: 1 }, '2026-02-28'],
+    [{ every: 'month', interval: 1, monthDay: 30 }, '2024-01-30'], [{ every: 'month', interval: 3, monthDay: 15 }, '2026-11-15'],
+    [{ every: 'month', interval: 13, monthDay: 10 }, '2026-12-10'], [{ every: 'month', interval: 1, monthDay: 5 }, '2026-12-20'],
+    [{ every: 'year', interval: 1, monthDay: 29 }, '2024-02-29'], [{ every: 'year', interval: 1, monthDay: 29 }, '2027-02-28'],
+    [{ every: 'year', interval: 4, monthDay: 29 }, '2096-02-29'], [{ every: 'year', interval: 1, monthDay: 1 }, '9999-01-01'],
+    [{ every: 'day', interval: 1 }, '9999-12-31'],
+  ].map(([rule, date]) => ({ rule, date, next: nextDue(rule, date) }));
+  const shift = [[T + 9 * 3_600_000, 7], [T + 9 * 3_600_000, -1], [T + 1500.5, 1], [T, 0]].map(([ms, days]) => ({ ms, days, result: shiftTime(ms, days) }));
+  const ids = ['repeat:3f0c4d1e-0000-4000-8000-000000000000', 'repeat:', 'mstodo:task:AQMkTASK0001', 'é'].map((source) => ({ source, id: derivedId(source) }));
+  return {
+    about: 'Repeating tasks (formats.md section 5.7). `read`: each stored value as a rule, or null. `weekday`: the day of the week of each date, Sunday 0. `next`: the due date of the occurrence after one due on `date`, or null. `shiftTime`: a time moved on by whole days keeping its local time of day, in UTC (ports should test this with their time zone set to UTC). `derivedId`: the id derived from each string.',
+    read,
+    weekday: weekdays,
+    next,
+    shiftTime: shift,
+    derivedId: ids,
+  };
+}
+
 // ------------------------------------------------------------ the model's reads
 
 async function model() {
@@ -330,6 +370,11 @@ async function model() {
     rec('t35', 'task', { listId: INBOX, title: 'Reminder with a fraction of a millisecond', reminder: now + 1500.5, order: 'N', createdAt: 19 }),
     rec('t36', 'task', { listId: 'L3', title: 'Reminder, in a deleted list', reminder: now + 60_000, order: 'W', createdAt: 20 }),
     rec('t37', 'task', { listId: INBOX, title: 'Reminder, deleted', reminder: now + 60_000, order: 'O', createdAt: 21, deleted: true }),
+    rec('t38', 'task', { listId: INBOX, title: 'Repeats on weekdays', dueDate: '2026-12-01', repeat: { every: 'week', interval: 1, weekdays: [1, 2, 3, 4, 5] }, order: 'P', createdAt: 22 }),
+    rec('t39', 'task', { listId: INBOX, title: 'Repeat with stray values', dueDate: '2026-12-01', repeat: { every: 'month', interval: -2, weekdays: [3], monthDay: 0, extra: true }, order: 'Q', createdAt: 23 }),
+    rec('t40', 'task', { listId: INBOX, title: 'Repeat that is not a rule: none', repeat: { every: 'hourly', interval: 1 }, order: 'R', createdAt: 24 }),
+    rec('t41', 'task', { listId: INBOX, title: 'Repeat that is a string: none', repeat: 'daily', order: 'S', createdAt: 25 }),
+    rec('t42', 'task', { listId: INBOX, title: 'Repeats, with no due date', repeat: { every: 'year', interval: 2, monthDay: 29 }, order: 'T', createdAt: 26 }),
     rec('s1', 'step', { taskId: 't01', title: 'Second step', completed: false, order: 'W', createdAt: 1, deleted: false }),
     rec('s2', 'step', { taskId: 't01', title: 'First step: eclairs', completed: 'yes', order: 'V', createdAt: 2, deleted: false }),
     rec('s3', 'step', { taskId: 't01', title: 'Deleted step', completed: false, order: 'U', createdAt: 3, deleted: true }),
@@ -385,7 +430,11 @@ async function actions() {
     store.subscribe(({ ids }) => { for (const id of ids) changedIds.add(id); });
     const out = [];
     const created = new Map();
-    const resolve = (v) => (typeof v === 'string' && created.has(v) ? created.get(v) : v);
+    // '$x' is the id created as '$x'; 'next of $x' that of the occurrence after it.
+    const resolve = (v) => {
+      if (typeof v === 'string' && v.startsWith('next of ')) return derivedId(`repeat:${resolve(v.slice(8))}`);
+      return typeof v === 'string' && created.has(v) ? created.get(v) : v;
+    };
     for (const step of steps) {
       t += 60_000;
       changedIds = new Set();
@@ -519,6 +568,41 @@ async function actions() {
       { op: 'deleteTask', args: ['$t1'] },
       { op: 'setReminder', args: ['$t1', Date.UTC(2026, 11, 3, 8, 0, 0)] },
     ]),
+    await run('Repeating: set when a task is created or later (making it due today if it had no due date), changed, moved with the due date, stopped by clearing the due date or the rule', [], [
+      { op: 'addTask', args: [{ title: 'Pay rent', dueDate: '2026-12-31', repeat: { every: 'month' } }], as: '$t1' },
+      { op: 'addTask', args: [{ title: 'Stretch', repeat: { every: 'day', interval: 2 } }], as: '$t2' },
+      { op: 'addTask', args: [{ title: 'Water plants' }], as: '$t3' },
+      { op: 'setRepeat', args: ['$t3', { every: 'week', weekdays: [4, 1, 4] }] },
+      { op: 'setRepeat', args: ['$t3', { every: 'week', interval: 1, weekdays: [1, 4] }] },
+      { op: 'updateTask', args: ['$t1', { dueDate: '2027-01-15' }] },
+      { op: 'updateTask', args: ['$t3', { dueDate: '2026-12-10' }] },
+      { op: 'setRepeat', args: ['$t3', { every: 'year', weekdays: null }] },
+      { op: 'updateTask', args: ['$t2', { dueDate: null }] },
+      { op: 'setRepeat', args: ['$t3', null] },
+      { op: 'setRepeat', args: ['$t3', null] },
+      { op: 'setRepeat', args: ['no such task', { every: 'day' }] },
+    ]),
+    await run('Repeating: completing makes the next occurrence, with an id derived from the completed one\'s and floor stamps; steps come too, not done; the reminder moves with the due date; completing again after reopening makes nothing', [], [
+      { op: 'createList', args: ['Home'], as: '$l' },
+      { op: 'addTask', args: [{ title: 'Bins out', listId: '$l', dueDate: '2026-12-04', reminder: Date.UTC(2026, 11, 4, 7, 30), note: 'green one', important: true, myDay: true, repeat: { every: 'week', weekdays: [1, 5] } }], as: '$t' },
+      { op: 'addStep', args: ['$t', 'Recycling'], as: '$s1' },
+      { op: 'addStep', args: ['$t', 'Rubbish'], as: '$s2' },
+      { op: 'updateStep', args: ['$s1', { completed: true }] },
+      { op: 'setCompleted', args: ['$t', true] },
+      { op: 'setCompleted', args: ['$t', false] },
+      { op: 'setCompleted', args: ['$t', true] },
+      { op: 'setCompleted', args: ['next of $t', true] },
+    ]),
+    await run('Repeating: the next occurrence already made by another device, and since edited there, is left alone; one with no due date counts from today; a rule whose next date is after 9999 makes nothing', [
+      rec('a', 'task', { listId: INBOX, title: 'Vitamins', note: '', important: false, completedAt: null, myDay: null, dueDate: '2026-11-30', reminder: null, repeat: { every: 'day', interval: 1 }, order: 'V', createdAt: 1, deleted: false }),
+      rec(derivedId('repeat:a'), 'task', { title: 'Vitamins D', completedAt: 5 }),
+      rec('b', 'task', { listId: INBOX, title: 'No due date', note: '', important: false, completedAt: null, myDay: null, dueDate: null, reminder: null, repeat: { every: 'week', interval: 1 }, order: 'W', createdAt: 2, deleted: false }),
+      rec('c', 'task', { listId: INBOX, title: 'The end of time', note: '', important: false, completedAt: null, myDay: null, dueDate: '9999-12-31', reminder: null, repeat: { every: 'day', interval: 1 }, order: 'X', createdAt: 3, deleted: false }),
+    ], [
+      { op: 'setCompleted', args: ['a', true] },
+      { op: 'setCompleted', args: ['b', true] },
+      { op: 'setCompleted', args: ['c', true] },
+    ]),
   ];
   return {
     about: 'Writes (formats.md section 5.5). Each scenario opens an empty store whose clock has node id "testnode", merges `initial`, then runs `steps`: TodoStore method `op` with `args`, at wall-clock time `now` (ms). Where a step creates something, `returns` is its id: supply these ids, in order, from the id generator. `changed` is every record that changed (as it is afterwards), sorted by id; `final` is every record at the end. Dates are in UTC.',
@@ -533,6 +617,7 @@ export async function makeVectors() {
     'order.json': order(),
     'records.json': await records(),
     'dates.json': dates(),
+    'repeat.json': repeat(),
     'model.json': await model(),
     'actions.json': await actions(),
   };
