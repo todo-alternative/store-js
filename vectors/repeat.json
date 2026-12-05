@@ -1,0 +1,489 @@
+{
+  "about": "Repeating tasks (formats.md section 5.7). `read`: each stored value as a rule, or null. `weekday`: the day of the week of each date, Sunday 0. `next`: the due date of the occurrence after one due on `date`, or null. `shiftTime`: a time moved on by whole days keeping its local time of day, in UTC (ports should test this with their time zone set to UTC). `derivedId`: the id derived from each string.",
+  "read": [
+    {
+      "value": {
+        "every": "day",
+        "interval": 1
+      },
+      "rule": {
+        "every": "day",
+        "interval": 1
+      }
+    },
+    {
+      "value": {
+        "every": "week",
+        "interval": 2,
+        "weekdays": [
+          5,
+          1,
+          1,
+          9,
+          -1,
+          "x",
+          2.5
+        ]
+      },
+      "rule": {
+        "every": "week",
+        "interval": 2,
+        "weekdays": [
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "value": {
+        "every": "week",
+        "interval": 1,
+        "weekdays": []
+      },
+      "rule": {
+        "every": "week",
+        "interval": 1
+      }
+    },
+    {
+      "value": {
+        "every": "week",
+        "weekdays": "mon"
+      },
+      "rule": {
+        "every": "week",
+        "interval": 1
+      }
+    },
+    {
+      "value": {
+        "every": "month",
+        "interval": 0,
+        "monthDay": 31,
+        "weekdays": [
+          1
+        ]
+      },
+      "rule": {
+        "every": "month",
+        "interval": 1,
+        "monthDay": 31
+      }
+    },
+    {
+      "value": {
+        "every": "year",
+        "interval": 999,
+        "monthDay": 29
+      },
+      "rule": {
+        "every": "year",
+        "interval": 999,
+        "monthDay": 29
+      }
+    },
+    {
+      "value": {
+        "every": "year",
+        "interval": 1000,
+        "monthDay": 32
+      },
+      "rule": {
+        "every": "year",
+        "interval": 1
+      }
+    },
+    {
+      "value": {
+        "every": "day",
+        "interval": 1.5,
+        "monthDay": 3
+      },
+      "rule": {
+        "every": "day",
+        "interval": 1
+      }
+    },
+    {
+      "value": {
+        "every": "day",
+        "interval": "2"
+      },
+      "rule": {
+        "every": "day",
+        "interval": 1
+      }
+    },
+    {
+      "value": {
+        "every": "Day"
+      },
+      "rule": null
+    },
+    {
+      "value": {
+        "every": "fortnight"
+      },
+      "rule": null
+    },
+    {
+      "value": {},
+      "rule": null
+    },
+    {
+      "value": [],
+      "rule": null
+    },
+    {
+      "value": "day",
+      "rule": null
+    },
+    {
+      "value": null,
+      "rule": null
+    },
+    {
+      "value": 7,
+      "rule": null
+    },
+    {
+      "value": {
+        "interval": 1
+      },
+      "rule": null
+    }
+  ],
+  "weekday": [
+    {
+      "date": "2026-12-01",
+      "weekday": 2
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": 0
+    },
+    {
+      "date": "2000-01-01",
+      "weekday": 6
+    },
+    {
+      "date": "2000-02-29",
+      "weekday": 2
+    },
+    {
+      "date": "1900-03-01",
+      "weekday": 4
+    },
+    {
+      "date": "0001-01-01",
+      "weekday": 1
+    },
+    {
+      "date": "9999-12-31",
+      "weekday": 5
+    }
+  ],
+  "next": [
+    {
+      "rule": {
+        "every": "day",
+        "interval": 1
+      },
+      "date": "2026-12-31",
+      "next": "2027-01-01"
+    },
+    {
+      "rule": {
+        "every": "day",
+        "interval": 3
+      },
+      "date": "2024-02-27",
+      "next": "2024-03-01"
+    },
+    {
+      "rule": {
+        "every": "day",
+        "interval": 999
+      },
+      "date": "2026-12-01",
+      "next": "2029-08-26"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 1
+      },
+      "date": "2026-12-01",
+      "next": "2026-12-08"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 2
+      },
+      "date": "2026-12-29",
+      "next": "2027-01-12"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 1,
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "date": "2026-12-01",
+      "next": "2026-12-02"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 1,
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "date": "2026-12-04",
+      "next": "2026-12-07"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 1,
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "date": "2026-12-05",
+      "next": "2026-12-07"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 1,
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "date": "2026-12-06",
+      "next": "2026-12-07"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 2,
+        "weekdays": [
+          1,
+          4
+        ]
+      },
+      "date": "2026-12-03",
+      "next": "2026-12-14"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 2,
+        "weekdays": [
+          1,
+          4
+        ]
+      },
+      "date": "2026-12-01",
+      "next": "2026-12-03"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 3,
+        "weekdays": [
+          0
+        ]
+      },
+      "date": "2026-12-06",
+      "next": "2026-12-27"
+    },
+    {
+      "rule": {
+        "every": "week",
+        "interval": 1,
+        "weekdays": [
+          6
+        ]
+      },
+      "date": "2026-12-05",
+      "next": "2026-12-12"
+    },
+    {
+      "rule": {
+        "every": "month",
+        "interval": 1,
+        "monthDay": 31
+      },
+      "date": "2026-01-31",
+      "next": "2026-02-28"
+    },
+    {
+      "rule": {
+        "every": "month",
+        "interval": 1,
+        "monthDay": 31
+      },
+      "date": "2026-02-28",
+      "next": "2026-03-31"
+    },
+    {
+      "rule": {
+        "every": "month",
+        "interval": 1,
+        "monthDay": 31
+      },
+      "date": "2026-03-31",
+      "next": "2026-04-30"
+    },
+    {
+      "rule": {
+        "every": "month",
+        "interval": 1
+      },
+      "date": "2026-02-28",
+      "next": "2026-03-28"
+    },
+    {
+      "rule": {
+        "every": "month",
+        "interval": 1,
+        "monthDay": 30
+      },
+      "date": "2024-01-30",
+      "next": "2024-02-29"
+    },
+    {
+      "rule": {
+        "every": "month",
+        "interval": 3,
+        "monthDay": 15
+      },
+      "date": "2026-11-15",
+      "next": "2027-02-15"
+    },
+    {
+      "rule": {
+        "every": "month",
+        "interval": 13,
+        "monthDay": 10
+      },
+      "date": "2026-12-10",
+      "next": "2028-01-10"
+    },
+    {
+      "rule": {
+        "every": "month",
+        "interval": 1,
+        "monthDay": 5
+      },
+      "date": "2026-12-20",
+      "next": "2027-01-05"
+    },
+    {
+      "rule": {
+        "every": "year",
+        "interval": 1,
+        "monthDay": 29
+      },
+      "date": "2024-02-29",
+      "next": "2025-02-28"
+    },
+    {
+      "rule": {
+        "every": "year",
+        "interval": 1,
+        "monthDay": 29
+      },
+      "date": "2027-02-28",
+      "next": "2028-02-29"
+    },
+    {
+      "rule": {
+        "every": "year",
+        "interval": 4,
+        "monthDay": 29
+      },
+      "date": "2096-02-29",
+      "next": "2100-02-28"
+    },
+    {
+      "rule": {
+        "every": "year",
+        "interval": 1,
+        "monthDay": 1
+      },
+      "date": "9999-01-01",
+      "next": null
+    },
+    {
+      "rule": {
+        "every": "day",
+        "interval": 1
+      },
+      "date": "9999-12-31",
+      "next": null
+    }
+  ],
+  "shiftTime": [
+    {
+      "ms": 1764579600000,
+      "days": 7,
+      "result": 1765184400000
+    },
+    {
+      "ms": 1764579600000,
+      "days": -1,
+      "result": 1764493200000
+    },
+    {
+      "ms": 1764547201500.5,
+      "days": 1,
+      "result": 1764633601500.5
+    },
+    {
+      "ms": 1764547200000,
+      "days": 0,
+      "result": 1764547200000
+    }
+  ],
+  "derivedId": [
+    {
+      "source": "repeat:3f0c4d1e-0000-4000-8000-000000000000",
+      "id": "2cc651b9-5b3b-c680-bad1-fb6f9e46561f"
+    },
+    {
+      "source": "repeat:",
+      "id": "402dccf8-5fa9-0bb6-c506-b611010a6883"
+    },
+    {
+      "source": "mstodo:task:AQMkTASK0001",
+      "id": "7dfc2a78-0378-112d-7a2d-de5a46290f1c"
+    },
+    {
+      "source": "é",
+      "id": "4a99557e-4033-c353-9de2-eb65472017ca"
+    }
+  ]
+}

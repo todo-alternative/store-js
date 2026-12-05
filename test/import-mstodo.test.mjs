@@ -89,8 +89,9 @@ test('everything comes across, in order', async () => {
     tasks: { added: 9, existing: 0 },
     steps: { added: 2, existing: 0 },
     reminders: 1,
+    repeating: 1,
     skippedOldCompleted: 0,
-    keptForLater: { repeating: 1, reminders: 1 },
+    keptForLater: { repeating: 0, reminders: 1 },
     notImported: { attachments: 1 },
   });
 
@@ -105,7 +106,7 @@ test('everything comes across, in order', async () => {
   assert.equal(middle.note, 'First line\nSecond & last');
   assert.deepEqual([bottom.note, bottom.myDay], ['', false], 'in My Day only if it was added today');
   assert.deepEqual(titles(store.tasksIn('myday').open), ['Top of Tasks']);
-  assert.deepEqual(titles(store.tasksIn('planned').open), ['Top of Tasks']);
+  assert.deepEqual(titles(store.tasksIn('planned').open), ['Pay rent', 'Top of Tasks'], 'a repeating task with no due date is due when its rule starts');
 
   const completed = inbox.completed[0];
   assert.equal(new Date(completed.completedAt).toDateString(), new Date(2026, 10, 28).toDateString(), 'completed on that day, in local time');
@@ -121,7 +122,8 @@ test('everything comes across, in order', async () => {
   assert.deepEqual(trip.steps.map((s) => [s.title, s.completed]), [['First', false], ['Second', true]]);
   const record = store.replica.get(rent.id);
   assert.equal(record.f.imported.from, 'microsoft-todo');
-  assert.equal(record.f.imported.recurrence.type, 'AbsoluteMonthly');
+  assert.equal(record.f.imported.recurrence.type, 'AbsoluteMonthly', 'the rule is kept as it was, too');
+  assert.deepEqual([rent.dueDate, rent.repeat], ['2026-12-01', { every: 'month', interval: 1, monthDay: 1 }]);
   assert.equal(record.f.imported.reminder.reminder_type, 'TimeBased');
   assert.equal(store.replica.get(store.tasksIn(INBOX).open[0].id).f.imported, undefined);
 });
@@ -184,4 +186,38 @@ test('it joins what is already here', async () => {
 test('the console snippet is valid JavaScript and only reads', () => {
   assert.doesNotThrow(() => new Function(MSTODO_DUMP_SNIPPET));
   assert.ok(!/fetch|XMLHttpRequest|readwrite|\.put\(|\.delete\(|\.clear\(/.test(MSTODO_DUMP_SNIPPET));
+});
+
+test('repeat rules of the kinds To Do offers are taken; others are kept for later', async () => {
+  n = 0;
+  const rule = (type, over = {}) => ({ type, interval: 1, days_of_week: [], start_date: utc('2026-11-02T00:00:00.0000000'), ...over });
+  const due = utc('2026-11-30T00:00:00.0000000');
+  const tasks = [
+    task({ title: 'daily', due_date: due, recurrence: rule('Daily') }),
+    task({ title: 'weekdays', due_date: due, recurrence: rule('Weekly', { days_of_week: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] }) }),
+    task({ title: 'every 2 weeks', due_date: due, recurrence: rule('Weekly', { interval: 2, days_of_week: ['monday'] }) }),
+    task({ title: 'every 3 months', due_date: utc('2026-01-31T00:00:00.0000000'), recurrence: rule('AbsoluteMonthly', { interval: 3 }) }),
+    task({ title: 'yearly', due_date: due, recurrence: rule('AbsoluteYearly', { interval: 0 }) }),
+    task({ title: 'no due date', recurrence: rule('Daily') }),
+    task({ title: 'second Tuesday', due_date: due, recurrence: rule('RelativeMonthly', { days_of_week: ['Tuesday'] }) }),
+    task({ title: 'odd day', due_date: due, recurrence: rule('Weekly', { days_of_week: ['Funday'] }) }),
+    done('2026-11-28', { title: 'done', due_date: due, recurrence: rule('Daily') }),
+  ];
+  const dump = { todo_x: { lists: [{ id: 'inbox', title: 'Tasks', is_default_folder: true }], tasks } };
+  const store = await open();
+  const result = await importMsTodo(store, dump);
+  assert.equal(result.repeating, 6);
+  assert.equal(result.keptForLater.repeating, 2);
+  const byTitle = Object.fromEntries([...store.tasksIn(INBOX).open, ...store.tasksIn(INBOX).completed].map((t) => [t.title, t]));
+  assert.deepEqual(byTitle.daily.repeat, { every: 'day', interval: 1 });
+  assert.deepEqual(byTitle.weekdays.repeat, { every: 'week', interval: 1, weekdays: [1, 2, 3, 4, 5] });
+  assert.deepEqual(byTitle['every 2 weeks'].repeat, { every: 'week', interval: 2, weekdays: [1] });
+  assert.deepEqual(byTitle['every 3 months'].repeat, { every: 'month', interval: 3, monthDay: 31 });
+  assert.deepEqual(byTitle.yearly.repeat, { every: 'year', interval: 1, monthDay: 30 });
+  assert.deepEqual([byTitle['no due date'].dueDate, byTitle['no due date'].repeat], ['2026-11-02', { every: 'day', interval: 1 }]);
+  assert.equal(byTitle['second Tuesday'].repeat, null);
+  assert.equal(byTitle['second Tuesday'].dueDate, '2026-11-30');
+  assert.equal(byTitle['odd day'].repeat, null);
+  assert.equal(byTitle.done.repeat, null, 'To Do has made its next occurrence already');
+  assert.equal(store.replica.get(byTitle['second Tuesday'].id).f.imported.recurrence.type, 'RelativeMonthly');
 });
