@@ -1,5 +1,5 @@
 {
-  "about": "Reading the model (formats.md section 5.2 to 5.4, and 5.6). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order; `reminders` the ids of the open tasks with a reminder, in order, whether or not its time has passed. Views for ids that are not visible lists are included: they are empty.",
+  "about": "Reading the model (formats.md section 5.2 to 5.4, and 5.6). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`, in the order shown; `outline` is the same with their groups, each item being { list: id } or { group, lists: ids }; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order; `reminders` the ids of the open tasks with a reminder, in order, whether or not its time has passed. Views for ids that are not visible lists are included: they are empty.",
   "now": 1796137200000,
   "today": "2026-12-01",
   "records": [
@@ -95,6 +95,232 @@
         "order": "0mimdudc0-000-aaaaaaaa",
         "createdAt": "0mimdudc0-000-aaaaaaaa",
         "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "G1",
+      "type": "group",
+      "f": {
+        "name": "House",
+        "order": "Vz",
+        "createdAt": 400,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "G2",
+      "type": "group",
+      "f": {
+        "name": "Deleted group",
+        "order": "A",
+        "createdAt": 410,
+        "deleted": true
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "G3",
+      "type": "group",
+      "f": {
+        "name": [
+          "no"
+        ],
+        "order": 5,
+        "createdAt": null
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "G4",
+      "type": "group",
+      "f": {
+        "name": "Empty, same key as Work",
+        "order": "W",
+        "createdAt": 420,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "L6",
+      "type": "list",
+      "f": {
+        "name": "Second in House",
+        "groupId": "G1",
+        "order": "b",
+        "createdAt": 500,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "groupId": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "L7",
+      "type": "list",
+      "f": {
+        "name": "First in House",
+        "groupId": "G1",
+        "order": "A",
+        "createdAt": 510,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "groupId": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "L8",
+      "type": "list",
+      "f": {
+        "name": "Deleted, in House",
+        "groupId": "G1",
+        "order": "B",
+        "createdAt": 520,
+        "deleted": true
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "groupId": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "L9",
+      "type": "list",
+      "f": {
+        "name": "In a deleted group: in none",
+        "groupId": "G2",
+        "order": "Y",
+        "createdAt": 530,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "groupId": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "La",
+      "type": "list",
+      "f": {
+        "name": "In a group that does not exist: in none",
+        "groupId": "nowhere",
+        "order": "Z",
+        "createdAt": 540,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "groupId": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "Lb",
+      "type": "list",
+      "f": {
+        "name": "Group id that is a list: in none",
+        "groupId": "L1",
+        "order": "Za",
+        "createdAt": 550,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "groupId": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "Lc",
+      "type": "list",
+      "f": {
+        "name": "Group id that is not a string: in none",
+        "groupId": 7,
+        "order": "Zb",
+        "createdAt": 560,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "groupId": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "Ld",
+      "type": "list",
+      "f": {
+        "name": "Same key as Second in House",
+        "groupId": "G1",
+        "order": "b",
+        "createdAt": 570,
+        "deleted": false
+      },
+      "s": {
+        "name": "0mimdudc0-000-aaaaaaaa",
+        "groupId": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa",
+        "deleted": "0mimdudc0-000-aaaaaaaa"
+      }
+    },
+    {
+      "id": "t43",
+      "type": "task",
+      "f": {
+        "listId": "L7",
+        "title": "In a list in a group",
+        "note": "",
+        "order": "V",
+        "createdAt": 5
+      },
+      "s": {
+        "listId": "0mimdudc0-000-aaaaaaaa",
+        "title": "0mimdudc0-000-aaaaaaaa",
+        "note": "0mimdudc0-000-aaaaaaaa",
+        "order": "0mimdudc0-000-aaaaaaaa",
+        "createdAt": "0mimdudc0-000-aaaaaaaa"
       }
     },
     {
@@ -1153,26 +1379,136 @@
     {
       "id": "L0",
       "name": "Same key as Groceries, lower id",
+      "groupId": null,
       "order": "V",
       "createdAt": 150
     },
     {
       "id": "L1",
       "name": "Groceries",
+      "groupId": null,
       "order": "V",
       "createdAt": 100
     },
     {
       "id": "L4",
       "name": "",
+      "groupId": null,
       "order": "V",
       "createdAt": 0
     },
     {
+      "id": "L7",
+      "name": "First in House",
+      "groupId": "G1",
+      "order": "A",
+      "createdAt": 510
+    },
+    {
+      "id": "L6",
+      "name": "Second in House",
+      "groupId": "G1",
+      "order": "b",
+      "createdAt": 500
+    },
+    {
+      "id": "Ld",
+      "name": "Same key as Second in House",
+      "groupId": "G1",
+      "order": "b",
+      "createdAt": 570
+    },
+    {
       "id": "L2",
       "name": "Work",
+      "groupId": null,
       "order": "W",
       "createdAt": 200
+    },
+    {
+      "id": "L9",
+      "name": "In a deleted group: in none",
+      "groupId": null,
+      "order": "Y",
+      "createdAt": 530
+    },
+    {
+      "id": "La",
+      "name": "In a group that does not exist: in none",
+      "groupId": null,
+      "order": "Z",
+      "createdAt": 540
+    },
+    {
+      "id": "Lb",
+      "name": "Group id that is a list: in none",
+      "groupId": null,
+      "order": "Za",
+      "createdAt": 550
+    },
+    {
+      "id": "Lc",
+      "name": "Group id that is not a string: in none",
+      "groupId": null,
+      "order": "Zb",
+      "createdAt": 560
+    }
+  ],
+  "outline": [
+    {
+      "group": {
+        "id": "G3",
+        "name": "",
+        "order": "V",
+        "createdAt": 0
+      },
+      "lists": []
+    },
+    {
+      "list": "L0"
+    },
+    {
+      "list": "L1"
+    },
+    {
+      "list": "L4"
+    },
+    {
+      "group": {
+        "id": "G1",
+        "name": "House",
+        "order": "Vz",
+        "createdAt": 400
+      },
+      "lists": [
+        "L7",
+        "L6",
+        "Ld"
+      ]
+    },
+    {
+      "group": {
+        "id": "G4",
+        "name": "Empty, same key as Work",
+        "order": "W",
+        "createdAt": 420
+      },
+      "lists": []
+    },
+    {
+      "list": "L2"
+    },
+    {
+      "list": "L9"
+    },
+    {
+      "list": "La"
+    },
+    {
+      "list": "Lb"
+    },
+    {
+      "list": "Lc"
     }
   ],
   "tasks": {
@@ -1812,6 +2148,23 @@
       "order": "U",
       "createdAt": 1,
       "steps": []
+    },
+    "t43": {
+      "id": "t43",
+      "listId": "L7",
+      "title": "In a list in a group",
+      "note": "",
+      "important": false,
+      "completed": false,
+      "completedAt": null,
+      "myDay": false,
+      "myDayOrder": null,
+      "dueDate": null,
+      "reminder": null,
+      "repeat": null,
+      "order": "V",
+      "createdAt": 5,
+      "steps": []
     }
   },
   "views": {
@@ -1901,6 +2254,20 @@
       "open": [],
       "completed": []
     },
+    "L7": {
+      "open": [
+        "t43"
+      ],
+      "completed": []
+    },
+    "L6": {
+      "open": [],
+      "completed": []
+    },
+    "Ld": {
+      "open": [],
+      "completed": []
+    },
     "L2": {
       "open": [
         "t11",
@@ -1910,6 +2277,22 @@
       "completed": [
         "t17"
       ]
+    },
+    "L9": {
+      "open": [],
+      "completed": []
+    },
+    "La": {
+      "open": [],
+      "completed": []
+    },
+    "Lb": {
+      "open": [],
+      "completed": []
+    },
+    "Lc": {
+      "open": [],
+      "completed": []
     },
     "L3": {
       "open": [],
@@ -1928,7 +2311,14 @@
     "L0": 0,
     "L1": 3,
     "L4": 0,
-    "L2": 3
+    "L7": 1,
+    "L6": 0,
+    "Ld": 0,
+    "L2": 3,
+    "L9": 0,
+    "La": 0,
+    "Lb": 0,
+    "Lc": 0
   },
   "search": {
     "milk": {
