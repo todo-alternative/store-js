@@ -333,6 +333,19 @@ async function model() {
     rec('L4', 'list', { name: 7, order: 'not a key!', createdAt: 'yesterday' }),
     rec('L5', 'list', { name: 'Same key as Groceries', order: 'V', createdAt: 150, deleted: 'false' }),
     rec('L0', 'list', { name: 'Same key as Groceries, lower id', order: 'V', createdAt: 150, deleted: 0 }),
+    rec('G1', 'group', { name: 'House', order: 'Vz', createdAt: 400, deleted: false }),
+    rec('G2', 'group', { name: 'Deleted group', order: 'A', createdAt: 410, deleted: true }),
+    rec('G3', 'group', { name: ['no'], order: 5, createdAt: null }),
+    rec('G4', 'group', { name: 'Empty, same key as Work', order: 'W', createdAt: 420, deleted: false }),
+    rec('L6', 'list', { name: 'Second in House', groupId: 'G1', order: 'b', createdAt: 500, deleted: false }),
+    rec('L7', 'list', { name: 'First in House', groupId: 'G1', order: 'A', createdAt: 510, deleted: false }),
+    rec('L8', 'list', { name: 'Deleted, in House', groupId: 'G1', order: 'B', createdAt: 520, deleted: true }),
+    rec('L9', 'list', { name: 'In a deleted group: in none', groupId: 'G2', order: 'Y', createdAt: 530, deleted: false }),
+    rec('La', 'list', { name: 'In a group that does not exist: in none', groupId: 'nowhere', order: 'Z', createdAt: 540, deleted: false }),
+    rec('Lb', 'list', { name: 'Group id that is a list: in none', groupId: 'L1', order: 'Za', createdAt: 550, deleted: false }),
+    rec('Lc', 'list', { name: 'Group id that is not a string: in none', groupId: 7, order: 'Zb', createdAt: 560, deleted: false }),
+    rec('Ld', 'list', { name: 'Same key as Second in House', groupId: 'G1', order: 'b', createdAt: 570, deleted: false }),
+    rec('t43', 'task', { listId: 'L7', title: 'In a list in a group', note: '', order: 'V', createdAt: 5 }),
     rec('t01', 'task', { listId: INBOX, title: 'Inbox task', note: 'remember the Milk', important: false, completedAt: null, myDay: null, dueDate: null, order: 'V', createdAt: 1000, deleted: false }),
     rec('t02', 'task', { listId: INBOX, title: 'Inbox task above', note: '', important: true, completedAt: null, myDay: today, dueDate: '2026-12-01', order: 'U', createdAt: 900, deleted: false }),
     rec('t03', 'task', { listId: INBOX, title: 'Done earlier', note: '', important: true, completedAt: 5000, myDay: today, dueDate: '2026-11-01', order: 'W', createdAt: 800, deleted: false }),
@@ -396,15 +409,16 @@ async function model() {
   }
   const suggestions = store.suggestions().map(({ group, tasks }) => ({ group, tasks: ids(tasks) }));
   const tasks = {};
-  for (const t of [...store.tasksIn(INBOX).open, ...store.tasksIn(INBOX).completed, ...store.tasksIn('L1').open, ...store.tasksIn('L1').completed, ...store.tasksIn('L2').open, ...store.tasksIn('L2').completed]) {
+  for (const t of [...store.tasksIn(INBOX).open, ...store.tasksIn(INBOX).completed, ...store.tasksIn('L1').open, ...store.tasksIn('L1').completed, ...store.tasksIn('L2').open, ...store.tasksIn('L2').completed, ...store.tasksIn('L7').open]) {
     tasks[t.id] = { ...t, steps: t.steps };
   }
   return {
-    about: 'Reading the model (formats.md section 5.2 to 5.4, and 5.6). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order; `reminders` the ids of the open tasks with a reminder, in order, whether or not its time has passed. Views for ids that are not visible lists are included: they are empty.',
+    about: 'Reading the model (formats.md section 5.2 to 5.4, and 5.6). Given `records`, with today being `today` (and the time `now`), the visible lists are `lists`, in the order shown; `outline` is the same with their groups, each item being { list: id } or { group, lists: ids }; `tasks` are the visible tasks as read, with their visible steps; `views` gives the ids of the open and completed tasks in each view, in order; `counts` the open tasks per view; `search` the results for each query; `suggestions` the My Day suggestions, as the ids in each non-empty group, in order; `reminders` the ids of the open tasks with a reminder, in order, whether or not its time has passed. Views for ids that are not visible lists are included: they are empty.',
     now,
     today,
     records: r,
     lists: store.lists(),
+    outline: store.outline().map((o) => (o.group ? { group: o.group, lists: ids(o.lists) } : { list: o.list.id })),
     tasks,
     views,
     counts: store.counts(),
@@ -467,6 +481,49 @@ async function actions() {
       { op: 'moveList', args: ['$a', { before: '$c' }] },
       { op: 'deleteList', args: ['$b'] },
       { op: 'renameList', args: ['$b', 'Gone'] },
+    ]),
+    await run('Groups: create, rename, put lists in and take them out, reorder among the lists, delete (its lists take its place, in order)', [], [
+      { op: 'createList', args: ['One'], as: '$1' },
+      { op: 'createGroup', args: [' House '], as: '$g' },
+      { op: 'createList', args: ['Two'], as: '$2' },
+      { op: 'createGroup', args: ['  '], as: '$h' },
+      { op: 'renameGroup', args: ['$h', ' Work '] },
+      { op: 'renameGroup', args: ['$h', ' '] },
+      { op: 'createList', args: ['In House', { groupId: '$g' }], as: '$3' },
+      { op: 'moveList', args: ['$2', { groupId: '$g' }] },
+      { op: 'moveList', args: ['$1', { before: '$2', groupId: '$g' }] },
+      { op: 'moveList', args: ['$2', { before: '$3' }] },
+      { op: 'moveList', args: ['$2', { before: '$h' }] },
+      { op: 'moveList', args: ['$3', { before: '$g', groupId: null }] },
+      { op: 'moveList', args: ['$3', { before: '$h', groupId: null }] },
+      { op: 'moveGroup', args: ['$h', { before: '$g' }] },
+      { op: 'moveGroup', args: ['$h', { before: '$3' }] },
+      { op: 'moveGroup', args: ['$h', { before: '$h' }] },
+      { op: 'moveGroup', args: ['$g', { before: null }] },
+      { op: 'moveGroup', args: ['$g', { before: '$h' }] },
+      { op: 'deleteGroup', args: ['$g'] },
+      { op: 'deleteGroup', args: ['$g'] },
+      { op: 'renameGroup', args: ['$g', 'Gone'] },
+      { op: 'deleteGroup', args: ['$h'] },
+    ]),
+    await run('Groups: where two devices gave a group and a list the same key, moving between them or deleting a group there renumbers all the groups and lists that are in no group', [
+      rec('a', 'list', { name: 'a', groupId: null, order: 'V', createdAt: 1, deleted: false }),
+      rec('b', 'group', { name: 'b', order: 'V', createdAt: 2, deleted: false }),
+      rec('c', 'list', { name: 'c', order: 'W', createdAt: 3, deleted: false }),
+      rec('d', 'list', { name: 'd', groupId: 'b', order: 'V', createdAt: 4, deleted: false }),
+      rec('e', 'group', { name: 'e', order: 'W', createdAt: 5, deleted: false }),
+      rec('f', 'list', { name: 'f', groupId: 'e', order: 'V', createdAt: 6, deleted: false }),
+      rec('g', 'list', { name: 'g', groupId: 'gone', order: 'W', createdAt: 7, deleted: false }),
+    ], [
+      { op: 'deleteGroup', args: ['e'] },
+      { op: 'moveList', args: ['d', { before: 'b', groupId: null }] },
+    ]),
+    await run('Groups: moving a list out between a list and a group with the same key', [
+      rec('a', 'list', { name: 'a', order: 'V', createdAt: 1, deleted: false }),
+      rec('b', 'group', { name: 'b', order: 'V', createdAt: 2, deleted: false }),
+      rec('d', 'list', { name: 'd', groupId: 'b', order: 'V', createdAt: 4, deleted: false }),
+    ], [
+      { op: 'moveList', args: ['d', { before: 'b', groupId: null }] },
     ]),
     await run('Tasks: create in a list and in views, edit, complete, star, My Day, move between lists, delete', [], [
       { op: 'createList', args: ['Groceries'], as: '$l' },

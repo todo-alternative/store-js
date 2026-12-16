@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { TodoStore, INBOX, importMsTodo, summarizeMsTodoDump, isMsTodoDump, htmlToText, MSTODO_DUMP_SNIPPET } from '../src/index.js';
+import { TodoStore, INBOX, importMsTodo, summarizeMsTodoDump, listMsTodoAccounts, isMsTodoDump, htmlToText, MSTODO_DUMP_SNIPPET } from '../src/index.js';
 
 // A made-up dump in the shape the To Do web app stores.
 const EXCHANGE_EMPTY = '<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">\r\n<meta name="Generator" content="Microsoft Exchange Server">\r\n<!-- converted from text -->\r\n<style><!-- .EmailQuote { margin-left: 1pt; } --></style></head>\r\n<body>\r\n<font size="2"><span style="font-size:11pt;"><div class="PlainText">&nbsp;</div></span></font>\r\n</body>\r\n</html>';
@@ -85,6 +85,7 @@ test('everything comes across, in order', async () => {
   const store = await open();
   const result = await importMsTodo(store, makeDump());
   assert.deepEqual(result, {
+    groups: { added: 0, existing: 0 },
     lists: { added: 2, existing: 0 },
     tasks: { added: 9, existing: 0 },
     steps: { added: 2, existing: 0 },
@@ -220,4 +221,84 @@ test('repeat rules of the kinds To Do offers are taken; others are kept for late
   assert.equal(byTitle['odd day'].repeat, null);
   assert.equal(byTitle.done.repeat, null, 'To Do has made its next occurrence already');
   assert.equal(store.replica.get(byTitle['second Tuesday'].id).f.imported.recurrence.type, 'RelativeMonthly');
+});
+
+// Shaped as To Do has it: the group's position is among those of the lists.
+function makeGroupedDump() {
+  n = 0;
+  const list = (title, position, over = {}) => ({ id: `l-${title}`, remote_id: `R-${title}`, title, position, remote_parent_group_id: null, ...over });
+  return {
+    todo_groups: {
+      lists: [
+        { id: 'inbox', remote_id: 'R-inbox', title: 'Tasks', position: 0, is_default_folder: true },
+        list('B', 400, { parent_group_id: 'l-g1', remote_parent_group_id: 'R-g1' }),
+        list('A', 300, { remote_parent_group_id: 'R-g1' }),
+        list('C', 100),
+        list('D', 350),
+        list('Lost', 50, { parent_group_id: 'l-unknown', remote_parent_group_id: 'R-unknown' }),
+      ],
+      listGroups: [
+        { id: 'l-g1', local_id: 'l-g1', remote_id: 'R-g1', title: 'Group X', position: 200, isCollapsed: false },
+        { id: 'l-g2', local_id: 'l-g2', remote_id: 'R-g2', title: 'Empty', position: 250 },
+      ],
+      tasks: [task({ title: 'in A', list_id: 'l-A' })],
+    },
+  };
+}
+const shown = (store) => store.outline().map((o) => (o.group ? `${o.group.name}[${o.lists.map((l) => l.name)}]` : o.list.name)).join(' ');
+
+test('groups come across, with their lists, in order', async () => {
+  const store = await open();
+  const result = await importMsTodo(store, makeGroupedDump());
+  assert.deepEqual([result.groups, result.lists], [{ added: 2, existing: 0 }, { added: 5, existing: 0 }]);
+  assert.equal(shown(store), 'D Empty[] Group X[B,A] C Lost', 'a list whose group is not in the file is in none');
+  assert.deepEqual(titles(store.tasksIn(store.lists().find((l) => l.name === 'A').id).open), ['in A']);
+
+  // Again, after changes here: nothing is undone.
+  const groupX = store.outline().find((o) => o.group?.name === 'Group X');
+  store.renameGroup(groupX.group.id, 'Mine');
+  store.moveList(groupX.lists[0].id, { groupId: null });
+  const before = JSON.stringify([...store.replica.all()]);
+  assert.deepEqual((await importMsTodo(store, makeGroupedDump())).groups, { added: 0, existing: 2 });
+  assert.equal(JSON.stringify([...store.replica.all()]), before);
+
+  // A list added to the group in To Do since goes after those here.
+  const later = makeGroupedDump();
+  later.todo_groups.lists.push({ id: 'l-E', remote_id: 'R-E', title: 'E', position: 500, parent_group_id: 'l-g1' });
+  await importMsTodo(store, later);
+  assert.equal(shown(store), 'D Empty[] Mine[A,E] C Lost B');
+
+  // And if the group has been deleted here, it goes in none.
+  store.deleteGroup(groupX.group.id);
+  later.todo_groups.lists.push({ id: 'l-F', remote_id: 'R-F', title: 'F', position: 600, parent_group_id: 'l-g1' });
+  await importMsTodo(store, later);
+  assert.equal(store.lists().find((l) => l.name === 'F').groupId, null);
+});
+
+test('lists imported before groups were are left where they are, without making an empty group', async () => {
+  const store = await open();
+  const old = makeGroupedDump();
+  delete old.todo_groups.listGroups;
+  await importMsTodo(store, old);
+  assert.equal(shown(store), 'B D A C Lost');
+  const result = await importMsTodo(store, makeGroupedDump());
+  assert.equal(shown(store), 'B D A C Lost Empty[]');
+  assert.deepEqual(result.groups, { added: 1, existing: 0 });
+});
+
+test('a file with two accounts: the one changed last is the default, and either can be chosen', async () => {
+  const dump = { ...makeDump(), ...makeGroupedDump() };
+  dump.todo_groups.tasks[0].last_modified_at = utc('2026-11-28T12:00:00.000');
+  const found = listMsTodoAccounts(dump);
+  assert.deepEqual(found.map((a) => [a.id, a.lists, a.open, a.lastChanged]), [
+    ['todo_groups', 6, 1, Date.UTC(2026, 10, 28, 12)],
+    ['todo_abc123', 3, 8, Date.UTC(2026, 2, 1, 10)],
+  ]);
+  assert.equal(summarizeMsTodoDump(dump).lists, 6);
+  assert.equal(summarizeMsTodoDump(dump, { account: 'todo_abc123' }).lists, 3);
+  const store = await open();
+  await importMsTodo(store, dump, { account: 'todo_abc123' });
+  assert.equal(shown(store), 'Work Home');
+  await assert.rejects(importMsTodo(store, dump, { account: 'todo_nobody' }), /No such account/);
+  assert.deepEqual(listMsTodoAccounts(null), []);
 });

@@ -63,6 +63,54 @@ test('lists: create, rename, reorder, delete', async () => {
   assert.equal(store.getList(INBOX), null);
 });
 
+// The sidebar as text: 'One', 'House[Two,Three]'
+const shown = (store) => store.outline().map((o) => (o.group ? `${o.group.name}[${o.lists.map((l) => l.name)}]` : o.list.name)).join(' ');
+
+test('groups of lists', async () => {
+  const { store } = await makeStore();
+  const one = store.createList('One');
+  const house = store.createGroup('House');
+  const two = store.createList('Two');
+  assert.equal(shown(store), 'One House[] Two');
+  const three = store.createList('Three', { groupId: house });
+  store.moveList(two, { groupId: house, before: three });
+  assert.equal(shown(store), 'One House[Two,Three]');
+  assert.deepEqual(store.lists().map((l) => l.name), ['One', 'Two', 'Three'], 'lists() is in the order shown');
+  store.moveList(two);
+  assert.equal(shown(store), 'One House[Three,Two]', 'it stays in its group unless told otherwise');
+  store.moveGroup(house, { before: one });
+  assert.equal(shown(store), 'House[Three,Two] One');
+  const four = store.createList('Four');
+  assert.equal(shown(store), 'House[Three,Two] One Four');
+  store.moveList(four, { before: one });
+  store.deleteList(three);
+  assert.equal(shown(store), 'House[Two] Four One');
+
+  const t = store.addTask({ title: 'x', listId: two });
+  store.moveList(one, { groupId: house });
+  store.deleteGroup(house);
+  assert.equal(shown(store), 'Two One Four', 'its lists take its place');
+  assert.ok(store.getTask(t), 'and keep their tasks');
+  assert.throws(() => store.moveList(two, { groupId: house }), /No such group/);
+  assert.throws(() => store.createList('x', { groupId: house }), /No such group/);
+});
+
+test('groups: a list put in a group that another device deletes is in no group, not lost', async () => {
+  const { store: a } = await makeStore();
+  const group = a.createGroup('House');
+  const list = a.createList('Garden');
+  const { store: b } = await makeStore();
+  b.importData(a.exportData());
+  a.deleteGroup(group);
+  b.moveList(list, { groupId: group });
+  a.importData(b.exportData());
+  b.importData(a.exportData());
+  assert.equal(shown(a), 'Garden');
+  assert.equal(shown(b), 'Garden');
+  a.moveList(list);
+  assert.equal(a.getList(list).groupId, null);
+});
+
 test('moving a task between lists puts it at the top', async () => {
   const { store } = await makeStore();
   const work = store.createList('Work');

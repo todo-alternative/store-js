@@ -19,12 +19,14 @@
               "type": "list",
               "f": {
                 "name": "Groceries",
+                "groupId": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
               },
               "s": {
                 "name": "0mx4gw0yo-000-testnode",
+                "groupId": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -45,12 +47,14 @@
               "type": "list",
               "f": {
                 "name": "Untitled list",
+                "groupId": null,
                 "order": "W",
                 "createdAt": 1796115720000,
                 "deleted": false
               },
               "s": {
                 "name": "0mx4gxb9c-000-testnode",
+                "groupId": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -71,12 +75,14 @@
               "type": "list",
               "f": {
                 "name": "Work",
+                "groupId": null,
                 "order": "X",
                 "createdAt": 1796115780000,
                 "deleted": false
               },
               "s": {
                 "name": "0mx4gylk0-000-testnode",
+                "groupId": "0mx4gylk0-000-testnode",
                 "order": "0mx4gylk0-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -97,12 +103,14 @@
               "type": "list",
               "f": {
                 "name": "Home",
+                "groupId": null,
                 "order": "W",
                 "createdAt": 1796115720000,
                 "deleted": false
               },
               "s": {
                 "name": "0mx4gzvuo-000-testnode",
+                "groupId": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4gxb9c-000-testnode"
@@ -143,12 +151,14 @@
               "type": "list",
               "f": {
                 "name": "Work",
+                "groupId": null,
                 "order": "U",
                 "createdAt": 1796115780000,
                 "deleted": false
               },
               "s": {
                 "name": "0mx4gylk0-000-testnode",
+                "groupId": "0mx4gylk0-000-testnode",
                 "order": "0mx4h3qqo-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -171,12 +181,14 @@
               "type": "list",
               "f": {
                 "name": "Work",
+                "groupId": null,
                 "order": "X",
                 "createdAt": 1796115780000,
                 "deleted": false
               },
               "s": {
                 "name": "0mx4gylk0-000-testnode",
+                "groupId": "0mx4gylk0-000-testnode",
                 "order": "0mx4h511c-000-testnode",
                 "createdAt": "0mx4gylk0-000-testnode",
                 "deleted": "0mx4gylk0-000-testnode"
@@ -199,12 +211,14 @@
               "type": "list",
               "f": {
                 "name": "Groceries",
+                "groupId": null,
                 "order": "WV",
                 "createdAt": 1796115660000,
                 "deleted": false
               },
               "s": {
                 "name": "0mx4gw0yo-000-testnode",
+                "groupId": "0mx4gw0yo-000-testnode",
                 "order": "0mx4h6bc0-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -224,12 +238,14 @@
               "type": "list",
               "f": {
                 "name": "Home",
+                "groupId": null,
                 "order": "W",
                 "createdAt": 1796115720000,
                 "deleted": true
               },
               "s": {
                 "name": "0mx4gzvuo-000-testnode",
+                "groupId": "0mx4gxb9c-000-testnode",
                 "order": "0mx4gxb9c-000-testnode",
                 "createdAt": "0mx4gxb9c-000-testnode",
                 "deleted": "0mx4h7lmo-000-testnode"
@@ -253,12 +269,14 @@
           "type": "list",
           "f": {
             "name": "Home",
+            "groupId": null,
             "order": "W",
             "createdAt": 1796115720000,
             "deleted": true
           },
           "s": {
             "name": "0mx4gzvuo-000-testnode",
+            "groupId": "0mx4gxb9c-000-testnode",
             "order": "0mx4gxb9c-000-testnode",
             "createdAt": "0mx4gxb9c-000-testnode",
             "deleted": "0mx4h7lmo-000-testnode"
@@ -269,12 +287,14 @@
           "type": "list",
           "f": {
             "name": "Work",
+            "groupId": null,
             "order": "X",
             "createdAt": 1796115780000,
             "deleted": false
           },
           "s": {
             "name": "0mx4gylk0-000-testnode",
+            "groupId": "0mx4gylk0-000-testnode",
             "order": "0mx4h511c-000-testnode",
             "createdAt": "0mx4gylk0-000-testnode",
             "deleted": "0mx4gylk0-000-testnode"
@@ -285,15 +305,1226 @@
           "type": "list",
           "f": {
             "name": "Groceries",
+            "groupId": null,
             "order": "WV",
             "createdAt": 1796115660000,
             "deleted": false
           },
           "s": {
             "name": "0mx4gw0yo-000-testnode",
+            "groupId": "0mx4gw0yo-000-testnode",
             "order": "0mx4h6bc0-000-testnode",
             "createdAt": "0mx4gw0yo-000-testnode",
             "deleted": "0mx4gw0yo-000-testnode"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Groups: create, rename, put lists in and take them out, reorder among the lists, delete (its lists take its place, in order)",
+      "node": "testnode",
+      "initial": [],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "createList",
+          "args": [
+            "One"
+          ],
+          "returns": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+          "changed": [
+            {
+              "id": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+              "type": "list",
+              "f": {
+                "name": "One",
+                "groupId": null,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gw0yo-000-testnode",
+                "groupId": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115720000,
+          "op": "createGroup",
+          "args": [
+            " House "
+          ],
+          "returns": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+          "changed": [
+            {
+              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "type": "group",
+              "f": {
+                "name": "House",
+                "order": "W",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115780000,
+          "op": "createList",
+          "args": [
+            "Two"
+          ],
+          "returns": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+          "changed": [
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "list",
+              "f": {
+                "name": "Two",
+                "groupId": null,
+                "order": "X",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gylk0-000-testnode",
+                "groupId": "0mx4gylk0-000-testnode",
+                "order": "0mx4gylk0-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115840000,
+          "op": "createGroup",
+          "args": [
+            "  "
+          ],
+          "returns": "9de616b9-acba-43df-b8d3-421515f24d23",
+          "changed": [
+            {
+              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "type": "group",
+              "f": {
+                "name": "Untitled group",
+                "order": "Y",
+                "createdAt": 1796115840000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gzvuo-000-testnode",
+                "order": "0mx4gzvuo-000-testnode",
+                "createdAt": "0mx4gzvuo-000-testnode",
+                "deleted": "0mx4gzvuo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115900000,
+          "op": "renameGroup",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23",
+            " Work "
+          ],
+          "changed": [
+            {
+              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "type": "group",
+              "f": {
+                "name": "Work",
+                "order": "Y",
+                "createdAt": 1796115840000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4h165c-000-testnode",
+                "order": "0mx4gzvuo-000-testnode",
+                "createdAt": "0mx4gzvuo-000-testnode",
+                "deleted": "0mx4gzvuo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115960000,
+          "op": "renameGroup",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23",
+            " "
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116020000,
+          "op": "createList",
+          "args": [
+            "In House",
+            {
+              "groupId": "2d78f733-6e49-45eb-8f03-49b969450cbe"
+            }
+          ],
+          "returns": "06bf4d46-eda7-4dfc-91c1-f9b26f1d449f",
+          "changed": [
+            {
+              "id": "06bf4d46-eda7-4dfc-91c1-f9b26f1d449f",
+              "type": "list",
+              "f": {
+                "name": "In House",
+                "groupId": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+                "order": "V",
+                "createdAt": 1796116020000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4h3qqo-000-testnode",
+                "groupId": "0mx4h3qqo-000-testnode",
+                "order": "0mx4h3qqo-000-testnode",
+                "createdAt": "0mx4h3qqo-000-testnode",
+                "deleted": "0mx4h3qqo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116080000,
+          "op": "moveList",
+          "args": [
+            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            {
+              "groupId": "2d78f733-6e49-45eb-8f03-49b969450cbe"
+            }
+          ],
+          "changed": [
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "list",
+              "f": {
+                "name": "Two",
+                "groupId": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+                "order": "W",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gylk0-000-testnode",
+                "groupId": "0mx4h511c-000-testnode",
+                "order": "0mx4h511c-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116140000,
+          "op": "moveList",
+          "args": [
+            "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+            {
+              "before": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "groupId": "2d78f733-6e49-45eb-8f03-49b969450cbe"
+            }
+          ],
+          "changed": [
+            {
+              "id": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+              "type": "list",
+              "f": {
+                "name": "One",
+                "groupId": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+                "order": "VV",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gw0yo-000-testnode",
+                "groupId": "0mx4h6bc0-000-testnode",
+                "order": "0mx4h6bc0-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116200000,
+          "op": "moveList",
+          "args": [
+            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            {
+              "before": "06bf4d46-eda7-4dfc-91c1-f9b26f1d449f"
+            }
+          ],
+          "changed": [
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "list",
+              "f": {
+                "name": "Two",
+                "groupId": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+                "order": "U",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gylk0-000-testnode",
+                "groupId": "0mx4h511c-000-testnode",
+                "order": "0mx4h7lmo-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116260000,
+          "op": "moveList",
+          "args": [
+            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            {
+              "before": "9de616b9-acba-43df-b8d3-421515f24d23"
+            }
+          ],
+          "changed": [
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "list",
+              "f": {
+                "name": "Two",
+                "groupId": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+                "order": "W",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gylk0-000-testnode",
+                "groupId": "0mx4h511c-000-testnode",
+                "order": "0mx4h8vxc-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116320000,
+          "op": "moveList",
+          "args": [
+            "06bf4d46-eda7-4dfc-91c1-f9b26f1d449f",
+            {
+              "before": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "groupId": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "06bf4d46-eda7-4dfc-91c1-f9b26f1d449f",
+              "type": "list",
+              "f": {
+                "name": "In House",
+                "groupId": null,
+                "order": "V",
+                "createdAt": 1796116020000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4h3qqo-000-testnode",
+                "groupId": "0mx4ha680-000-testnode",
+                "order": "0mx4h3qqo-000-testnode",
+                "createdAt": "0mx4h3qqo-000-testnode",
+                "deleted": "0mx4h3qqo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116380000,
+          "op": "moveList",
+          "args": [
+            "06bf4d46-eda7-4dfc-91c1-f9b26f1d449f",
+            {
+              "before": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "groupId": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "06bf4d46-eda7-4dfc-91c1-f9b26f1d449f",
+              "type": "list",
+              "f": {
+                "name": "In House",
+                "groupId": null,
+                "order": "X",
+                "createdAt": 1796116020000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4h3qqo-000-testnode",
+                "groupId": "0mx4ha680-000-testnode",
+                "order": "0mx4hbgio-000-testnode",
+                "createdAt": "0mx4h3qqo-000-testnode",
+                "deleted": "0mx4h3qqo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116440000,
+          "op": "moveGroup",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23",
+            {
+              "before": "2d78f733-6e49-45eb-8f03-49b969450cbe"
+            }
+          ],
+          "changed": [
+            {
+              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "type": "group",
+              "f": {
+                "name": "Work",
+                "order": "V",
+                "createdAt": 1796115840000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4h165c-000-testnode",
+                "order": "0mx4hcqtc-000-testnode",
+                "createdAt": "0mx4gzvuo-000-testnode",
+                "deleted": "0mx4gzvuo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116500000,
+          "op": "moveGroup",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23",
+            {
+              "before": "06bf4d46-eda7-4dfc-91c1-f9b26f1d449f"
+            }
+          ],
+          "changed": [
+            {
+              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "type": "group",
+              "f": {
+                "name": "Work",
+                "order": "WV",
+                "createdAt": 1796115840000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4h165c-000-testnode",
+                "order": "0mx4he140-000-testnode",
+                "createdAt": "0mx4gzvuo-000-testnode",
+                "deleted": "0mx4gzvuo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116560000,
+          "op": "moveGroup",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23",
+            {
+              "before": "9de616b9-acba-43df-b8d3-421515f24d23"
+            }
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116620000,
+          "op": "moveGroup",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            {
+              "before": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "type": "group",
+              "f": {
+                "name": "House",
+                "order": "Y",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gxb9c-000-testnode",
+                "order": "0mx4hglpc-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116680000,
+          "op": "moveGroup",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            {
+              "before": "9de616b9-acba-43df-b8d3-421515f24d23"
+            }
+          ],
+          "changed": [
+            {
+              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "type": "group",
+              "f": {
+                "name": "House",
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gxb9c-000-testnode",
+                "order": "0mx4hhw00-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4gxb9c-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116740000,
+          "op": "deleteGroup",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe"
+          ],
+          "changed": [
+            {
+              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "type": "group",
+              "f": {
+                "name": "House",
+                "order": "V",
+                "createdAt": 1796115720000,
+                "deleted": true
+              },
+              "s": {
+                "name": "0mx4gxb9c-000-testnode",
+                "order": "0mx4hhw00-000-testnode",
+                "createdAt": "0mx4gxb9c-000-testnode",
+                "deleted": "0mx4hj6ao-000-testnode"
+              }
+            },
+            {
+              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "type": "list",
+              "f": {
+                "name": "Two",
+                "groupId": null,
+                "order": "W",
+                "createdAt": 1796115780000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gylk0-000-testnode",
+                "groupId": "0mx4hj6ao-000-testnode",
+                "order": "0mx4h8vxc-000-testnode",
+                "createdAt": "0mx4gylk0-000-testnode",
+                "deleted": "0mx4gylk0-000-testnode"
+              }
+            },
+            {
+              "id": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+              "type": "list",
+              "f": {
+                "name": "One",
+                "groupId": null,
+                "order": "V",
+                "createdAt": 1796115660000,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mx4gw0yo-000-testnode",
+                "groupId": "0mx4hj6ao-000-testnode",
+                "order": "0mx4hj6ao-000-testnode",
+                "createdAt": "0mx4gw0yo-000-testnode",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796116800000,
+          "op": "deleteGroup",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe"
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116860000,
+          "op": "renameGroup",
+          "args": [
+            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            "Gone"
+          ],
+          "changed": []
+        },
+        {
+          "now": 1796116920000,
+          "op": "deleteGroup",
+          "args": [
+            "9de616b9-acba-43df-b8d3-421515f24d23"
+          ],
+          "changed": [
+            {
+              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "type": "group",
+              "f": {
+                "name": "Work",
+                "order": "WV",
+                "createdAt": 1796115840000,
+                "deleted": true
+              },
+              "s": {
+                "name": "0mx4h165c-000-testnode",
+                "order": "0mx4he140-000-testnode",
+                "createdAt": "0mx4gzvuo-000-testnode",
+                "deleted": "0mx4hn16o-000-testnode"
+              }
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "id": "06bf4d46-eda7-4dfc-91c1-f9b26f1d449f",
+          "type": "list",
+          "f": {
+            "name": "In House",
+            "groupId": null,
+            "order": "X",
+            "createdAt": 1796116020000,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mx4h3qqo-000-testnode",
+            "groupId": "0mx4ha680-000-testnode",
+            "order": "0mx4hbgio-000-testnode",
+            "createdAt": "0mx4h3qqo-000-testnode",
+            "deleted": "0mx4h3qqo-000-testnode"
+          }
+        },
+        {
+          "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+          "type": "group",
+          "f": {
+            "name": "House",
+            "order": "V",
+            "createdAt": 1796115720000,
+            "deleted": true
+          },
+          "s": {
+            "name": "0mx4gxb9c-000-testnode",
+            "order": "0mx4hhw00-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4hj6ao-000-testnode"
+          }
+        },
+        {
+          "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+          "type": "list",
+          "f": {
+            "name": "Two",
+            "groupId": null,
+            "order": "W",
+            "createdAt": 1796115780000,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mx4gylk0-000-testnode",
+            "groupId": "0mx4hj6ao-000-testnode",
+            "order": "0mx4h8vxc-000-testnode",
+            "createdAt": "0mx4gylk0-000-testnode",
+            "deleted": "0mx4gylk0-000-testnode"
+          }
+        },
+        {
+          "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+          "type": "group",
+          "f": {
+            "name": "Work",
+            "order": "WV",
+            "createdAt": 1796115840000,
+            "deleted": true
+          },
+          "s": {
+            "name": "0mx4h165c-000-testnode",
+            "order": "0mx4he140-000-testnode",
+            "createdAt": "0mx4gzvuo-000-testnode",
+            "deleted": "0mx4hn16o-000-testnode"
+          }
+        },
+        {
+          "id": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+          "type": "list",
+          "f": {
+            "name": "One",
+            "groupId": null,
+            "order": "V",
+            "createdAt": 1796115660000,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mx4gw0yo-000-testnode",
+            "groupId": "0mx4hj6ao-000-testnode",
+            "order": "0mx4hj6ao-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Groups: where two devices gave a group and a list the same key, moving between them or deleting a group there renumbers all the groups and lists that are in no group",
+      "node": "testnode",
+      "initial": [
+        {
+          "id": "a",
+          "type": "list",
+          "f": {
+            "name": "a",
+            "groupId": null,
+            "order": "V",
+            "createdAt": 1,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "b",
+          "type": "group",
+          "f": {
+            "name": "b",
+            "order": "V",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "c",
+          "type": "list",
+          "f": {
+            "name": "c",
+            "order": "W",
+            "createdAt": 3,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "d",
+          "type": "list",
+          "f": {
+            "name": "d",
+            "groupId": "b",
+            "order": "V",
+            "createdAt": 4,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "e",
+          "type": "group",
+          "f": {
+            "name": "e",
+            "order": "W",
+            "createdAt": 5,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "f",
+          "type": "list",
+          "f": {
+            "name": "f",
+            "groupId": "e",
+            "order": "V",
+            "createdAt": 6,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "g",
+          "type": "list",
+          "f": {
+            "name": "g",
+            "groupId": "gone",
+            "order": "W",
+            "createdAt": 7,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "deleteGroup",
+          "args": [
+            "e"
+          ],
+          "changed": [
+            {
+              "id": "b",
+              "type": "group",
+              "f": {
+                "name": "b",
+                "order": "W",
+                "createdAt": 2,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            },
+            {
+              "id": "c",
+              "type": "list",
+              "f": {
+                "name": "c",
+                "order": "X",
+                "createdAt": 3,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            },
+            {
+              "id": "e",
+              "type": "group",
+              "f": {
+                "name": "e",
+                "order": "W",
+                "createdAt": 5,
+                "deleted": true
+              },
+              "s": {
+                "name": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mimdudc0-000-aaaaaaaa",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mx4gw0yo-000-testnode"
+              }
+            },
+            {
+              "id": "f",
+              "type": "list",
+              "f": {
+                "name": "f",
+                "groupId": null,
+                "order": "Y",
+                "createdAt": 6,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mimdudc0-000-aaaaaaaa",
+                "groupId": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            },
+            {
+              "id": "g",
+              "type": "list",
+              "f": {
+                "name": "g",
+                "groupId": "gone",
+                "order": "Z",
+                "createdAt": 7,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mimdudc0-000-aaaaaaaa",
+                "groupId": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            }
+          ]
+        },
+        {
+          "now": 1796115720000,
+          "op": "moveList",
+          "args": [
+            "d",
+            {
+              "before": "b",
+              "groupId": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "d",
+              "type": "list",
+              "f": {
+                "name": "d",
+                "groupId": null,
+                "order": "VV",
+                "createdAt": 4,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mimdudc0-000-aaaaaaaa",
+                "groupId": "0mx4gxb9c-000-testnode",
+                "order": "0mx4gxb9c-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "id": "a",
+          "type": "list",
+          "f": {
+            "name": "a",
+            "groupId": null,
+            "order": "V",
+            "createdAt": 1,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "b",
+          "type": "group",
+          "f": {
+            "name": "b",
+            "order": "W",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "c",
+          "type": "list",
+          "f": {
+            "name": "c",
+            "order": "X",
+            "createdAt": 3,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "d",
+          "type": "list",
+          "f": {
+            "name": "d",
+            "groupId": null,
+            "order": "VV",
+            "createdAt": 4,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mx4gxb9c-000-testnode",
+            "order": "0mx4gxb9c-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "e",
+          "type": "group",
+          "f": {
+            "name": "e",
+            "order": "W",
+            "createdAt": 5,
+            "deleted": true
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        },
+        {
+          "id": "f",
+          "type": "list",
+          "f": {
+            "name": "f",
+            "groupId": null,
+            "order": "Y",
+            "createdAt": 6,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mx4gw0yo-000-testnode",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "g",
+          "type": "list",
+          "f": {
+            "name": "g",
+            "groupId": "gone",
+            "order": "Z",
+            "createdAt": 7,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ]
+    },
+    {
+      "about": "Groups: moving a list out between a list and a group with the same key",
+      "node": "testnode",
+      "initial": [
+        {
+          "id": "a",
+          "type": "list",
+          "f": {
+            "name": "a",
+            "order": "V",
+            "createdAt": 1,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "b",
+          "type": "group",
+          "f": {
+            "name": "b",
+            "order": "V",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "d",
+          "type": "list",
+          "f": {
+            "name": "d",
+            "groupId": "b",
+            "order": "V",
+            "createdAt": 4,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "now": 1796115660000,
+          "op": "moveList",
+          "args": [
+            "d",
+            {
+              "before": "b",
+              "groupId": null
+            }
+          ],
+          "changed": [
+            {
+              "id": "b",
+              "type": "group",
+              "f": {
+                "name": "b",
+                "order": "X",
+                "createdAt": 2,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mimdudc0-000-aaaaaaaa",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            },
+            {
+              "id": "d",
+              "type": "list",
+              "f": {
+                "name": "d",
+                "groupId": null,
+                "order": "W",
+                "createdAt": 4,
+                "deleted": false
+              },
+              "s": {
+                "name": "0mimdudc0-000-aaaaaaaa",
+                "groupId": "0mx4gw0yo-000-testnode",
+                "order": "0mx4gw0yo-000-testnode",
+                "createdAt": "0mimdudc0-000-aaaaaaaa",
+                "deleted": "0mimdudc0-000-aaaaaaaa"
+              }
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "id": "a",
+          "type": "list",
+          "f": {
+            "name": "a",
+            "order": "V",
+            "createdAt": 1,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mimdudc0-000-aaaaaaaa",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "b",
+          "type": "group",
+          "f": {
+            "name": "b",
+            "order": "X",
+            "createdAt": 2,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
+          }
+        },
+        {
+          "id": "d",
+          "type": "list",
+          "f": {
+            "name": "d",
+            "groupId": null,
+            "order": "W",
+            "createdAt": 4,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mimdudc0-000-aaaaaaaa",
+            "groupId": "0mx4gw0yo-000-testnode",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mimdudc0-000-aaaaaaaa",
+            "deleted": "0mimdudc0-000-aaaaaaaa"
           }
         }
       ]
@@ -309,19 +1540,21 @@
           "args": [
             "Groceries"
           ],
-          "returns": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+          "returns": "da7faf60-ef1d-4e8f-9326-77e55745b787",
           "changed": [
             {
-              "id": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+              "id": "da7faf60-ef1d-4e8f-9326-77e55745b787",
               "type": "list",
               "f": {
                 "name": "Groceries",
+                "groupId": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
               },
               "s": {
                 "name": "0mx4gw0yo-000-testnode",
+                "groupId": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -337,10 +1570,10 @@
               "title": " Milk "
             }
           ],
-          "returns": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+          "returns": "294d5387-591d-4543-aca9-a3a6f585f070",
           "changed": [
             {
-              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "id": "294d5387-591d-4543-aca9-a3a6f585f070",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -381,16 +1614,16 @@
           "args": [
             {
               "title": "Bread",
-              "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7"
+              "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787"
             }
           ],
-          "returns": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+          "returns": "afeca8b1-4761-491e-a3d8-caa45aaff71e",
           "changed": [
             {
-              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "id": "afeca8b1-4761-491e-a3d8-caa45aaff71e",
               "type": "task",
               "f": {
-                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
                 "title": "Bread",
                 "note": "",
                 "important": false,
@@ -428,20 +1661,20 @@
           "args": [
             {
               "title": "Eggs",
-              "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+              "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
               "important": true,
               "myDay": true,
               "dueDate": "2026-12-03",
               "note": "free range"
             }
           ],
-          "returns": "9de616b9-acba-43df-b8d3-421515f24d23",
+          "returns": "8664faed-8bfb-4dae-8460-be85f612b754",
           "changed": [
             {
-              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "id": "8664faed-8bfb-4dae-8460-be85f612b754",
               "type": "task",
               "f": {
-                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
                 "title": "Eggs",
                 "note": "free range",
                 "important": true,
@@ -488,7 +1721,7 @@
           "now": 1796115960000,
           "op": "updateTask",
           "args": [
-            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            "294d5387-591d-4543-aca9-a3a6f585f070",
             {
               "title": "Oat milk",
               "note": "two cartons"
@@ -496,7 +1729,7 @@
           ],
           "changed": [
             {
-              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "id": "294d5387-591d-4543-aca9-a3a6f585f070",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -535,7 +1768,7 @@
           "now": 1796116020000,
           "op": "updateTask",
           "args": [
-            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            "294d5387-591d-4543-aca9-a3a6f585f070",
             {
               "title": "Oat milk",
               "note": "two cartons"
@@ -547,7 +1780,7 @@
           "now": 1796116080000,
           "op": "updateTask",
           "args": [
-            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            "294d5387-591d-4543-aca9-a3a6f585f070",
             {
               "title": "  "
             }
@@ -558,14 +1791,14 @@
           "now": 1796116140000,
           "op": "updateTask",
           "args": [
-            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            "294d5387-591d-4543-aca9-a3a6f585f070",
             {
               "dueDate": "2026-12-02"
             }
           ],
           "changed": [
             {
-              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "id": "294d5387-591d-4543-aca9-a3a6f585f070",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -604,14 +1837,14 @@
           "now": 1796116200000,
           "op": "updateTask",
           "args": [
-            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            "294d5387-591d-4543-aca9-a3a6f585f070",
             {
               "dueDate": null
             }
           ],
           "changed": [
             {
-              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "id": "294d5387-591d-4543-aca9-a3a6f585f070",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -650,17 +1883,17 @@
           "now": 1796116260000,
           "op": "updateTask",
           "args": [
-            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            "294d5387-591d-4543-aca9-a3a6f585f070",
             {
-              "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7"
+              "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787"
             }
           ],
           "changed": [
             {
-              "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+              "id": "294d5387-591d-4543-aca9-a3a6f585f070",
               "type": "task",
               "f": {
-                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
                 "title": "Oat milk",
                 "note": "two cartons",
                 "important": false,
@@ -696,9 +1929,9 @@
           "now": 1796116320000,
           "op": "updateTask",
           "args": [
-            "2d78f733-6e49-45eb-8f03-49b969450cbe",
+            "294d5387-591d-4543-aca9-a3a6f585f070",
             {
-              "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7"
+              "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787"
             }
           ],
           "changed": []
@@ -707,15 +1940,15 @@
           "now": 1796116380000,
           "op": "setCompleted",
           "args": [
-            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            "afeca8b1-4761-491e-a3d8-caa45aaff71e",
             true
           ],
           "changed": [
             {
-              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "id": "afeca8b1-4761-491e-a3d8-caa45aaff71e",
               "type": "task",
               "f": {
-                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
                 "title": "Bread",
                 "note": "",
                 "important": false,
@@ -751,7 +1984,7 @@
           "now": 1796116440000,
           "op": "setCompleted",
           "args": [
-            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            "afeca8b1-4761-491e-a3d8-caa45aaff71e",
             true
           ],
           "changed": []
@@ -760,15 +1993,15 @@
           "now": 1796116500000,
           "op": "setImportant",
           "args": [
-            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            "afeca8b1-4761-491e-a3d8-caa45aaff71e",
             true
           ],
           "changed": [
             {
-              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "id": "afeca8b1-4761-491e-a3d8-caa45aaff71e",
               "type": "task",
               "f": {
-                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
                 "title": "Bread",
                 "note": "",
                 "important": true,
@@ -804,15 +2037,15 @@
           "now": 1796116560000,
           "op": "setMyDay",
           "args": [
-            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            "afeca8b1-4761-491e-a3d8-caa45aaff71e",
             true
           ],
           "changed": [
             {
-              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "id": "afeca8b1-4761-491e-a3d8-caa45aaff71e",
               "type": "task",
               "f": {
-                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
                 "title": "Bread",
                 "note": "",
                 "important": true,
@@ -848,7 +2081,7 @@
           "now": 1796116620000,
           "op": "setMyDay",
           "args": [
-            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            "afeca8b1-4761-491e-a3d8-caa45aaff71e",
             true
           ],
           "changed": []
@@ -857,15 +2090,15 @@
           "now": 1796116680000,
           "op": "setMyDay",
           "args": [
-            "9de616b9-acba-43df-b8d3-421515f24d23",
+            "8664faed-8bfb-4dae-8460-be85f612b754",
             false
           ],
           "changed": [
             {
-              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "id": "8664faed-8bfb-4dae-8460-be85f612b754",
               "type": "task",
               "f": {
-                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
                 "title": "Eggs",
                 "note": "free range",
                 "important": true,
@@ -901,7 +2134,7 @@
           "now": 1796116740000,
           "op": "setMyDay",
           "args": [
-            "9de616b9-acba-43df-b8d3-421515f24d23",
+            "8664faed-8bfb-4dae-8460-be85f612b754",
             false
           ],
           "changed": []
@@ -910,15 +2143,15 @@
           "now": 1796116800000,
           "op": "setCompleted",
           "args": [
-            "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+            "afeca8b1-4761-491e-a3d8-caa45aaff71e",
             false
           ],
           "changed": [
             {
-              "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+              "id": "afeca8b1-4761-491e-a3d8-caa45aaff71e",
               "type": "task",
               "f": {
-                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
                 "title": "Bread",
                 "note": "",
                 "important": true,
@@ -954,14 +2187,14 @@
           "now": 1796116860000,
           "op": "deleteTask",
           "args": [
-            "9de616b9-acba-43df-b8d3-421515f24d23"
+            "8664faed-8bfb-4dae-8460-be85f612b754"
           ],
           "changed": [
             {
-              "id": "9de616b9-acba-43df-b8d3-421515f24d23",
+              "id": "8664faed-8bfb-4dae-8460-be85f612b754",
               "type": "task",
               "f": {
-                "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+                "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
                 "title": "Eggs",
                 "note": "free range",
                 "important": true,
@@ -997,7 +2230,7 @@
           "now": 1796116920000,
           "op": "setImportant",
           "args": [
-            "9de616b9-acba-43df-b8d3-421515f24d23",
+            "8664faed-8bfb-4dae-8460-be85f612b754",
             false
           ],
           "changed": []
@@ -1005,10 +2238,10 @@
       ],
       "final": [
         {
-          "id": "2d78f733-6e49-45eb-8f03-49b969450cbe",
+          "id": "294d5387-591d-4543-aca9-a3a6f585f070",
           "type": "task",
           "f": {
-            "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+            "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
             "title": "Oat milk",
             "note": "two cartons",
             "important": false,
@@ -1039,44 +2272,10 @@
           }
         },
         {
-          "id": "9133ea75-58d0-440c-b930-eae6b1cd41bd",
+          "id": "8664faed-8bfb-4dae-8460-be85f612b754",
           "type": "task",
           "f": {
-            "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
-            "title": "Bread",
-            "note": "",
-            "important": true,
-            "completedAt": null,
-            "myDay": "2026-12-01",
-            "myDayOrder": "U",
-            "dueDate": null,
-            "reminder": null,
-            "repeat": null,
-            "order": "V",
-            "createdAt": 1796115780000,
-            "deleted": false
-          },
-          "s": {
-            "listId": "0mx4gylk0-000-testnode",
-            "title": "0mx4gylk0-000-testnode",
-            "note": "0mx4gylk0-000-testnode",
-            "important": "0mx4he140-000-testnode",
-            "completedAt": "0mx4hkglc-000-testnode",
-            "myDay": "0mx4hfbeo-000-testnode",
-            "myDayOrder": "0mx4hfbeo-000-testnode",
-            "dueDate": "0mx4gylk0-000-testnode",
-            "reminder": "0mx4gylk0-000-testnode",
-            "repeat": "0mx4gylk0-000-testnode",
-            "order": "0mx4gylk0-000-testnode",
-            "createdAt": "0mx4gylk0-000-testnode",
-            "deleted": "0mx4gylk0-000-testnode"
-          }
-        },
-        {
-          "id": "9de616b9-acba-43df-b8d3-421515f24d23",
-          "type": "task",
-          "f": {
-            "listId": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+            "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
             "title": "Eggs",
             "note": "free range",
             "important": true,
@@ -1107,16 +2306,52 @@
           }
         },
         {
-          "id": "dbf96b92-39d8-4929-bb24-dfb5aaf16bd7",
+          "id": "afeca8b1-4761-491e-a3d8-caa45aaff71e",
+          "type": "task",
+          "f": {
+            "listId": "da7faf60-ef1d-4e8f-9326-77e55745b787",
+            "title": "Bread",
+            "note": "",
+            "important": true,
+            "completedAt": null,
+            "myDay": "2026-12-01",
+            "myDayOrder": "U",
+            "dueDate": null,
+            "reminder": null,
+            "repeat": null,
+            "order": "V",
+            "createdAt": 1796115780000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gylk0-000-testnode",
+            "title": "0mx4gylk0-000-testnode",
+            "note": "0mx4gylk0-000-testnode",
+            "important": "0mx4he140-000-testnode",
+            "completedAt": "0mx4hkglc-000-testnode",
+            "myDay": "0mx4hfbeo-000-testnode",
+            "myDayOrder": "0mx4hfbeo-000-testnode",
+            "dueDate": "0mx4gylk0-000-testnode",
+            "reminder": "0mx4gylk0-000-testnode",
+            "repeat": "0mx4gylk0-000-testnode",
+            "order": "0mx4gylk0-000-testnode",
+            "createdAt": "0mx4gylk0-000-testnode",
+            "deleted": "0mx4gylk0-000-testnode"
+          }
+        },
+        {
+          "id": "da7faf60-ef1d-4e8f-9326-77e55745b787",
           "type": "list",
           "f": {
             "name": "Groceries",
+            "groupId": null,
             "order": "V",
             "createdAt": 1796115660000,
             "deleted": false
           },
           "s": {
             "name": "0mx4gw0yo-000-testnode",
+            "groupId": "0mx4gw0yo-000-testnode",
             "order": "0mx4gw0yo-000-testnode",
             "createdAt": "0mx4gw0yo-000-testnode",
             "deleted": "0mx4gw0yo-000-testnode"
@@ -1137,10 +2372,10 @@
               "title": "one"
             }
           ],
-          "returns": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+          "returns": "1fcaa632-0e87-4a2c-833f-c6c506436351",
           "changed": [
             {
-              "id": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+              "id": "1fcaa632-0e87-4a2c-833f-c6c506436351",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1183,10 +2418,10 @@
               "title": "two"
             }
           ],
-          "returns": "778188e0-0340-4b44-92f5-d17dbcaafb35",
+          "returns": "be46ae56-926c-4f7a-9a5c-4cba4e341653",
           "changed": [
             {
-              "id": "778188e0-0340-4b44-92f5-d17dbcaafb35",
+              "id": "be46ae56-926c-4f7a-9a5c-4cba4e341653",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1229,10 +2464,10 @@
               "title": "three"
             }
           ],
-          "returns": "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+          "returns": "98b635c2-9c2a-49fc-b3fa-2da66dc07b80",
           "changed": [
             {
-              "id": "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+              "id": "98b635c2-9c2a-49fc-b3fa-2da66dc07b80",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1271,14 +2506,14 @@
           "now": 1796115840000,
           "op": "moveTask",
           "args": [
-            "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+            "98b635c2-9c2a-49fc-b3fa-2da66dc07b80",
             {
               "before": null
             }
           ],
           "changed": [
             {
-              "id": "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+              "id": "98b635c2-9c2a-49fc-b3fa-2da66dc07b80",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1317,14 +2552,14 @@
           "now": 1796115900000,
           "op": "moveTask",
           "args": [
-            "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+            "1fcaa632-0e87-4a2c-833f-c6c506436351",
             {
-              "before": "778188e0-0340-4b44-92f5-d17dbcaafb35"
+              "before": "be46ae56-926c-4f7a-9a5c-4cba4e341653"
             }
           ],
           "changed": [
             {
-              "id": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+              "id": "1fcaa632-0e87-4a2c-833f-c6c506436351",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1363,9 +2598,9 @@
           "now": 1796115960000,
           "op": "moveTask",
           "args": [
-            "778188e0-0340-4b44-92f5-d17dbcaafb35",
+            "be46ae56-926c-4f7a-9a5c-4cba4e341653",
             {
-              "before": "778188e0-0340-4b44-92f5-d17dbcaafb35"
+              "before": "be46ae56-926c-4f7a-9a5c-4cba4e341653"
             }
           ],
           "changed": []
@@ -1374,12 +2609,12 @@
           "now": 1796116020000,
           "op": "setCompleted",
           "args": [
-            "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+            "1fcaa632-0e87-4a2c-833f-c6c506436351",
             true
           ],
           "changed": [
             {
-              "id": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
+              "id": "1fcaa632-0e87-4a2c-833f-c6c506436351",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1422,10 +2657,10 @@
               "title": "four"
             }
           ],
-          "returns": "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+          "returns": "2f930117-ab2f-4a7a-b368-ef3e5d12f130",
           "changed": [
             {
-              "id": "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+              "id": "2f930117-ab2f-4a7a-b368-ef3e5d12f130",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1464,14 +2699,14 @@
           "now": 1796116140000,
           "op": "moveTask",
           "args": [
-            "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+            "2f930117-ab2f-4a7a-b368-ef3e5d12f130",
             {
               "before": "no such task"
             }
           ],
           "changed": [
             {
-              "id": "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+              "id": "2f930117-ab2f-4a7a-b368-ef3e5d12f130",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1509,7 +2744,41 @@
       ],
       "final": [
         {
-          "id": "1dfe88cb-8a78-4e64-b1c8-ab6cc4eeb525",
+          "id": "1fcaa632-0e87-4a2c-833f-c6c506436351",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "one",
+            "note": "",
+            "important": false,
+            "completedAt": 1796116020000,
+            "myDay": null,
+            "myDayOrder": null,
+            "dueDate": null,
+            "reminder": null,
+            "repeat": null,
+            "order": "T",
+            "createdAt": 1796115660000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gw0yo-000-testnode",
+            "title": "0mx4gw0yo-000-testnode",
+            "note": "0mx4gw0yo-000-testnode",
+            "important": "0mx4gw0yo-000-testnode",
+            "completedAt": "0mx4h3qqo-000-testnode",
+            "myDay": "0mx4gw0yo-000-testnode",
+            "myDayOrder": "0mx4gw0yo-000-testnode",
+            "dueDate": "0mx4gw0yo-000-testnode",
+            "reminder": "0mx4gw0yo-000-testnode",
+            "repeat": "0mx4gw0yo-000-testnode",
+            "order": "0mx4h165c-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        },
+        {
+          "id": "2f930117-ab2f-4a7a-b368-ef3e5d12f130",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -1543,7 +2812,7 @@
           }
         },
         {
-          "id": "374f5317-7b6a-4d2c-beb3-0e92bb923c90",
+          "id": "98b635c2-9c2a-49fc-b3fa-2da66dc07b80",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -1577,7 +2846,7 @@
           }
         },
         {
-          "id": "778188e0-0340-4b44-92f5-d17dbcaafb35",
+          "id": "be46ae56-926c-4f7a-9a5c-4cba4e341653",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -1609,40 +2878,6 @@
             "createdAt": "0mx4gxb9c-000-testnode",
             "deleted": "0mx4gxb9c-000-testnode"
           }
-        },
-        {
-          "id": "b36d89fb-7d8f-463a-9bf8-5bdbc31d6454",
-          "type": "task",
-          "f": {
-            "listId": "inbox",
-            "title": "one",
-            "note": "",
-            "important": false,
-            "completedAt": 1796116020000,
-            "myDay": null,
-            "myDayOrder": null,
-            "dueDate": null,
-            "reminder": null,
-            "repeat": null,
-            "order": "T",
-            "createdAt": 1796115660000,
-            "deleted": false
-          },
-          "s": {
-            "listId": "0mx4gw0yo-000-testnode",
-            "title": "0mx4gw0yo-000-testnode",
-            "note": "0mx4gw0yo-000-testnode",
-            "important": "0mx4gw0yo-000-testnode",
-            "completedAt": "0mx4h3qqo-000-testnode",
-            "myDay": "0mx4gw0yo-000-testnode",
-            "myDayOrder": "0mx4gw0yo-000-testnode",
-            "dueDate": "0mx4gw0yo-000-testnode",
-            "reminder": "0mx4gw0yo-000-testnode",
-            "repeat": "0mx4gw0yo-000-testnode",
-            "order": "0mx4h165c-000-testnode",
-            "createdAt": "0mx4gw0yo-000-testnode",
-            "deleted": "0mx4gw0yo-000-testnode"
-          }
         }
       ]
     },
@@ -1660,10 +2895,10 @@
               "myDay": true
             }
           ],
-          "returns": "eca9a3a6-f585-4070-afec-a8b14761291e",
+          "returns": "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
           "changed": [
             {
-              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "id": "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1706,10 +2941,10 @@
               "title": "two"
             }
           ],
-          "returns": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+          "returns": "2ee9d474-7dba-463b-a49d-f32a2096bf8f",
           "changed": [
             {
-              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "id": "2ee9d474-7dba-463b-a49d-f32a2096bf8f",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1753,10 +2988,10 @@
               "myDay": true
             }
           ],
-          "returns": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+          "returns": "c98a7713-37d1-45b1-91bd-1a0cbd3638b7",
           "changed": [
             {
-              "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+              "id": "c98a7713-37d1-45b1-91bd-1a0cbd3638b7",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1795,12 +3030,12 @@
           "now": 1796115840000,
           "op": "setMyDay",
           "args": [
-            "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+            "2ee9d474-7dba-463b-a49d-f32a2096bf8f",
             true
           ],
           "changed": [
             {
-              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "id": "2ee9d474-7dba-463b-a49d-f32a2096bf8f",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1839,14 +3074,14 @@
           "now": 1796115900000,
           "op": "moveInMyDay",
           "args": [
-            "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+            "2ee9d474-7dba-463b-a49d-f32a2096bf8f",
             {
               "before": null
             }
           ],
           "changed": [
             {
-              "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+              "id": "2ee9d474-7dba-463b-a49d-f32a2096bf8f",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1885,14 +3120,14 @@
           "now": 1796115960000,
           "op": "moveInMyDay",
           "args": [
-            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
             {
-              "before": "8460be85-f612-4754-b4fa-83cab99d6cd8"
+              "before": "c98a7713-37d1-45b1-91bd-1a0cbd3638b7"
             }
           ],
           "changed": [
             {
-              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "id": "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1931,9 +3166,9 @@
           "now": 1796116020000,
           "op": "moveInMyDay",
           "args": [
-            "8460be85-f612-4754-b4fa-83cab99d6cd8",
+            "c98a7713-37d1-45b1-91bd-1a0cbd3638b7",
             {
-              "before": "8460be85-f612-4754-b4fa-83cab99d6cd8"
+              "before": "c98a7713-37d1-45b1-91bd-1a0cbd3638b7"
             }
           ],
           "changed": []
@@ -1942,14 +3177,14 @@
           "now": 1796116080000,
           "op": "moveInMyDay",
           "args": [
-            "8460be85-f612-4754-b4fa-83cab99d6cd8",
+            "c98a7713-37d1-45b1-91bd-1a0cbd3638b7",
             {
               "before": "no such task"
             }
           ],
           "changed": [
             {
-              "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+              "id": "c98a7713-37d1-45b1-91bd-1a0cbd3638b7",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -1988,12 +3223,12 @@
           "now": 1796116140000,
           "op": "setMyDay",
           "args": [
-            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
             false
           ],
           "changed": [
             {
-              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "id": "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -2032,9 +3267,9 @@
           "now": 1796116200000,
           "op": "moveInMyDay",
           "args": [
-            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
             {
-              "before": "63d8caa4-5aaf-471e-8664-faed8bfb3dae"
+              "before": "2ee9d474-7dba-463b-a49d-f32a2096bf8f"
             }
           ],
           "changed": []
@@ -2043,12 +3278,12 @@
           "now": 1796116260000,
           "op": "setMyDay",
           "args": [
-            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
             true
           ],
           "changed": [
             {
-              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "id": "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -2087,12 +3322,12 @@
           "now": 1796116320000,
           "op": "setCompleted",
           "args": [
-            "eca9a3a6-f585-4070-afec-a8b14761291e",
+            "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
             true
           ],
           "changed": [
             {
-              "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
+              "id": "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -2136,10 +3371,10 @@
               "myDay": true
             }
           ],
-          "returns": "dc7ec726-df22-457a-af95-ef4ee56b2065",
+          "returns": "ed4078d7-15a9-4417-a560-8dd984cb0756",
           "changed": [
             {
-              "id": "dc7ec726-df22-457a-af95-ef4ee56b2065",
+              "id": "ed4078d7-15a9-4417-a560-8dd984cb0756",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -2178,14 +3413,14 @@
           "now": 1796116440000,
           "op": "moveTask",
           "args": [
-            "dc7ec726-df22-457a-af95-ef4ee56b2065",
+            "ed4078d7-15a9-4417-a560-8dd984cb0756",
             {
               "before": null
             }
           ],
           "changed": [
             {
-              "id": "dc7ec726-df22-457a-af95-ef4ee56b2065",
+              "id": "ed4078d7-15a9-4417-a560-8dd984cb0756",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -2223,7 +3458,7 @@
       ],
       "final": [
         {
-          "id": "63d8caa4-5aaf-471e-8664-faed8bfb3dae",
+          "id": "2ee9d474-7dba-463b-a49d-f32a2096bf8f",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -2257,7 +3492,41 @@
           }
         },
         {
-          "id": "8460be85-f612-4754-b4fa-83cab99d6cd8",
+          "id": "47c9d0c9-b616-4629-b7b6-55b9ef2a6010",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "one",
+            "note": "",
+            "important": false,
+            "completedAt": 1796116320000,
+            "myDay": "2026-12-01",
+            "myDayOrder": "V",
+            "dueDate": null,
+            "reminder": null,
+            "repeat": null,
+            "order": "V",
+            "createdAt": 1796115660000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gw0yo-000-testnode",
+            "title": "0mx4gw0yo-000-testnode",
+            "note": "0mx4gw0yo-000-testnode",
+            "important": "0mx4gw0yo-000-testnode",
+            "completedAt": "0mx4ha680-000-testnode",
+            "myDay": "0mx4h8vxc-000-testnode",
+            "myDayOrder": "0mx4h8vxc-000-testnode",
+            "dueDate": "0mx4gw0yo-000-testnode",
+            "reminder": "0mx4gw0yo-000-testnode",
+            "repeat": "0mx4gw0yo-000-testnode",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        },
+        {
+          "id": "c98a7713-37d1-45b1-91bd-1a0cbd3638b7",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -2291,7 +3560,7 @@
           }
         },
         {
-          "id": "dc7ec726-df22-457a-af95-ef4ee56b2065",
+          "id": "ed4078d7-15a9-4417-a560-8dd984cb0756",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -2323,40 +3592,6 @@
             "createdAt": "0mx4hbgio-000-testnode",
             "deleted": "0mx4hbgio-000-testnode"
           }
-        },
-        {
-          "id": "eca9a3a6-f585-4070-afec-a8b14761291e",
-          "type": "task",
-          "f": {
-            "listId": "inbox",
-            "title": "one",
-            "note": "",
-            "important": false,
-            "completedAt": 1796116320000,
-            "myDay": "2026-12-01",
-            "myDayOrder": "V",
-            "dueDate": null,
-            "reminder": null,
-            "repeat": null,
-            "order": "V",
-            "createdAt": 1796115660000,
-            "deleted": false
-          },
-          "s": {
-            "listId": "0mx4gw0yo-000-testnode",
-            "title": "0mx4gw0yo-000-testnode",
-            "note": "0mx4gw0yo-000-testnode",
-            "important": "0mx4gw0yo-000-testnode",
-            "completedAt": "0mx4ha680-000-testnode",
-            "myDay": "0mx4h8vxc-000-testnode",
-            "myDayOrder": "0mx4h8vxc-000-testnode",
-            "dueDate": "0mx4gw0yo-000-testnode",
-            "reminder": "0mx4gw0yo-000-testnode",
-            "repeat": "0mx4gw0yo-000-testnode",
-            "order": "0mx4gw0yo-000-testnode",
-            "createdAt": "0mx4gw0yo-000-testnode",
-            "deleted": "0mx4gw0yo-000-testnode"
-          }
         }
       ]
     },
@@ -2373,10 +3608,10 @@
               "title": "Trip"
             }
           ],
-          "returns": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+          "returns": "a4779056-4a10-4cee-ad22-4e5565160d49",
           "changed": [
             {
-              "id": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+              "id": "a4779056-4a10-4cee-ad22-4e5565160d49",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -2415,16 +3650,16 @@
           "now": 1796115720000,
           "op": "addStep",
           "args": [
-            "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+            "a4779056-4a10-4cee-ad22-4e5565160d49",
             " Book train "
           ],
-          "returns": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
+          "returns": "433c1323-29b2-446f-8948-cb343de79a03",
           "changed": [
             {
-              "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
+              "id": "433c1323-29b2-446f-8948-cb343de79a03",
               "type": "step",
               "f": {
-                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+                "taskId": "a4779056-4a10-4cee-ad22-4e5565160d49",
                 "title": "Book train",
                 "completed": false,
                 "order": "V",
@@ -2446,16 +3681,16 @@
           "now": 1796115780000,
           "op": "addStep",
           "args": [
-            "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+            "a4779056-4a10-4cee-ad22-4e5565160d49",
             "Pack"
           ],
-          "returns": "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
+          "returns": "d96294d7-aab3-4a9e-8aa1-1859fe9e6add",
           "changed": [
             {
-              "id": "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
+              "id": "d96294d7-aab3-4a9e-8aa1-1859fe9e6add",
               "type": "step",
               "f": {
-                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+                "taskId": "a4779056-4a10-4cee-ad22-4e5565160d49",
                 "title": "Pack",
                 "completed": false,
                 "order": "W",
@@ -2477,7 +3712,7 @@
           "now": 1796115840000,
           "op": "addStep",
           "args": [
-            "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+            "a4779056-4a10-4cee-ad22-4e5565160d49",
             "  "
           ],
           "returns": null,
@@ -2497,17 +3732,17 @@
           "now": 1796115960000,
           "op": "updateStep",
           "args": [
-            "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
+            "433c1323-29b2-446f-8948-cb343de79a03",
             {
               "completed": true
             }
           ],
           "changed": [
             {
-              "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
+              "id": "433c1323-29b2-446f-8948-cb343de79a03",
               "type": "step",
               "f": {
-                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+                "taskId": "a4779056-4a10-4cee-ad22-4e5565160d49",
                 "title": "Book train",
                 "completed": true,
                 "order": "V",
@@ -2529,7 +3764,7 @@
           "now": 1796116020000,
           "op": "updateStep",
           "args": [
-            "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
+            "433c1323-29b2-446f-8948-cb343de79a03",
             {
               "title": "Book the train",
               "completed": true
@@ -2537,10 +3772,10 @@
           ],
           "changed": [
             {
-              "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
+              "id": "433c1323-29b2-446f-8948-cb343de79a03",
               "type": "step",
               "f": {
-                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+                "taskId": "a4779056-4a10-4cee-ad22-4e5565160d49",
                 "title": "Book the train",
                 "completed": true,
                 "order": "V",
@@ -2562,17 +3797,17 @@
           "now": 1796116080000,
           "op": "moveStep",
           "args": [
-            "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
+            "d96294d7-aab3-4a9e-8aa1-1859fe9e6add",
             {
-              "before": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a"
+              "before": "433c1323-29b2-446f-8948-cb343de79a03"
             }
           ],
           "changed": [
             {
-              "id": "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
+              "id": "d96294d7-aab3-4a9e-8aa1-1859fe9e6add",
               "type": "step",
               "f": {
-                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+                "taskId": "a4779056-4a10-4cee-ad22-4e5565160d49",
                 "title": "Pack",
                 "completed": false,
                 "order": "U",
@@ -2594,14 +3829,14 @@
           "now": 1796116140000,
           "op": "deleteStep",
           "args": [
-            "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a"
+            "433c1323-29b2-446f-8948-cb343de79a03"
           ],
           "changed": [
             {
-              "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
+              "id": "433c1323-29b2-446f-8948-cb343de79a03",
               "type": "step",
               "f": {
-                "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+                "taskId": "a4779056-4a10-4cee-ad22-4e5565160d49",
                 "title": "Book the train",
                 "completed": true,
                 "order": "V",
@@ -2622,27 +3857,27 @@
       ],
       "final": [
         {
-          "id": "3368ef3e-5d12-4130-b1f0-9fa0c32ff041",
+          "id": "433c1323-29b2-446f-8948-cb343de79a03",
           "type": "step",
           "f": {
-            "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
-            "title": "Pack",
-            "completed": false,
-            "order": "U",
-            "createdAt": 1796115780000,
-            "deleted": false
+            "taskId": "a4779056-4a10-4cee-ad22-4e5565160d49",
+            "title": "Book the train",
+            "completed": true,
+            "order": "V",
+            "createdAt": 1796115720000,
+            "deleted": true
           },
           "s": {
-            "taskId": "0mx4gylk0-000-testnode",
-            "title": "0mx4gylk0-000-testnode",
-            "completed": "0mx4gylk0-000-testnode",
-            "order": "0mx4h511c-000-testnode",
-            "createdAt": "0mx4gylk0-000-testnode",
-            "deleted": "0mx4gylk0-000-testnode"
+            "taskId": "0mx4gxb9c-000-testnode",
+            "title": "0mx4h3qqo-000-testnode",
+            "completed": "0mx4h2gg0-000-testnode",
+            "order": "0mx4gxb9c-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4h6bc0-000-testnode"
           }
         },
         {
-          "id": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
+          "id": "a4779056-4a10-4cee-ad22-4e5565160d49",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -2676,23 +3911,23 @@
           }
         },
         {
-          "id": "f3fa2da6-6dc0-4b80-af93-0117ab2faa7a",
+          "id": "d96294d7-aab3-4a9e-8aa1-1859fe9e6add",
           "type": "step",
           "f": {
-            "taskId": "da5c4cba-4e34-4653-98b6-35c29c2a69fc",
-            "title": "Book the train",
-            "completed": true,
-            "order": "V",
-            "createdAt": 1796115720000,
-            "deleted": true
+            "taskId": "a4779056-4a10-4cee-ad22-4e5565160d49",
+            "title": "Pack",
+            "completed": false,
+            "order": "U",
+            "createdAt": 1796115780000,
+            "deleted": false
           },
           "s": {
-            "taskId": "0mx4gxb9c-000-testnode",
-            "title": "0mx4h3qqo-000-testnode",
-            "completed": "0mx4h2gg0-000-testnode",
-            "order": "0mx4gxb9c-000-testnode",
-            "createdAt": "0mx4gxb9c-000-testnode",
-            "deleted": "0mx4h6bc0-000-testnode"
+            "taskId": "0mx4gylk0-000-testnode",
+            "title": "0mx4gylk0-000-testnode",
+            "completed": "0mx4gylk0-000-testnode",
+            "order": "0mx4h511c-000-testnode",
+            "createdAt": "0mx4gylk0-000-testnode",
+            "deleted": "0mx4gylk0-000-testnode"
           }
         }
       ]
@@ -3689,10 +4924,10 @@
               "reminder": 1796137200000
             }
           ],
-          "returns": "1d3d9411-8b25-4b83-a477-90564a108cee",
+          "returns": "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
           "changed": [
             {
-              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "id": "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -3735,10 +4970,10 @@
               "title": "Water the plants"
             }
           ],
-          "returns": "ed224e55-6516-4d49-833c-132329b2146f",
+          "returns": "09308970-31a6-4ba9-9811-e8872df5deda",
           "changed": [
             {
-              "id": "ed224e55-6516-4d49-833c-132329b2146f",
+              "id": "09308970-31a6-4ba9-9811-e8872df5deda",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -3777,12 +5012,12 @@
           "now": 1796115780000,
           "op": "setReminder",
           "args": [
-            "ed224e55-6516-4d49-833c-132329b2146f",
+            "09308970-31a6-4ba9-9811-e8872df5deda",
             1796200200000
           ],
           "changed": [
             {
-              "id": "ed224e55-6516-4d49-833c-132329b2146f",
+              "id": "09308970-31a6-4ba9-9811-e8872df5deda",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -3821,7 +5056,7 @@
           "now": 1796115840000,
           "op": "setReminder",
           "args": [
-            "ed224e55-6516-4d49-833c-132329b2146f",
+            "09308970-31a6-4ba9-9811-e8872df5deda",
             1796200200000
           ],
           "changed": []
@@ -3830,12 +5065,12 @@
           "now": 1796115900000,
           "op": "setReminder",
           "args": [
-            "1d3d9411-8b25-4b83-a477-90564a108cee",
+            "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
             1796137800000
           ],
           "changed": [
             {
-              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "id": "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -3874,12 +5109,12 @@
           "now": 1796115960000,
           "op": "setCompleted",
           "args": [
-            "1d3d9411-8b25-4b83-a477-90564a108cee",
+            "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
             true
           ],
           "changed": [
             {
-              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "id": "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -3918,12 +5153,12 @@
           "now": 1796116020000,
           "op": "setCompleted",
           "args": [
-            "1d3d9411-8b25-4b83-a477-90564a108cee",
+            "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
             false
           ],
           "changed": [
             {
-              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "id": "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -3962,12 +5197,12 @@
           "now": 1796116080000,
           "op": "setReminder",
           "args": [
-            "ed224e55-6516-4d49-833c-132329b2146f",
+            "09308970-31a6-4ba9-9811-e8872df5deda",
             null
           ],
           "changed": [
             {
-              "id": "ed224e55-6516-4d49-833c-132329b2146f",
+              "id": "09308970-31a6-4ba9-9811-e8872df5deda",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4006,7 +5241,7 @@
           "now": 1796116140000,
           "op": "setReminder",
           "args": [
-            "ed224e55-6516-4d49-833c-132329b2146f",
+            "09308970-31a6-4ba9-9811-e8872df5deda",
             null
           ],
           "changed": []
@@ -4024,11 +5259,11 @@
           "now": 1796116260000,
           "op": "deleteTask",
           "args": [
-            "1d3d9411-8b25-4b83-a477-90564a108cee"
+            "d0c182cf-6413-40e2-a4fc-41f8c3ce7074"
           ],
           "changed": [
             {
-              "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
+              "id": "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4067,7 +5302,7 @@
           "now": 1796116320000,
           "op": "setReminder",
           "args": [
-            "1d3d9411-8b25-4b83-a477-90564a108cee",
+            "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
             1796284800000
           ],
           "changed": []
@@ -4075,41 +5310,7 @@
       ],
       "final": [
         {
-          "id": "1d3d9411-8b25-4b83-a477-90564a108cee",
-          "type": "task",
-          "f": {
-            "listId": "inbox",
-            "title": "Call the dentist",
-            "note": "",
-            "important": false,
-            "completedAt": null,
-            "myDay": null,
-            "myDayOrder": null,
-            "dueDate": null,
-            "reminder": 1796137800000,
-            "repeat": null,
-            "order": "V",
-            "createdAt": 1796115660000,
-            "deleted": true
-          },
-          "s": {
-            "listId": "0mx4gw0yo-000-testnode",
-            "title": "0mx4gw0yo-000-testnode",
-            "note": "0mx4gw0yo-000-testnode",
-            "important": "0mx4gw0yo-000-testnode",
-            "completedAt": "0mx4h3qqo-000-testnode",
-            "myDay": "0mx4gw0yo-000-testnode",
-            "myDayOrder": "0mx4gw0yo-000-testnode",
-            "dueDate": "0mx4gw0yo-000-testnode",
-            "reminder": "0mx4h165c-000-testnode",
-            "repeat": "0mx4gw0yo-000-testnode",
-            "order": "0mx4gw0yo-000-testnode",
-            "createdAt": "0mx4gw0yo-000-testnode",
-            "deleted": "0mx4h8vxc-000-testnode"
-          }
-        },
-        {
-          "id": "ed224e55-6516-4d49-833c-132329b2146f",
+          "id": "09308970-31a6-4ba9-9811-e8872df5deda",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -4141,6 +5342,40 @@
             "createdAt": "0mx4gxb9c-000-testnode",
             "deleted": "0mx4gxb9c-000-testnode"
           }
+        },
+        {
+          "id": "d0c182cf-6413-40e2-a4fc-41f8c3ce7074",
+          "type": "task",
+          "f": {
+            "listId": "inbox",
+            "title": "Call the dentist",
+            "note": "",
+            "important": false,
+            "completedAt": null,
+            "myDay": null,
+            "myDayOrder": null,
+            "dueDate": null,
+            "reminder": 1796137800000,
+            "repeat": null,
+            "order": "V",
+            "createdAt": 1796115660000,
+            "deleted": true
+          },
+          "s": {
+            "listId": "0mx4gw0yo-000-testnode",
+            "title": "0mx4gw0yo-000-testnode",
+            "note": "0mx4gw0yo-000-testnode",
+            "important": "0mx4gw0yo-000-testnode",
+            "completedAt": "0mx4h3qqo-000-testnode",
+            "myDay": "0mx4gw0yo-000-testnode",
+            "myDayOrder": "0mx4gw0yo-000-testnode",
+            "dueDate": "0mx4gw0yo-000-testnode",
+            "reminder": "0mx4h165c-000-testnode",
+            "repeat": "0mx4gw0yo-000-testnode",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4h8vxc-000-testnode"
+          }
         }
       ]
     },
@@ -4161,10 +5396,10 @@
               }
             }
           ],
-          "returns": "bef22f07-ea66-47dc-85c0-202c3ea97700",
+          "returns": "82a14653-e8f5-4805-81ed-5fe1b9a5e50e",
           "changed": [
             {
-              "id": "bef22f07-ea66-47dc-85c0-202c3ea97700",
+              "id": "82a14653-e8f5-4805-81ed-5fe1b9a5e50e",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4215,10 +5450,10 @@
               }
             }
           ],
-          "returns": "73a49b87-fcd3-40a8-9266-a832b2370057",
+          "returns": "8030a9a8-803e-474b-aedc-8f52a55a3e2e",
           "changed": [
             {
-              "id": "73a49b87-fcd3-40a8-9266-a832b2370057",
+              "id": "8030a9a8-803e-474b-aedc-8f52a55a3e2e",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4264,10 +5499,10 @@
               "title": "Water plants"
             }
           ],
-          "returns": "191e8143-6022-4099-97be-00718b2f3413",
+          "returns": "536d6ce2-3348-4533-8633-38be871f4ff9",
           "changed": [
             {
-              "id": "191e8143-6022-4099-97be-00718b2f3413",
+              "id": "536d6ce2-3348-4533-8633-38be871f4ff9",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4306,7 +5541,7 @@
           "now": 1796115840000,
           "op": "setRepeat",
           "args": [
-            "191e8143-6022-4099-97be-00718b2f3413",
+            "536d6ce2-3348-4533-8633-38be871f4ff9",
             {
               "every": "week",
               "weekdays": [
@@ -4318,7 +5553,7 @@
           ],
           "changed": [
             {
-              "id": "191e8143-6022-4099-97be-00718b2f3413",
+              "id": "536d6ce2-3348-4533-8633-38be871f4ff9",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4364,7 +5599,7 @@
           "now": 1796115900000,
           "op": "setRepeat",
           "args": [
-            "191e8143-6022-4099-97be-00718b2f3413",
+            "536d6ce2-3348-4533-8633-38be871f4ff9",
             {
               "every": "week",
               "interval": 1,
@@ -4380,14 +5615,14 @@
           "now": 1796115960000,
           "op": "updateTask",
           "args": [
-            "bef22f07-ea66-47dc-85c0-202c3ea97700",
+            "82a14653-e8f5-4805-81ed-5fe1b9a5e50e",
             {
               "dueDate": "2027-01-15"
             }
           ],
           "changed": [
             {
-              "id": "bef22f07-ea66-47dc-85c0-202c3ea97700",
+              "id": "82a14653-e8f5-4805-81ed-5fe1b9a5e50e",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4430,14 +5665,14 @@
           "now": 1796116020000,
           "op": "updateTask",
           "args": [
-            "191e8143-6022-4099-97be-00718b2f3413",
+            "536d6ce2-3348-4533-8633-38be871f4ff9",
             {
               "dueDate": "2026-12-10"
             }
           ],
           "changed": [
             {
-              "id": "191e8143-6022-4099-97be-00718b2f3413",
+              "id": "536d6ce2-3348-4533-8633-38be871f4ff9",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4483,7 +5718,7 @@
           "now": 1796116080000,
           "op": "setRepeat",
           "args": [
-            "191e8143-6022-4099-97be-00718b2f3413",
+            "536d6ce2-3348-4533-8633-38be871f4ff9",
             {
               "every": "year",
               "weekdays": null
@@ -4491,7 +5726,7 @@
           ],
           "changed": [
             {
-              "id": "191e8143-6022-4099-97be-00718b2f3413",
+              "id": "536d6ce2-3348-4533-8633-38be871f4ff9",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4534,14 +5769,14 @@
           "now": 1796116140000,
           "op": "updateTask",
           "args": [
-            "73a49b87-fcd3-40a8-9266-a832b2370057",
+            "8030a9a8-803e-474b-aedc-8f52a55a3e2e",
             {
               "dueDate": null
             }
           ],
           "changed": [
             {
-              "id": "73a49b87-fcd3-40a8-9266-a832b2370057",
+              "id": "8030a9a8-803e-474b-aedc-8f52a55a3e2e",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4580,12 +5815,12 @@
           "now": 1796116200000,
           "op": "setRepeat",
           "args": [
-            "191e8143-6022-4099-97be-00718b2f3413",
+            "536d6ce2-3348-4533-8633-38be871f4ff9",
             null
           ],
           "changed": [
             {
-              "id": "191e8143-6022-4099-97be-00718b2f3413",
+              "id": "536d6ce2-3348-4533-8633-38be871f4ff9",
               "type": "task",
               "f": {
                 "listId": "inbox",
@@ -4624,7 +5859,7 @@
           "now": 1796116260000,
           "op": "setRepeat",
           "args": [
-            "191e8143-6022-4099-97be-00718b2f3413",
+            "536d6ce2-3348-4533-8633-38be871f4ff9",
             null
           ],
           "changed": []
@@ -4643,7 +5878,7 @@
       ],
       "final": [
         {
-          "id": "191e8143-6022-4099-97be-00718b2f3413",
+          "id": "536d6ce2-3348-4533-8633-38be871f4ff9",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -4677,7 +5912,7 @@
           }
         },
         {
-          "id": "73a49b87-fcd3-40a8-9266-a832b2370057",
+          "id": "8030a9a8-803e-474b-aedc-8f52a55a3e2e",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -4711,7 +5946,7 @@
           }
         },
         {
-          "id": "bef22f07-ea66-47dc-85c0-202c3ea97700",
+          "id": "82a14653-e8f5-4805-81ed-5fe1b9a5e50e",
           "type": "task",
           "f": {
             "listId": "inbox",
@@ -4761,19 +5996,21 @@
           "args": [
             "Home"
           ],
-          "returns": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+          "returns": "7f00017c-e802-400b-8fe6-f6519510e7ec",
           "changed": [
             {
-              "id": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+              "id": "7f00017c-e802-400b-8fe6-f6519510e7ec",
               "type": "list",
               "f": {
                 "name": "Home",
+                "groupId": null,
                 "order": "V",
                 "createdAt": 1796115660000,
                 "deleted": false
               },
               "s": {
                 "name": "0mx4gw0yo-000-testnode",
+                "groupId": "0mx4gw0yo-000-testnode",
                 "order": "0mx4gw0yo-000-testnode",
                 "createdAt": "0mx4gw0yo-000-testnode",
                 "deleted": "0mx4gw0yo-000-testnode"
@@ -4787,7 +6024,7 @@
           "args": [
             {
               "title": "Bins out",
-              "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+              "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
               "dueDate": "2026-12-04",
               "reminder": 1796369400000,
               "note": "green one",
@@ -4802,13 +6039,13 @@
               }
             }
           ],
-          "returns": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+          "returns": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
           "changed": [
             {
-              "id": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+              "id": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
               "type": "task",
               "f": {
-                "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+                "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
                 "title": "Bins out",
                 "note": "green one",
                 "important": true,
@@ -4851,16 +6088,16 @@
           "now": 1796115780000,
           "op": "addStep",
           "args": [
-            "52335e9f-f6b5-4122-90c1-82cf641300e2",
+            "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
             "Recycling"
           ],
-          "returns": "a4fc41f8-c3ce-4074-8930-897031a6fba9",
+          "returns": "fbc325ee-7eac-40d5-9c4d-67533e099599",
           "changed": [
             {
-              "id": "a4fc41f8-c3ce-4074-8930-897031a6fba9",
+              "id": "fbc325ee-7eac-40d5-9c4d-67533e099599",
               "type": "step",
               "f": {
-                "taskId": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+                "taskId": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
                 "title": "Recycling",
                 "completed": false,
                 "order": "V",
@@ -4882,16 +6119,16 @@
           "now": 1796115840000,
           "op": "addStep",
           "args": [
-            "52335e9f-f6b5-4122-90c1-82cf641300e2",
+            "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
             "Rubbish"
           ],
-          "returns": "d811e887-2df5-4eda-b68a-52542fa92ff3",
+          "returns": "3642ff8a-c5ab-4485-a36e-286ec467e809",
           "changed": [
             {
-              "id": "d811e887-2df5-4eda-b68a-52542fa92ff3",
+              "id": "3642ff8a-c5ab-4485-a36e-286ec467e809",
               "type": "step",
               "f": {
-                "taskId": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+                "taskId": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
                 "title": "Rubbish",
                 "completed": false,
                 "order": "W",
@@ -4913,17 +6150,17 @@
           "now": 1796115900000,
           "op": "updateStep",
           "args": [
-            "a4fc41f8-c3ce-4074-8930-897031a6fba9",
+            "fbc325ee-7eac-40d5-9c4d-67533e099599",
             {
               "completed": true
             }
           ],
           "changed": [
             {
-              "id": "a4fc41f8-c3ce-4074-8930-897031a6fba9",
+              "id": "fbc325ee-7eac-40d5-9c4d-67533e099599",
               "type": "step",
               "f": {
-                "taskId": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+                "taskId": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
                 "title": "Recycling",
                 "completed": true,
                 "order": "V",
@@ -4945,15 +6182,15 @@
           "now": 1796115960000,
           "op": "setCompleted",
           "args": [
-            "52335e9f-f6b5-4122-90c1-82cf641300e2",
+            "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
             true
           ],
           "changed": [
             {
-              "id": "02b71584-a029-fc31-c6ce-a17fc4e67bc8",
+              "id": "3984b493-b031-d2c3-95c4-5b69a3b08101",
               "type": "step",
               "f": {
-                "taskId": "9a867459-d572-1fe1-3383-63d92477741d",
+                "taskId": "e05924fa-3630-5318-9c92-f754c3489db3",
                 "title": "Recycling",
                 "completed": false,
                 "order": "V",
@@ -4970,10 +6207,10 @@
               }
             },
             {
-              "id": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+              "id": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
               "type": "task",
               "f": {
-                "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+                "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
                 "title": "Bins out",
                 "note": "green one",
                 "important": true,
@@ -5011,30 +6248,10 @@
               }
             },
             {
-              "id": "5add1a10-b0b4-afc1-aab8-c104149bc3b0",
-              "type": "step",
-              "f": {
-                "taskId": "9a867459-d572-1fe1-3383-63d92477741d",
-                "title": "Rubbish",
-                "completed": false,
-                "order": "W",
-                "createdAt": 1796115960000,
-                "deleted": false
-              },
-              "s": {
-                "taskId": "000000000-000-testnode",
-                "title": "000000000-000-testnode",
-                "completed": "000000000-000-testnode",
-                "order": "000000000-000-testnode",
-                "createdAt": "000000000-000-testnode",
-                "deleted": "000000000-000-testnode"
-              }
-            },
-            {
-              "id": "9a867459-d572-1fe1-3383-63d92477741d",
+              "id": "e05924fa-3630-5318-9c92-f754c3489db3",
               "type": "task",
               "f": {
-                "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+                "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
                 "title": "Bins out",
                 "note": "green one",
                 "important": true,
@@ -5070,6 +6287,26 @@
                 "createdAt": "000000000-000-testnode",
                 "deleted": "000000000-000-testnode"
               }
+            },
+            {
+              "id": "e58050ed-fde7-8f13-19e2-224a1904eff0",
+              "type": "step",
+              "f": {
+                "taskId": "e05924fa-3630-5318-9c92-f754c3489db3",
+                "title": "Rubbish",
+                "completed": false,
+                "order": "W",
+                "createdAt": 1796115960000,
+                "deleted": false
+              },
+              "s": {
+                "taskId": "000000000-000-testnode",
+                "title": "000000000-000-testnode",
+                "completed": "000000000-000-testnode",
+                "order": "000000000-000-testnode",
+                "createdAt": "000000000-000-testnode",
+                "deleted": "000000000-000-testnode"
+              }
             }
           ]
         },
@@ -5077,15 +6314,15 @@
           "now": 1796116020000,
           "op": "setCompleted",
           "args": [
-            "52335e9f-f6b5-4122-90c1-82cf641300e2",
+            "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
             false
           ],
           "changed": [
             {
-              "id": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+              "id": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
               "type": "task",
               "f": {
-                "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+                "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
                 "title": "Bins out",
                 "note": "green one",
                 "important": true,
@@ -5128,15 +6365,15 @@
           "now": 1796116080000,
           "op": "setCompleted",
           "args": [
-            "52335e9f-f6b5-4122-90c1-82cf641300e2",
+            "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
             true
           ],
           "changed": [
             {
-              "id": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+              "id": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
               "type": "task",
               "f": {
-                "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+                "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
                 "title": "Bins out",
                 "note": "green one",
                 "important": true,
@@ -5179,35 +6416,15 @@
           "now": 1796116140000,
           "op": "setCompleted",
           "args": [
-            "9a867459-d572-1fe1-3383-63d92477741d",
+            "e05924fa-3630-5318-9c92-f754c3489db3",
             true
           ],
           "changed": [
             {
-              "id": "78052ff5-77de-9dea-22cb-757e349f09e7",
-              "type": "step",
-              "f": {
-                "taskId": "816b0501-b408-d0ba-8981-78aebf844979",
-                "title": "Recycling",
-                "completed": false,
-                "order": "V",
-                "createdAt": 1796116140000,
-                "deleted": false
-              },
-              "s": {
-                "taskId": "000000000-000-testnode",
-                "title": "000000000-000-testnode",
-                "completed": "000000000-000-testnode",
-                "order": "000000000-000-testnode",
-                "createdAt": "000000000-000-testnode",
-                "deleted": "000000000-000-testnode"
-              }
-            },
-            {
-              "id": "816b0501-b408-d0ba-8981-78aebf844979",
+              "id": "1c10a1fe-4eba-0310-9728-e40b4210a524",
               "type": "task",
               "f": {
-                "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+                "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
                 "title": "Bins out",
                 "note": "green one",
                 "important": true,
@@ -5245,10 +6462,30 @@
               }
             },
             {
-              "id": "82235615-b9ef-483c-4397-e4523e57e6a7",
+              "id": "2b0901ce-8501-05f6-b788-707b50e403f3",
               "type": "step",
               "f": {
-                "taskId": "816b0501-b408-d0ba-8981-78aebf844979",
+                "taskId": "1c10a1fe-4eba-0310-9728-e40b4210a524",
+                "title": "Recycling",
+                "completed": false,
+                "order": "V",
+                "createdAt": 1796116140000,
+                "deleted": false
+              },
+              "s": {
+                "taskId": "000000000-000-testnode",
+                "title": "000000000-000-testnode",
+                "completed": "000000000-000-testnode",
+                "order": "000000000-000-testnode",
+                "createdAt": "000000000-000-testnode",
+                "deleted": "000000000-000-testnode"
+              }
+            },
+            {
+              "id": "83703220-8c3f-c321-e3d8-c1f31289e503",
+              "type": "step",
+              "f": {
+                "taskId": "1c10a1fe-4eba-0310-9728-e40b4210a524",
                 "title": "Rubbish",
                 "completed": false,
                 "order": "W",
@@ -5265,10 +6502,10 @@
               }
             },
             {
-              "id": "9a867459-d572-1fe1-3383-63d92477741d",
+              "id": "e05924fa-3630-5318-9c92-f754c3489db3",
               "type": "task",
               "f": {
-                "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+                "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
                 "title": "Bins out",
                 "note": "green one",
                 "important": true,
@@ -5310,127 +6547,10 @@
       ],
       "final": [
         {
-          "id": "02b71584-a029-fc31-c6ce-a17fc4e67bc8",
-          "type": "step",
-          "f": {
-            "taskId": "9a867459-d572-1fe1-3383-63d92477741d",
-            "title": "Recycling",
-            "completed": false,
-            "order": "V",
-            "createdAt": 1796115960000,
-            "deleted": false
-          },
-          "s": {
-            "taskId": "000000000-000-testnode",
-            "title": "000000000-000-testnode",
-            "completed": "000000000-000-testnode",
-            "order": "000000000-000-testnode",
-            "createdAt": "000000000-000-testnode",
-            "deleted": "000000000-000-testnode"
-          }
-        },
-        {
-          "id": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+          "id": "1c10a1fe-4eba-0310-9728-e40b4210a524",
           "type": "task",
           "f": {
-            "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
-            "title": "Bins out",
-            "note": "green one",
-            "important": true,
-            "completedAt": 1796116080000,
-            "myDay": "2026-12-01",
-            "myDayOrder": "V",
-            "dueDate": "2026-12-04",
-            "reminder": 1796369400000,
-            "repeat": {
-              "every": "week",
-              "interval": 1,
-              "weekdays": [
-                1,
-                5
-              ]
-            },
-            "order": "V",
-            "createdAt": 1796115720000,
-            "deleted": false
-          },
-          "s": {
-            "listId": "0mx4gxb9c-000-testnode",
-            "title": "0mx4gxb9c-000-testnode",
-            "note": "0mx4gxb9c-000-testnode",
-            "important": "0mx4gxb9c-000-testnode",
-            "completedAt": "0mx4h511c-000-testnode",
-            "myDay": "0mx4gxb9c-000-testnode",
-            "myDayOrder": "0mx4gxb9c-000-testnode",
-            "dueDate": "0mx4gxb9c-000-testnode",
-            "reminder": "0mx4gxb9c-000-testnode",
-            "repeat": "0mx4gxb9c-000-testnode",
-            "order": "0mx4gxb9c-000-testnode",
-            "createdAt": "0mx4gxb9c-000-testnode",
-            "deleted": "0mx4gxb9c-000-testnode"
-          }
-        },
-        {
-          "id": "5add1a10-b0b4-afc1-aab8-c104149bc3b0",
-          "type": "step",
-          "f": {
-            "taskId": "9a867459-d572-1fe1-3383-63d92477741d",
-            "title": "Rubbish",
-            "completed": false,
-            "order": "W",
-            "createdAt": 1796115960000,
-            "deleted": false
-          },
-          "s": {
-            "taskId": "000000000-000-testnode",
-            "title": "000000000-000-testnode",
-            "completed": "000000000-000-testnode",
-            "order": "000000000-000-testnode",
-            "createdAt": "000000000-000-testnode",
-            "deleted": "000000000-000-testnode"
-          }
-        },
-        {
-          "id": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
-          "type": "list",
-          "f": {
-            "name": "Home",
-            "order": "V",
-            "createdAt": 1796115660000,
-            "deleted": false
-          },
-          "s": {
-            "name": "0mx4gw0yo-000-testnode",
-            "order": "0mx4gw0yo-000-testnode",
-            "createdAt": "0mx4gw0yo-000-testnode",
-            "deleted": "0mx4gw0yo-000-testnode"
-          }
-        },
-        {
-          "id": "78052ff5-77de-9dea-22cb-757e349f09e7",
-          "type": "step",
-          "f": {
-            "taskId": "816b0501-b408-d0ba-8981-78aebf844979",
-            "title": "Recycling",
-            "completed": false,
-            "order": "V",
-            "createdAt": 1796116140000,
-            "deleted": false
-          },
-          "s": {
-            "taskId": "000000000-000-testnode",
-            "title": "000000000-000-testnode",
-            "completed": "000000000-000-testnode",
-            "order": "000000000-000-testnode",
-            "createdAt": "000000000-000-testnode",
-            "deleted": "000000000-000-testnode"
-          }
-        },
-        {
-          "id": "816b0501-b408-d0ba-8981-78aebf844979",
-          "type": "task",
-          "f": {
-            "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+            "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
             "title": "Bins out",
             "note": "green one",
             "important": true,
@@ -5468,10 +6588,129 @@
           }
         },
         {
-          "id": "82235615-b9ef-483c-4397-e4523e57e6a7",
+          "id": "2b0901ce-8501-05f6-b788-707b50e403f3",
           "type": "step",
           "f": {
-            "taskId": "816b0501-b408-d0ba-8981-78aebf844979",
+            "taskId": "1c10a1fe-4eba-0310-9728-e40b4210a524",
+            "title": "Recycling",
+            "completed": false,
+            "order": "V",
+            "createdAt": 1796116140000,
+            "deleted": false
+          },
+          "s": {
+            "taskId": "000000000-000-testnode",
+            "title": "000000000-000-testnode",
+            "completed": "000000000-000-testnode",
+            "order": "000000000-000-testnode",
+            "createdAt": "000000000-000-testnode",
+            "deleted": "000000000-000-testnode"
+          }
+        },
+        {
+          "id": "3642ff8a-c5ab-4485-a36e-286ec467e809",
+          "type": "step",
+          "f": {
+            "taskId": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
+            "title": "Rubbish",
+            "completed": false,
+            "order": "W",
+            "createdAt": 1796115840000,
+            "deleted": false
+          },
+          "s": {
+            "taskId": "0mx4gzvuo-000-testnode",
+            "title": "0mx4gzvuo-000-testnode",
+            "completed": "0mx4gzvuo-000-testnode",
+            "order": "0mx4gzvuo-000-testnode",
+            "createdAt": "0mx4gzvuo-000-testnode",
+            "deleted": "0mx4gzvuo-000-testnode"
+          }
+        },
+        {
+          "id": "3984b493-b031-d2c3-95c4-5b69a3b08101",
+          "type": "step",
+          "f": {
+            "taskId": "e05924fa-3630-5318-9c92-f754c3489db3",
+            "title": "Recycling",
+            "completed": false,
+            "order": "V",
+            "createdAt": 1796115960000,
+            "deleted": false
+          },
+          "s": {
+            "taskId": "000000000-000-testnode",
+            "title": "000000000-000-testnode",
+            "completed": "000000000-000-testnode",
+            "order": "000000000-000-testnode",
+            "createdAt": "000000000-000-testnode",
+            "deleted": "000000000-000-testnode"
+          }
+        },
+        {
+          "id": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
+          "type": "task",
+          "f": {
+            "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
+            "title": "Bins out",
+            "note": "green one",
+            "important": true,
+            "completedAt": 1796116080000,
+            "myDay": "2026-12-01",
+            "myDayOrder": "V",
+            "dueDate": "2026-12-04",
+            "reminder": 1796369400000,
+            "repeat": {
+              "every": "week",
+              "interval": 1,
+              "weekdays": [
+                1,
+                5
+              ]
+            },
+            "order": "V",
+            "createdAt": 1796115720000,
+            "deleted": false
+          },
+          "s": {
+            "listId": "0mx4gxb9c-000-testnode",
+            "title": "0mx4gxb9c-000-testnode",
+            "note": "0mx4gxb9c-000-testnode",
+            "important": "0mx4gxb9c-000-testnode",
+            "completedAt": "0mx4h511c-000-testnode",
+            "myDay": "0mx4gxb9c-000-testnode",
+            "myDayOrder": "0mx4gxb9c-000-testnode",
+            "dueDate": "0mx4gxb9c-000-testnode",
+            "reminder": "0mx4gxb9c-000-testnode",
+            "repeat": "0mx4gxb9c-000-testnode",
+            "order": "0mx4gxb9c-000-testnode",
+            "createdAt": "0mx4gxb9c-000-testnode",
+            "deleted": "0mx4gxb9c-000-testnode"
+          }
+        },
+        {
+          "id": "7f00017c-e802-400b-8fe6-f6519510e7ec",
+          "type": "list",
+          "f": {
+            "name": "Home",
+            "groupId": null,
+            "order": "V",
+            "createdAt": 1796115660000,
+            "deleted": false
+          },
+          "s": {
+            "name": "0mx4gw0yo-000-testnode",
+            "groupId": "0mx4gw0yo-000-testnode",
+            "order": "0mx4gw0yo-000-testnode",
+            "createdAt": "0mx4gw0yo-000-testnode",
+            "deleted": "0mx4gw0yo-000-testnode"
+          }
+        },
+        {
+          "id": "83703220-8c3f-c321-e3d8-c1f31289e503",
+          "type": "step",
+          "f": {
+            "taskId": "1c10a1fe-4eba-0310-9728-e40b4210a524",
             "title": "Rubbish",
             "completed": false,
             "order": "W",
@@ -5488,10 +6727,10 @@
           }
         },
         {
-          "id": "9a867459-d572-1fe1-3383-63d92477741d",
+          "id": "e05924fa-3630-5318-9c92-f754c3489db3",
           "type": "task",
           "f": {
-            "listId": "66fda1a0-e26b-4ec2-995b-0fc73e885bfd",
+            "listId": "7f00017c-e802-400b-8fe6-f6519510e7ec",
             "title": "Bins out",
             "note": "green one",
             "important": true,
@@ -5529,10 +6768,30 @@
           }
         },
         {
-          "id": "a4fc41f8-c3ce-4074-8930-897031a6fba9",
+          "id": "e58050ed-fde7-8f13-19e2-224a1904eff0",
           "type": "step",
           "f": {
-            "taskId": "52335e9f-f6b5-4122-90c1-82cf641300e2",
+            "taskId": "e05924fa-3630-5318-9c92-f754c3489db3",
+            "title": "Rubbish",
+            "completed": false,
+            "order": "W",
+            "createdAt": 1796115960000,
+            "deleted": false
+          },
+          "s": {
+            "taskId": "000000000-000-testnode",
+            "title": "000000000-000-testnode",
+            "completed": "000000000-000-testnode",
+            "order": "000000000-000-testnode",
+            "createdAt": "000000000-000-testnode",
+            "deleted": "000000000-000-testnode"
+          }
+        },
+        {
+          "id": "fbc325ee-7eac-40d5-9c4d-67533e099599",
+          "type": "step",
+          "f": {
+            "taskId": "4b8f4daa-41e0-4f6a-b7f5-84f408c3ec61",
             "title": "Recycling",
             "completed": true,
             "order": "V",
@@ -5546,26 +6805,6 @@
             "order": "0mx4gylk0-000-testnode",
             "createdAt": "0mx4gylk0-000-testnode",
             "deleted": "0mx4gylk0-000-testnode"
-          }
-        },
-        {
-          "id": "d811e887-2df5-4eda-b68a-52542fa92ff3",
-          "type": "step",
-          "f": {
-            "taskId": "52335e9f-f6b5-4122-90c1-82cf641300e2",
-            "title": "Rubbish",
-            "completed": false,
-            "order": "W",
-            "createdAt": 1796115840000,
-            "deleted": false
-          },
-          "s": {
-            "taskId": "0mx4gzvuo-000-testnode",
-            "title": "0mx4gzvuo-000-testnode",
-            "completed": "0mx4gzvuo-000-testnode",
-            "order": "0mx4gzvuo-000-testnode",
-            "createdAt": "0mx4gzvuo-000-testnode",
-            "deleted": "0mx4gzvuo-000-testnode"
           }
         }
       ]

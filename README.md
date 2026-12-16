@@ -1,6 +1,6 @@
 # store-js
 
-The data layer for [todo-alternative](../overview): tasks, lists and steps,
+The data layer for [todo-alternative](../overview): tasks, lists, groups of lists and steps,
 stored locally in a form that independent devices can later merge.
 
 Plain JavaScript (ES modules), no dependencies, no build step. Runs in browsers
@@ -15,6 +15,9 @@ const id = store.addTask({ title: 'Buy milk', myDay: true });
 store.addStep(id, 'Check the fridge first');
 store.setImportant(id, true);
 store.setRepeat(id, { every: 'week', weekdays: [1, 4] });   // completing it makes the next one
+
+store.createList('Garden', { groupId: store.createGroup('House') });
+store.outline();          // [{ list }, { group, lists }, ...], for a sidebar
 
 store.tasksIn('myday');   // { open: [...], completed: [...] }
 store.tasksIn(INBOX);     // the built-in Tasks list
