@@ -74,3 +74,13 @@ the shared format: the ports must follow.
 There is no published package yet. The web app keeps a copy of `src/`, and
 `sync-s3-js` keeps one for its tests. After changing anything here, run
 `npm run vendor` in each of them; their tests fail if a copy is out of date.
+
+## License
+
+Copyright (c) 2026 Bozeman Pass, Inc. The source is available to read, review
+and test, and to host for yourself or within your own organization, but it is
+not open source: it may not be offered to others as a service, redistributed,
+or used to make another product. The terms are in [LICENSE.txt](LICENSE.txt),
+the same one as the [web app](../web-app)'s:
+change them together. The reasons are in
+[decision 33](../overview/docs/decisions.md).
