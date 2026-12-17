@@ -2,6 +2,7 @@
   "name": "@todo-alternative/store",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE.txt",
   "description": "Local-first task store for todo-alternative: mergeable records, pluggable storage, no dependencies.",
   "type": "module",
   "exports": {
