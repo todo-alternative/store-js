@@ -11,6 +11,7 @@
   "files": ["src"],
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "vectors": "node tools/make-vectors.mjs"
+    "vectors": "node tools/make-vectors.mjs",
+    "demo": "node tools/make-demo.mjs"
   }
 }

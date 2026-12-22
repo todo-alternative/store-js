@@ -69,6 +69,12 @@ them are written out in the overview repository's
 change is meant to alter them, regenerate them, and treat it as a change to
 the shared format: the ports must follow.
 
+## Demo tasks
+
+`demo/demo-backup.json` is a backup of made-up tasks, for screenshots and for
+trying the apps by hand, made by `tools/make-demo.mjs` (`npm run demo`). See
+[demo/README.md](demo/README.md) before importing it anywhere.
+
 ## Using it from another repository
 
 There is no published package yet. The web app keeps a copy of `src/`, and
