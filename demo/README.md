@@ -25,10 +25,19 @@ were, with new dates, without adding second copies. Anything you added
 stays, including the next occurrence of a repeating task you completed.
 
 The tasks are written in `tools/make-demo.mjs`. After changing them, run
-`npm run demo` (the tests fail if the file is out of date), then refresh the
-copies in the apps and take their screenshots again: `npm run vendor` and
-`npm run screenshots` in `web-app`, and `tools/update-vectors.sh` and
-`tools/make-screenshots.sh` in `ios-app` (the second on a Mac) and
-`android-app`. The screenshot scripts look for the group "Household", the list "Home", and the tasks "Fix the garden
-gate" and "Write the quarterly report", with its reminder at 14:00, so keep
-those.
+`npm run demo` (the tests fail if the file is out of date). Then refresh the
+copies in the apps, and take their screenshots again:
+
+| | Copy | Screenshots |
+| --- | --- | --- |
+| `web-app` | `npm run vendor` | `npm run screenshots` |
+| `cli` | `npm run vendor` | `npm run screenshots` |
+| `windows-app` | `npm run vendor` | `tools/make-screenshots.sh`, from WSL |
+| `android-app` | `tools/update-vectors.sh` | `tools/make-screenshots.sh` |
+| `ios-app` | `tools/update-vectors.sh` | `tools/make-screenshots.sh`, on a Mac |
+
+Last, `tools/update-screenshots.sh` in `web-site` copies the new pictures there.
+
+The screenshot scripts look for the group "Household", the lists "Home" and
+"Garden", and the tasks "Fix the garden gate", "Water the greenhouse" and
+"Write the quarterly report", with its reminder at 14:00, so keep those.
