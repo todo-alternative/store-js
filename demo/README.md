@@ -27,8 +27,8 @@ stays, including the next occurrence of a repeating task you completed.
 The tasks are written in `tools/make-demo.mjs`. After changing them, run
 `npm run demo` (the tests fail if the file is out of date), then refresh the
 copies in the apps and take their screenshots again: `npm run vendor` and
-`npm run screenshots` in `web-app`, `tools/update-vectors.sh` and
-`tools/make-screenshots.sh` (on a Mac) in `ios-app`. The screenshot scripts
-look for the group "Household", the list "Home", and the tasks "Fix the garden
+`npm run screenshots` in `web-app`, and `tools/update-vectors.sh` and
+`tools/make-screenshots.sh` in `ios-app` (the second on a Mac) and
+`android-app`. The screenshot scripts look for the group "Household", the list "Home", and the tasks "Fix the garden
 gate" and "Write the quarterly report", with its reminder at 14:00, so keep
 those.
